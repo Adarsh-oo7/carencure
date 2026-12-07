@@ -1,85 +1,165 @@
 import Link from 'next/link'
-import { Home, Users, Heart, Activity } from 'lucide-react'
+import {
+  ShieldCheck,
+  HeartHandshake,
+  Home,
+  Users,
+  Award,
+  BriefcaseMedical,
+  Car,
+  CheckCircle2,
+  Phone,
+  ArrowRight,
+} from 'lucide-react'
+import {
+  GOVERNMENT_FUNDED_PROGRAMS,
+  NURSING_HOME_CARE_CAPABILITIES,
+  FUNDED_CARE_DISCLAIMER,
+} from '@/lib/funded-programs-data'
 
-const fundingCards = [
-  {
-    id: 'funded-hcp',
-    icon: Home,
-    title: 'Government Home Care Packages (HCP)',
-    subtitle: 'Levels 1–4 · Government Funded',
-    body: 'For older Australians needing ongoing support at home. Your HCP funds nursing visits, wound care, and clinical oversight. We work with self-managed and provider-managed packages.',
-    badge: 'My Aged Care · myagedcare.gov.au',
-  },
-
-  {
-    id: 'funded-transition',
-    icon: Activity,
-    title: 'Post-Hospital Transition Care',
-    subtitle: 'Short-term recovery support',
-    body: 'Government-funded or private transition support immediately after hospital discharge. We bridge the gap, managing dressings and meds while you regain independence.',
-    badge: 'Hospital Discharge Transition',
-  },
-  {
-    id: 'funded-private',
-    icon: Heart,
-    title: 'Private Funding & Insurance',
-    subtitle: 'Immediate access · No assessment required',
-    body: 'Access immediate private nursing care without waitlists or government assessments. Many of our clinical care services can be claimed through private health insurance extras.',
-    badge: 'Direct & Private Health extras',
-  },
+const PROGRAM_ICONS = [
+  ShieldCheck,
+  Home,
+  Users,
+  HeartHandshake,
+  Award,
+  BriefcaseMedical,
+  Car,
 ]
 
 export function FundedCareSection() {
   return (
-    <section className="py-20 bg-slate-50" aria-labelledby="funded-care-heading">
+    <section className="section-py bg-slate-50 border-y border-border" aria-labelledby="funded-care-heading">
       <div className="section-container">
         {/* Header */}
-        <div className="text-center mb-12">
-          <p className="section-label mb-3">Funding &amp; Access</p>
-          <h2 id="funded-care-heading" className="text-navy mb-4">
-            We Work With Your Funding
+        <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12">
+          <p className="section-label mb-3">Australian Care Pathways &amp; Approved Funding</p>
+          <h2 id="funded-care-heading" className="text-navy font-extrabold text-2xl sm:text-3xl lg:text-4xl mb-4 leading-tight">
+            Government-Funded Nursing, Aged Care &amp; Home Care Services in Australia
           </h2>
-          <p className="text-body text-lg max-w-2xl mx-auto">
-            Many clients are eligible for government-funded or subsidized care. We help you understand and access what you&apos;re entitled to.
+          <div className="section-divider mx-auto" />
+          <p className="text-body text-base sm:text-lg leading-relaxed">
+            <strong>CARE N CURE Nursing Care Services</strong> provides professional, Registered Nurse-led nursing, aged care and in-home support services to eligible individuals accessing Australian government-funded and other approved care programs.
+          </p>
+          <p className="text-body text-sm sm:text-base leading-relaxed mt-3">
+            We support older Australians, people living with disabilities, veterans and individuals requiring ongoing nursing care to maintain their health, independence, dignity and quality of life in the comfort of their own homes.
           </p>
         </div>
 
-        {/* Card grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-          {fundingCards.map(({ id, icon: Icon, title, subtitle, body, badge }) => (
-            <div
-              key={id}
-              id={id}
-              className="bg-white rounded-2xl p-7 shadow-sm border border-border transition-all duration-200 hover:border-l-4 hover:border-l-teal-600 group"
-            >
-              <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
-                style={{ background: 'var(--teal)', color: 'var(--navy)' }}
-              >
-                <Icon className="w-6 h-6" />
-              </div>
-              <h3 className="text-navy font-bold text-lg mb-1">{title}</h3>
-              <p className="text-teal-700 text-sm font-medium mb-3">{subtitle}</p>
-              <p className="text-body text-sm leading-relaxed mb-4">{body}</p>
-              <span className="inline-block bg-teal-50 text-teal-700 text-xs font-semibold px-3 py-1.5 rounded-full border border-teal-200">
-                {badge}
+        {/* 7 Government-Funded & Approved Programs Grid */}
+        <div className="mb-10 sm:mb-12">
+          <h3 className="text-navy font-bold text-xl sm:text-2xl text-center mb-6">
+            Government-Funded Programs We Support
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+            {GOVERNMENT_FUNDED_PROGRAMS.map((program, idx) => {
+              const Icon = PROGRAM_ICONS[idx % PROGRAM_ICONS.length]
+              return (
+                <Link
+                  key={program.id}
+                  id={program.id}
+                  href={program.href}
+                  className={`bg-white rounded-2xl p-5 sm:p-6 shadow-xs border border-border hover:border-teal-accent hover:shadow-md transition-all duration-200 flex flex-col justify-between group ${
+                    idx === GOVERNMENT_FUNDED_PROGRAMS.length - 1 ? 'md:col-span-2 lg:col-span-1' : ''
+                  }`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2 flex-wrap mb-3.5">
+                      <div className="w-11 h-11 rounded-xl bg-teal-subtle flex items-center justify-center text-teal-text shrink-0 group-hover:bg-teal-accent group-hover:text-navy transition-colors">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <span className="text-[11px] font-bold px-2.5 py-1 rounded-full bg-teal-50 text-teal-text border border-teal-border">
+                        {program.shortLabel}
+                      </span>
+                    </div>
+                    <h4 className="text-navy font-bold text-base sm:text-lg leading-snug mb-1.5 group-hover:text-teal-text transition-colors">
+                      {program.title}
+                    </h4>
+                    <p className="text-body text-xs sm:text-sm leading-relaxed">{program.summary}</p>
+                  </div>
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-teal-text mt-4 pt-3 border-t border-slate-100">
+                    <span>Explore eligibility &amp; care pathway</span>
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                  </span>
+                </Link>
+              )
+            })}
+          </div>
+        </div>
+
+        {/* Clinical Capabilities + Our Commitment Two-Column Card */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-10 items-stretch">
+          <div className="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-border shadow-xs">
+            <h3 className="text-navy font-bold text-xl sm:text-2xl mb-2">
+              Our Nursing &amp; Home Care Services
+            </h3>
+            <p className="text-body text-xs sm:text-sm mb-5">Our services may include:</p>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5 text-xs sm:text-sm">
+              {NURSING_HOME_CARE_CAPABILITIES.map((item) => (
+                <li key={item.label} className="flex items-start gap-2 text-body">
+                  <CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0 mt-0.5" />
+                  {item.href ? (
+                    <Link href={item.href} className="font-medium text-navy hover:text-teal-text hover:underline transition-colors">
+                      {item.label}
+                    </Link>
+                  ) : (
+                    <span className="font-medium text-navy">{item.label}</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="lg:col-span-5 bg-navy text-white rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-md relative overflow-hidden">
+            <div className="space-y-4">
+              <span className="inline-block px-3 py-1 rounded-full bg-teal-accent/20 border border-teal-accent/40 text-teal-accent text-xs font-bold uppercase tracking-wider">
+                Our Commitment
               </span>
+              <h3 className="text-white font-bold text-xl sm:text-2xl leading-snug">
+                Compassionate, Person-Centred Registered Nursing at Home
+              </h3>
+              <p className="text-white/90 text-sm leading-relaxed">
+                At <strong>CARE N CURE Nursing Care Services</strong>, we are committed to delivering compassionate, person-centred and high-quality clinical care through experienced Registered Nurses. We work alongside clients, families, care coordinators and healthcare professionals to support safe, individualised care at home.
+              </p>
             </div>
-          ))}
+            <div className="mt-6 pt-4 border-t border-white/15">
+              <p className="text-[11px] sm:text-xs text-teal-100/80 italic leading-relaxed">
+                *{FUNDED_CARE_DISCLAIMER}
+              </p>
+            </div>
+          </div>
         </div>
 
-        {/* Reassurance strip */}
-        <div className="bg-teal-700 rounded-2xl px-8 py-8 text-center">
-          <p className="text-white text-lg font-medium mb-5">
-            Not sure what funding you&apos;re eligible for? Our nurses will help you find out — at no cost.
+        {/* Action Strip */}
+        <div className="bg-teal-700 rounded-2xl px-6 py-7 sm:px-8 sm:py-8 text-center shadow-sm">
+          <p className="text-white text-base sm:text-lg font-medium mb-5 max-w-2xl mx-auto">
+            Not sure which government program, compensation scheme, or nursing pathway applies to you? Speak directly with a Registered Nurse — at no cost.
           </p>
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-2 bg-white text-teal-700 font-semibold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors"
-            id="funded-care-chat-cta"
-          >
-            Book a Free Funding Chat
-          </Link>
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3">
+            <a
+              href="tel:1300919663"
+              className="inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-dark text-white font-bold px-6 py-3 rounded-xl transition-colors w-full sm:w-auto min-h-[48px]"
+              id="funded-care-call-cta"
+            >
+              <Phone className="w-4 h-4 text-teal-accent shrink-0" />
+              <span>Call 1300 919 663</span>
+            </a>
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 bg-white text-teal-700 font-semibold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors w-full sm:w-auto min-h-[48px]"
+              id="funded-care-chat-cta"
+            >
+              <span>Book a Free Funding Chat</span>
+            </Link>
+            <Link
+              href="/funded-care"
+              className="inline-flex items-center justify-center gap-2 bg-teal-600/60 hover:bg-teal-600 text-white border border-white/25 font-semibold px-5 py-3 rounded-xl transition-colors w-full sm:w-auto min-h-[48px]"
+              id="funded-care-guide-cta"
+            >
+              <span>Explore All 7 Funding Pathways</span>
+              <ArrowRight className="w-4 h-4 shrink-0" />
+            </Link>
+          </div>
         </div>
       </div>
     </section>

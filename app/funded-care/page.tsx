@@ -8,12 +8,28 @@ import {
 } from '@/components/ui/accordion'
 
 import { ServicePageSchema } from '@/components/schema'
+import {
+  NURSING_HOME_CARE_CAPABILITIES,
+  FUNDED_CARE_DISCLAIMER,
+} from '@/lib/funded-programs-data'
+import { CheckCircle2 } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Support at Home and Nursing Funding Perth | Care N Cure',
+    absolute: 'Government-Funded Nursing, NDIS, Support at Home, CHSP & DVA Care Perth | Care N Cure',
   },
-  description: 'Understand private pay, Support at Home, CHSP, DVA and NDIS nursing pathways in Perth. We explain next steps without promising funding approval.',
+  description:
+    'Registered Nurse-led home care across Australia & Perth supporting NDIS, Support at Home, CHSP, DVA, Workers Compensation & Motor Injury Insurance. Call 1300 919 663.',
+  keywords: [
+    'government funded nursing perth',
+    'support at home nursing perth',
+    'chsp home nursing perth',
+    'dva nursing care perth',
+    'ndis nursing care perth',
+    'workers compensation home nursing wa',
+    'motor injury insurance nursing care perth',
+    'aged care funding perth',
+  ],
   alternates: { canonical: 'https://carencure.com.au/funded-care' },
 }
 
@@ -54,6 +70,75 @@ const fundingCards = [
       'Ask your hospital social worker or discharge planner to refer you for Transition Care before you leave hospital.',
     howWeHelp:
       'We bridge the gap between hospital and home. Your dedicated nurse can begin visits within 24–48 hours of discharge, supporting your recovery from the first day you\'re home.',
+  },
+  {
+    id: 'ndis',
+    title: 'National Disability Insurance Scheme (NDIS)',
+    whatItIs:
+      'Disability-related clinical nursing, complex care and personal support delivered in your home for Plan-Managed and Self-Managed NDIS participants across Perth and WA.',
+    whoIsEligible:
+      'Eligible NDIS participants with Core Supports or Capacity Building clinical nursing funds in their plan.',
+    whatItCovers: [
+      'Indwelling & suprapubic catheter care and continence nursing',
+      'PEG & enteral feeding, complex bowel care and diabetes management',
+      'Pressure injury & complex wound care',
+      'Personal care, showering, hygiene and mobility support',
+    ],
+    howToAccess:
+      'Contact your Support Coordinator or Plan Manager, or call Care N Cure directly on 1300 919 663 with your NDIS goals.',
+    howWeHelp:
+      'Our AHPRA Registered Nurses invoice your Plan Manager directly at standard NDIS price limits with consistent 1-on-1 nursing support.',
+  },
+  {
+    id: 'chsp',
+    title: 'Commonwealth Home Support Programme (CHSP)',
+    whatItIs:
+      'Entry-level government-funded aged care services helping eligible older Australians maintain independence, mobility and safety at home.',
+    whoIsEligible:
+      'Australians aged 65+ (50+ for First Nations people) assessed via My Aged Care as needing entry-level home support.',
+    whatItCovers: [
+      'Entry-level nursing, personal care and daily living support',
+      'Mobility, showering and hygiene assistance',
+      'Support for family carers and home safety monitoring',
+    ],
+    howToAccess:
+      'Register via My Aged Care (myagedcare.gov.au or 1800 200 422) for an initial aged care assessment and service referral codes.',
+    howWeHelp:
+      'We clarify your CHSP vs Support at Home options at no cost, and can bridge care privately within 24–48 hours while waiting for funded referrals.',
+  },
+  {
+    id: 'dva',
+    title: "Department of Veterans' Affairs (DVA)",
+    whatItIs:
+      'Registered Nurse-led clinical care, wound management, medication oversight and personal home care for eligible Australian veterans and war widows.',
+    whoIsEligible:
+      'Eligible DVA Gold Card or White Card holders with clinical nursing or community care referrals.',
+    whatItCovers: [
+      'Comprehensive RN clinical health assessments and monitoring',
+      'Complex wound care, medication management and diabetes checks',
+      'Post-hospital recovery, personal care and carer support',
+    ],
+    howToAccess:
+      'Speak with your GP regarding a DVA community nursing or home care referral, or call our Perth intake team to discuss approved pathways.',
+    howWeHelp:
+      'One Dedicated AHPRA Registered Nurse coordinates care cleanly alongside your treating GP, specialist and veteran support network.',
+  },
+  {
+    id: 'compensation-mva',
+    title: 'Workers Compensation & Motor Injury Insurance',
+    whatItIs:
+      'Approved post-injury clinical nursing, surgical rehabilitation, wound management and personal care following workplace injuries or motor vehicle accidents.',
+    whoIsEligible:
+      'Injured individuals with approved insurer / case-manager funding under Workers Compensation or Motor Injury Insurance schemes.',
+    whatItCovers: [
+      'Post-operative wound dressings, staple removal and scar care',
+      'Medication management, pain monitoring and IV/subcutaneous support',
+      'Personal care, showering and assisted daily mobility at home',
+    ],
+    howToAccess:
+      'Provide your insurer claim details and case manager contact — or have your hospital discharge coordinator / GP refer directly to Care N Cure.',
+    howWeHelp:
+      'We coordinate documentation, healing progression notes and itemised clinical care schedules directly with treating doctors and case managers.',
   },
 ]
 
@@ -214,6 +299,53 @@ export default function FundedCarePage() {
                 </div>
               )
             )}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 2B — NURSING & HOME CARE SERVICES + OUR COMMITMENT */}
+      <section className="py-16 bg-slate-50 border-y border-border" aria-labelledby="funded-capabilities-heading">
+        <div className="section-container">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <div className="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-border shadow-xs">
+              <h2 id="funded-capabilities-heading" className="text-navy font-bold text-2xl mb-2">
+                Our Nursing &amp; Home Care Services
+              </h2>
+              <p className="text-body text-sm mb-5">Our services across eligible government-funded and approved care programs may include:</p>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5 text-sm">
+                {NURSING_HOME_CARE_CAPABILITIES.map((item) => (
+                  <li key={item.label} className="flex items-start gap-2 text-body">
+                    <CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0 mt-0.5" />
+                    {item.href ? (
+                      <Link href={item.href} className="font-medium text-navy hover:text-teal-text hover:underline transition-colors">
+                        {item.label}
+                      </Link>
+                    ) : (
+                      <span className="font-medium text-navy">{item.label}</span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="lg:col-span-5 bg-navy text-white rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-md">
+              <div className="space-y-4">
+                <span className="inline-block px-3 py-1 rounded-full bg-teal-accent/20 border border-teal-accent/40 text-teal-accent text-xs font-bold uppercase tracking-wider">
+                  Our Commitment
+                </span>
+                <h3 className="text-white font-bold text-2xl leading-snug">
+                  Person-Centred Clinical Care by Registered Nurses
+                </h3>
+                <p className="text-white/90 text-sm leading-relaxed">
+                  At <strong>CARE N CURE Nursing Care Services</strong>, we are committed to delivering compassionate, person-centred and high-quality clinical care through experienced Registered Nurses. We work alongside clients, families, care coordinators and healthcare professionals to support safe, individualised care at home.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/15">
+                <p className="text-xs text-teal-100/80 italic leading-relaxed">
+                  *{FUNDED_CARE_DISCLAIMER}
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>

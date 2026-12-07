@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema, BreadcrumbSchema } from '@/components/schema'
+import { FundedCareSection } from '@/components/sections/funded-care-section'
 import {
   HeartPulse,
   Bandage,
@@ -183,6 +184,14 @@ const services = [
     href: '/catheter-care-perth',
     icon: Activity,
   },
+  {
+    id: 'service-respite-care',
+    title: 'In-Home Respite Care Perth',
+    description:
+      'Flexible nurse-led carer relief, dementia respite, and urgent 24–48h family support at home without disruptive facility stays.',
+    href: '/respite-care-perth',
+    icon: HeartHandshake,
+  },
 ]
 
 export default function ServicesPage() {
@@ -294,6 +303,8 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+
+      <FundedCareSection />
 
       <CTASection
         title="Not sure which service you need?"
