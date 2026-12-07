@@ -72,6 +72,8 @@ export function Footer() {
                 { label: 'Catheter Care Perth', href: '/catheter-care-perth' },
                 { label: 'Dementia Care Perth', href: '/dementia-care-perth' },
                 { label: 'Palliative Home Care', href: '/palliative-care-perth' },
+                { label: 'In-Home Respite Perth', href: '/respite-care-perth' },
+                { label: 'North of the River Perth', href: '/home-care-north-of-the-river' },
                 { label: 'Medication Management', href: '/medication-management' },
                 { label: 'Mobility Support', href: '/mobility-support' },
                 { label: 'Pricing & Rates', href: '/pricing' },

@@ -15,6 +15,8 @@ export const metadata: Metadata = {
     'private nursing rates perth',
     'private nurse cost perth',
     'how much does a private nurse cost perth',
+    'hire a nurse for a day cost',
+    'can you hire a nurse for home care',
     'home nursing cost perth',
     'registered nurse hourly rate perth',
     'aged care costs perth',
@@ -27,7 +29,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     question: "How much does a private nurse visit cost in Perth?",
-    answer: "Private Registered Nurse clinical visits typically range from $110 to $160 per hour for standard weekday care, depending on clinical complexity (such as sterile wound care, catheter changes, or intravenous management). After-hours, weekend, and public holiday rates apply.",
+    answer: "Private Registered Nurse clinical visits typically range from $110 to $160 per hour for standard weekday care ($0 travel fees within 50km of Gosnells HQ), depending on clinical complexity (such as sterile wound care, catheter changes, or intravenous management). After-hours, weekend, and public holiday rates apply.",
+  },
+  {
+    question: "How much does it cost to hire a private nurse for a day in Perth?",
+    answer: "Private nursing in Perth is billed transparently by the hour rather than opaque package markups. An 8-hour weekday block with an AHPRA Registered Nurse ranges from $880 to $1,280 ($110–$160/hr) depending on clinical complexity, with $0 travel fees within 50km. Written itemised quotes are provided before any shift begins.",
+  },
+  {
+    question: "Can you hire a nurse for home care without a GP referral?",
+    answer: "Yes. Anyone in Perth or regional WA can hire an AHPRA Registered Nurse directly for home care visits — no doctor referral, ACAT wait, or long-term contract is required. Call 1300 919 663 to arrange an assessment within 24–48 hours.",
   },
   {
     question: "Can I use NDIS or Home Care Package (HCP) funding?",

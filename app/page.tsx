@@ -222,7 +222,7 @@ export default function HomePage() {
               { title: 'Home Care North of the River', desc: 'Joondalup, Joondanna, Scarborough, Duncraig & Inner North ($0 travel)', href: '/home-care-north-of-the-river' },
               { title: 'Hospital Discharge Nursing', desc: 'Urgent 24–48h nurse intake from Fiona Stanley, SCGH & Royal Perth', href: '/hospital-discharge-care-perth' },
               { title: 'Private Nursing Rates & Comparison', desc: '$110–$160/hr weekday RN vs $140–$195+/hr typical WA providers', href: '/pricing' },
-              { title: 'Wound, Dementia & Palliative Care', desc: 'Specialist AHPRA nursing with One Dedicated Nurse Coordinator', href: '/palliative-care-perth' },
+              { title: 'Wound, Dementia, Palliative & Respite Care', desc: 'Specialist AHPRA nursing & carer relief with One Dedicated RN Coordinator', href: '/respite-care-perth' },
             ].map((item) => (
               <Link
                 key={item.href}

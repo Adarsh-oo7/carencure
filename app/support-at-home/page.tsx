@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   keywords: [
     'support at home perth',
     'support at home nursing wa',
+    'government-funded home care services',
+    'best home care package providers perth',
+    'switch home care package provider perth',
     'support at home clinical care contribution',
     'support at home waitlist bridging perth',
     'trilogy care nursing partner perth',
@@ -49,6 +52,10 @@ const faqs = [
   {
     question: "How quickly can Support at Home begin?",
     answer: "Once your funding is confirmed, we can typically begin within 24–48 hours.",
+  },
+  {
+    question: "How do I switch Home Care Package / Support at Home providers to use Care N Cure nursing?",
+    answer: `Switching providers in Perth carries zero exit fees under Australian Government rules. You can call 1300 919 663 and we will guide your family through choosing a low-admin self-managed or partner provider (such as ${AGED_CARE_REGISTRATION.partnerExample}) so your quarterly clinical nursing allocation delivers maximum RN hours with 0% clinical co-payment.`,
   },
 ]
 

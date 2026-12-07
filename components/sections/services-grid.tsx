@@ -151,6 +151,15 @@ const services = [
     colour: '#F0FDFA',
     iconColour: '#0F766E',
   },
+  {
+    id: 'service-respite-care',
+    icon: HeartHandshake,
+    title: 'In-Home Respite Care Perth',
+    description: 'Nurse-led carer relief, dementia respite, and urgent 24–48h family support at home without disruptive facility stays.',
+    href: '/respite-care-perth',
+    colour: '#FEF2F2',
+    iconColour: '#DC2626',
+  },
 ]
 
 export function ServicesGrid() {
