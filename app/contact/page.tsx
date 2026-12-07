@@ -40,7 +40,7 @@ const PHONE_HREF = 'tel:1300919663'
 const WHATSAPP_HREF = 'https://wa.me/61481748516?text=Hi%20Care%20N%20Cure%2C%20I%20would%20like%20to%20enquire%20about%20your%20nursing%20services.'
 const SMS_HREF = 'sms:+61481748516'
 const INSTAGRAM_HREF = 'https://www.instagram.com/carencurenursing/?utm_source=ig_web_button_share_sheet'
-const GOOGLE_PROFILE_HREF = 'https://share.google/AFv5vHsJl8uVnocto'
+const GOOGLE_PROFILE_HREF = 'https://share.google/TWCuyt9lv2XjOgTxH'
 
 export default function ContactPage() {
   return (

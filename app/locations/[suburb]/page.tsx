@@ -661,14 +661,29 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     pageTitle = 'Home Nurse South Perth, Como & Kensington | In-Home Nursing | Care N Cure'
     pageDesc = 'Experienced home nurse services in South Perth, Como, Manning & Kensington. From $110/hr with $0 travel fees within 50km. Medication safety & aged care at home. Call 1300 919 663.'
   } else if (suburb === 'joondalup') {
-    pageTitle = 'Home Nurse Joondalup | AHPRA Registered In-Home Nursing & Aged Care | Care N Cure'
-    pageDesc = 'Need a home nurse in Joondalup or northern Perth? AHPRA Registered Nurses for wound care, aged care, medication management & post-hospital recovery. No referral needed. Call 1300 919 663.'
+    pageTitle = 'Home Care Joondalup & North of the River Perth | In-Home Nursing | Care N Cure'
+    pageDesc = 'AHPRA Registered Nurses across Joondalup & North of the River Perth from $110/hr with $0 travel fees within 50km. Wound care, aged care & 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'claremont') {
     pageTitle = 'Home Nurse Claremont | Wound Care & In-Home Nursing Perth | Care N Cure'
     pageDesc = 'AHPRA Registered Nurses providing in-home wound care, medication management & post-hospital nursing in Claremont & western Perth suburbs. Call 1300 919 663.'
   } else if (suburb === 'gosnells') {
-    pageTitle = 'Home Nurse Gosnells | In-Home Nursing & Aged Care | Care N Cure'
-    pageDesc = 'AHPRA Registered Nurses for in-home nursing care, wound management & aged care across Gosnells, Maddington, Kenwick & Thornlie. Call 1300 919 663.'
+    pageTitle = 'Aged Care & Home Nurse Gosnells WA | Verified Practice HQ | Care N Cure'
+    pageDesc = 'Care N Cure verified clinical headquarters at 2232B Albany Hwy, Gosnells WA. In-home RN visits from $110/hr, $0 travel fees, sterile wound care & Support at Home. Call 1300 919 663.'
+  } else if (suburb === 'beckenham') {
+    pageTitle = 'Home Care Beckenham & Cannington WA | In-Home Aged Care RN | Care N Cure'
+    pageDesc = 'Dedicated AHPRA Registered Nurse home visits in Beckenham & Cannington (10 mins from Gosnells HQ). From $110/hr, $0 travel, 0% SaH co-pay & 24–48h start. Call 1300 919 663.'
+  } else if (suburb === 'mount-pleasant') {
+    pageTitle = 'Home Care Services Mount Pleasant & Brentwood WA | Care N Cure'
+    pageDesc = 'Private in-home nursing & aged care across Mount Pleasant & Brentwood from $110/hr ($0 travel fees). Medication safety, wound care & Support at Home. Call 1300 919 663.'
+  } else if (suburb === 'floreat') {
+    pageTitle = 'Home Care Services Floreat & Wembley Downs WA | In-Home RN | Care N Cure'
+    pageDesc = 'AHPRA Registered Nurses delivering in-home aged care & post-hospital support across Floreat & Wembley Downs from $110/hr ($0 travel fees). 24–48h start. Call 1300 919 663.'
+  } else if (suburb === 'inglewood') {
+    pageTitle = 'In-Home Nursing Inglewood, Maylands & Bedford WA | Care N Cure'
+    pageDesc = 'Dedicated AHPRA Registered Nurse visits in Inglewood, Maylands & Bedford from $110/hr with $0 travel fees. Sterile dressings, injections & Support at Home. Call 1300 919 663.'
+  } else if (suburb === 'forrestdale') {
+    pageTitle = 'Aged Care & In-Home Nursing Forrestdale WA | 24–48h Start | Care N Cure'
+    pageDesc = 'In-home aged care & registered nurse visits in Forrestdale, Hilbert & Piara Waters (10 mins from Gosnells HQ) with $0 travel fees. Call 1300 919 663.'
   } else if (suburb === 'byford') {
     pageTitle = 'Home Care & In-Home Aged Care Byford WA | $0 Travel · 24–48h Start | Care N Cure'
     pageDesc = 'In-home aged care & registered nurse visits in Byford & Serpentine-Jarrahdale from $110/hr with $0 travel surcharges. One dedicated RN coordinator. Call 1300 919 663.'
@@ -707,41 +722,27 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
   const customKeywords = [
     `aged care ${data.name.toLowerCase()}`,
     `home care ${data.name.toLowerCase()}`,
+    `home care services ${data.name.toLowerCase()}`,
     `community nursing care ${data.name.toLowerCase()}`,
     `aged care at home ${data.name.toLowerCase()}`,
-    `carers for elderly ${data.name.toLowerCase()}`,
     `support at home ${data.name.toLowerCase()}`,
     `home care packages ${data.name.toLowerCase()}`,
     `ndis nursing ${data.name.toLowerCase()}`,
-    `ndis nurse ${data.name.toLowerCase()}`,
-    `disability care ${data.name.toLowerCase()}`,
-    `home nurse ${data.name.toLowerCase()}`,
-    `at home nurse ${data.name.toLowerCase()}`,
-    `nurse at home ${data.name.toLowerCase()}`,
-    `in home nursing ${data.name.toLowerCase()}`,
-    `registered nurse home visit ${data.name.toLowerCase()}`,
-    `aged care in home support ${data.name.toLowerCase()}`,
-    `home care nurse ${data.name.toLowerCase()}`,
     `private nurse ${data.name.toLowerCase()}`,
-    `wound care nurse ${data.name.toLowerCase()}`,
+    `wound care ${data.name.toLowerCase()}`,
   ]
 
   if (suburb === 'rockingham') {
     customKeywords.push(
       'community nursing care baldivis',
       'community nursing care rockingham',
-      'at home nurse baldivis',
-      'home nurse rockingham',
-      'nurse at home rockingham',
-      'in home nursing rockingham'
+      'at home nurse baldivis'
     )
-  } else if (suburb === 'joondalup') {
+  } else if (suburb === 'joondalup' || suburb === 'joondanna') {
     customKeywords.push(
-      'home nurse joondalup',
-      'nurse at home joondalup',
-      'in home nursing joondalup',
-      'aged care joondalup',
-      'private nurse joondalup'
+      'home care north of the river',
+      'home care northern suburbs perth',
+      `in home nursing ${data.name.toLowerCase()}`
     )
   } else if (suburb === 'south-perth') {
     customKeywords.push(
@@ -795,40 +796,41 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
     notFound()
   }
 
+  const isRegional = ['bunbury', 'busselton', 'albany', 'geraldton'].includes(suburb)
+  const isNorthOfRiver = ['Inner North', 'Northern Suburbs'].includes(data.region)
+
   const faqs = [
     {
-      question: `Is there an at-home nurse near me in ${data.name}, Perth?`,
+      question: `Is there an at-home nurse near me in ${data.name}, WA?`,
       answer:
         suburb === 'armadale'
-          ? 'Yes. Care N Cure registered nurses travel directly to your door in Armadale, Kelmscott, Seville Grove, Mount Nasura, Mount Richon, and Champion Lakes. You do not need a GP referral — simply call 1300 919 663 and we arrange a clinical intake assessment within 24–48 hours.'
-          : `Yes. Care N Cure is a Perth-based in-home nursing practice. Our AHPRA Registered Nurses travel to ${data.name} and surrounding suburbs for clinical visits. No referral is required. Call 1300 919 663 and we will arrange an intake within 24–48 hours.`,
+          ? 'Yes. Care N Cure AHPRA Registered Nurses travel directly to your door in Armadale, Kelmscott, Seville Grove, Mount Nasura, Mount Richon, and Champion Lakes (approx. 12 mins from our Gosnells HQ) with $0 travel surcharges. Call 1300 919 663 for an assessment within 24–48 hours.'
+          : isRegional
+          ? `Yes. Care N Cure provides AHPRA Registered Nurse in-home care across ${data.name} (${data.region}) and surrounding ${data.surroundingSuburbs}, coordinating discharges with ${data.nearestHospital}. Call 1300 919 663 to confirm scheduling — no GP referral is required.`
+          : `Yes. Care N Cure is headquartered at 2232B Albany Hwy, Gosnells WA 6110, and our AHPRA Registered Nurses visit ${data.name} (${data.region}) and surrounding ${data.surroundingSuburbs} with $0 travel surcharges within 50km. No referral is required — call 1300 919 663 to arrange intake within 24–48 hours.`,
     },
     {
-      question: `What aged care in-home support is available in ${data.name}?`,
-      answer: `We provide comprehensive aged care in-home support for seniors in ${data.name}, including clinical nursing assessments, wound dressing, medication safety, subcutaneous injections, catheter management, and health monitoring. Services can be paid privately or funded through Support at Home (which replaced Home Care Packages on 1 November 2025), NDIS or DVA.`,
+      question: `What aged care in-home support is available in ${data.name}? (Is this a residential nursing home?)`,
+      answer: `Care N Cure provides 100% in-home care only (we are not a residential nursing home or accommodation facility). Our Registered Nurses visit seniors at home in ${data.name} for clinical nursing assessments, wound dressing, medication safety, subcutaneous injections, catheter care, dementia nursing, and health monitoring — funded privately or through Support at Home (0% clinical contribution), NDIS, or DVA.`,
     },
     {
-      question: `We're still waiting for a My Aged Care assessment — can care start in ${data.name} now?`,
-      answer: `Yes. Many ${data.name} families start with private nursing visits while they wait for their My Aged Care assessment or Support at Home budget, then continue with the same nurse once funding is in place. You can register with My Aged Care on 1800 200 422 — we are happy to explain the steps.`,
+      question: `Can care start in ${data.name} while waiting for a My Aged Care assessment or hospital discharge from ${data.nearestHospital}?`,
+      answer: `Yes. Many ${data.name} families start with private nursing visits within 24–48 hours (including post-discharge handovers from ${data.nearestHospital}) while waiting for My Aged Care (1800 200 422) or Support at Home approval, then keep the exact same Registered Nurse once funding starts.`,
     },
     {
-      question: `Do you provide in-home nursing services across ${data.name} and nearby suburbs?`,
+      question: `How does Care N Cure travel to ${data.name} and surrounding ${data.surroundingSuburbs}?`,
       answer:
-        suburb === 'armadale'
-          ? 'Yes. Care N Cure registered nurses travel directly to homes across Armadale, Kelmscott, Seville Grove, Mount Nasura, Mount Richon, Roleystone, Bedfordale, Wungong, and Champion Lakes. Initial clinical assessments are arranged within 24–48 hours of enquiry.'
-          : `Yes. Care N Cure registered nurses travel to ${data.name} and the surrounding area. Call us on 1300 919 663 to confirm availability and book an initial assessment.`,
+        isRegional
+          ? `We coordinate scheduled in-home clinical nursing visits across ${data.name} and nearby ${data.surroundingSuburbs}, with transparent rates and regional scheduling terms confirmed upfront in writing before care commences.`
+          : `We dispatch Registered Nurses from our verified Gosnells HQ across ${data.name} and ${data.surroundingSuburbs} with $0 metro travel fees within our 50km radius${isNorthOfRiver ? ' (covering all Perth North of the River suburbs)' : ''}. Call 1300 919 663 to book.`,
     },
     {
-      question: 'Are your nurses fully registered with AHPRA?',
-      answer: 'Yes. All nurses at Care N Cure are registered with the Australian Health Practitioner Regulation Agency (AHPRA) and hold current registration as Registered Nurses. Our founder Jinu has 10+ years of clinical experience.',
+      question: 'Are your nurses registered with AHPRA, and do we get the same nurse?',
+      answer: `Yes. Every nurse is AHPRA-registered, and Care N Cure assigns One Dedicated Nurse Coordinator per client in ${data.name} — unlike corporate agencies that rotate casual support workers.`,
     },
     {
-      question: `How quickly can a nurse visit me in ${data.name}?`,
-      answer: `We arrange an initial clinical assessment within 24–48 hours of enquiry for clients in ${data.name}. For urgent post-discharge situations, call us directly on 1300 919 663 and we will prioritise your intake.`,
-    },
-    {
-      question: 'What does in-home nursing cost?',
-      answer: 'Standard weekday clinical visits typically range from $110 to $160 per hour, depending on care complexity. Private nursing is available as a private-pay service. We also support clients with Support at Home budgets (formerly Home Care Packages), NDIS, and DVA funding. Under Support at Home, clinical care such as nursing does not attract a participant contribution. Call us to discuss your situation.',
+      question: `What does an in-home nurse cost in ${data.name}?`,
+      answer: `Standard weekday clinical Registered Nurse visits are $110–$160/hr (vs $140–$195+/hr typical WA agency rates), with $0 metro travel fees within 50km and 0% participant contribution for clinical nursing under Support at Home.`,
     },
   ]
 
@@ -881,10 +883,27 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                     Local team: {data.id === 'gosnells' ? 'Care N Cure Headquarters & Clinical Hub (2232B Albany Hwy)' : `${data.name} is ${data.fromBase} from our Gosnells headquarters`}
                   </p>
                 )}
-                <div className="bg-teal-subtle/40 p-5 rounded-xl border border-teal-border mt-4">
+                <div className="bg-teal-subtle/40 p-5 rounded-xl border border-teal-border mt-4 space-y-3">
                   <p className="text-navy font-semibold text-sm leading-relaxed">
-                    <strong>Looking for an at-home nurse near you in {data.name}?</strong> Care N Cure AHPRA Registered Nurses travel directly to your door — no referral required. We provide aged care in-home support, wound dressing, medication administration, and post-hospital recovery nursing. Call <a href="tel:1300919663" className="text-teal-text hover:underline font-bold">1300 919 663</a> for a same-day intake discussion.
+                    <strong>Looking for an at-home nurse near you in {data.name}?</strong> Care N Cure AHPRA Registered Nurses travel directly to your door — no referral required. We provide aged care in-home support, wound dressing, medication administration, and post-hospital recovery nursing from <strong>$110/hr</strong> with <strong>$0 travel fees</strong> within 50km.
                   </p>
+                  <div className="flex flex-wrap gap-2">
+                    <a
+                      href="tel:1300919663"
+                      className="inline-flex items-center gap-1.5 bg-navy hover:bg-navy-light text-white font-bold text-xs px-3.5 py-2 rounded-lg transition-colors"
+                    >
+                      <Phone className="w-3.5 h-3.5 text-teal-accent" />
+                      Call 1300 919 663
+                    </a>
+                    <a
+                      href={`https://wa.me/61481748516?text=${encodeURIComponent(`Hi Care N Cure, I would like to enquire about in-home nursing in ${data.name}.`)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs px-3.5 py-2 rounded-lg transition-colors"
+                    >
+                      WhatsApp RN
+                    </a>
+                  </div>
                 </div>
 
                 <p className="text-body leading-relaxed mt-3">
@@ -980,7 +999,26 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                   </div>
                   <div>
                     <h3 className="text-navy font-bold text-base">&ldquo;Are you actually local?&rdquo;</h3>
-                    <p className="mt-1">Yes. We are a Perth nursing practice headquartered at 2232B Albany Hwy, Gosnells WA 6110, rated 5.0 on Google by local families. {data.id === 'gosnells' ? 'Gosnells is our clinical headquarters and primary dispatch base.' : (data.fromBase ? `${data.name} is ${data.fromBase} from our Gosnells headquarters.` : `We visit ${data.name} and nearby ${data.surroundingSuburbs} regularly.`)}</p>
+                    <p className="mt-1">
+                      Yes. We are a verified Perth nursing practice headquartered at 2232B Albany Hwy, Gosnells WA 6110, rated{' '}
+                      <a
+                        href="https://share.google/TWCuyt9lv2XjOgTxH"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-teal-text font-semibold hover:underline"
+                      >
+                        ★ 5.0 on Google
+                      </a>{' '}
+                      by local families. {data.id === 'gosnells' ? 'Gosnells is our clinical headquarters and primary dispatch base.' : (data.fromBase ? `${data.name} is ${data.fromBase} from our Gosnells headquarters.` : `We visit ${data.name} and nearby ${data.surroundingSuburbs} regularly.`)}
+                      {isNorthOfRiver && (
+                        <>
+                          {' '}See our{' '}
+                          <Link href="/home-care-north-of-the-river" className="text-teal-text font-semibold hover:underline">
+                            Perth North of the River Nursing Hub
+                          </Link>.
+                        </>
+                      )}
+                    </p>
                   </div>
                 </div>
               </div>

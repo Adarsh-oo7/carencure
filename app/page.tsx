@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { HeroSection } from '@/components/sections/hero'
 import { TrustBar } from '@/components/sections/trust-bar'
 import { ServicesGrid } from '@/components/sections/services-grid'
@@ -18,10 +19,10 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Care Services WA & Private Home Nurse Perth | Care N Cure',
+    absolute: 'Home Care Nurse & Nursing Care Services Perth | Care N Cure',
   },
   description:
-    'Nurse-led home care services in Perth & WA from $110/hr with $0 travel fees within 50km. Dedicated AHPRA Registered Nurse for aged care, wound care & Support at Home. Start in 24–48h. Call 1300 919 663.',
+    'Perth nurse-led home care services & home nursing from $110/hr with $0 travel fees within 50km. Dedicated AHPRA Registered Nurse for aged care, wound care & Support at Home (0% clinical co-pay). Start in 24–48h. Call 1300 919 663.',
   keywords: [
     'home care services wa',
     'home care providers perth',
@@ -155,6 +156,38 @@ export default function HomePage() {
 
       <TrustBar />
 
+      {/* Verified GMB + Transparent Perth Rate Strip */}
+      <section className="py-5 bg-navy text-white border-y border-navy-light/40" aria-label="Verified Perth practice rates and Google rating">
+        <div className="section-container flex flex-col lg:flex-row items-center justify-between gap-4 text-center lg:text-left">
+          <div className="space-y-1">
+            <p className="text-xs font-bold uppercase tracking-wider text-teal-accent">
+              Verified Google Business Profile · 2232B Albany Hwy, Gosnells WA
+            </p>
+            <p className="text-sm sm:text-base font-semibold text-white">
+              Registered Nurse Visits <span className="text-teal-accent">$110–$160/hr</span> (vs $140–$195+/hr WA providers) · <span className="text-teal-accent">$0 Travel</span> (North &amp; South Perth, 50km)
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+            <a
+              href="https://share.google/TWCuyt9lv2XjOgTxH"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs px-3.5 py-2.5 rounded-xl border border-white/20 transition-colors"
+              id="home-gbp-verify-link"
+            >
+              ★ 5.0 Verified Google Profile
+            </a>
+            <a
+              href="tel:1300919663"
+              className="inline-flex items-center gap-1.5 bg-teal-accent hover:bg-teal-dark text-navy font-extrabold text-xs px-4 py-2.5 rounded-xl transition-colors"
+              id="home-banner-call"
+            >
+              Call 1300 919 663
+            </a>
+          </div>
+        </div>
+      </section>
+
       <div id="services">
         <ServicesGrid />
       </div>
@@ -172,6 +205,37 @@ export default function HomePage() {
       <FoundersPreview />
 
       <PatientStorySection />
+
+      {/* Direct Care Pathways & Corridor Hubs */}
+      <section className="py-12 bg-surface border-t border-border" aria-label="Explore Care Pathways and Regional Hubs">
+        <div className="section-container">
+          <div className="text-center max-w-2xl mx-auto mb-8">
+            <p className="section-label mb-2">Fast Care Pathways Across Perth</p>
+            <h2 className="text-navy text-2xl sm:text-3xl font-bold">
+              Direct Clinical Pages &amp; Transparent Pricing
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
+            {[
+              { title: 'Aged Care Agency Perth', desc: 'In-home senior support (not a facility) & Support at Home 0% co-pay', href: '/aged-care-at-home-perth' },
+              { title: 'Private Nurse at Home Perth', desc: 'From $110/hr · Injections, clinical reviews & 1-on-1 RN visits', href: '/private-nursing' },
+              { title: 'Home Care North of the River', desc: 'Joondalup, Joondanna, Scarborough, Duncraig & Inner North ($0 travel)', href: '/home-care-north-of-the-river' },
+              { title: 'Hospital Discharge Nursing', desc: 'Urgent 24–48h nurse intake from Fiona Stanley, SCGH & Royal Perth', href: '/hospital-discharge-care-perth' },
+              { title: 'Private Nursing Rates & Comparison', desc: '$110–$160/hr weekday RN vs $140–$195+/hr typical WA providers', href: '/pricing' },
+              { title: 'Wound, Dementia & Palliative Care', desc: 'Specialist AHPRA nursing with One Dedicated Nurse Coordinator', href: '/palliative-care-perth' },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="bg-white p-5 rounded-2xl border border-border hover:border-teal-accent hover:shadow-md transition-all block"
+              >
+                <p className="text-navy font-bold text-base">{item.title} →</p>
+                <p className="text-body text-xs mt-1 leading-relaxed">{item.desc}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <ServiceAreas />
 

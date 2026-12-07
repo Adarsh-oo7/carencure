@@ -3,6 +3,7 @@
 // All JSON-LD structured data for Google Rich Results
 // ============================================================
 
+const GBP_URL = 'https://share.google/TWCuyt9lv2XjOgTxH'
 const SITE_URL = 'https://carencure.com.au'
 const PHONE = '1300 919 663'
 const PHONE_SCHEMA = '+611300919663'
@@ -45,10 +46,9 @@ export function MedicalBusinessSchema() {
         taxID: '87152479362',
         alternateName: ['Care N Cure Nursing Care Services', 'Care N Cure', 'The Nurse Who Knows You'],
         url: SITE_URL,
+        hasMap: GBP_URL,
         sameAs: [
-          'https://share.google/AFv5vHsJl8uVnocto',
-          'https://morningpost.com.au/perth/local/home-care/',
-          'https://www.agedcareatlas.com.au/facility/8d37dcb0-87a1-4b3c-8938-18ec302c083e',
+          GBP_URL,
           'https://www.instagram.com/carencurenursing/',
         ],
         logo: {
@@ -302,9 +302,7 @@ export function OrganizationSchema() {
     taxID: '87152479362',
     url: SITE_URL,
     sameAs: [
-      'https://share.google/AFv5vHsJl8uVnocto',
-      'https://morningpost.com.au/perth/local/home-care/',
-      'https://www.agedcareatlas.com.au/facility/8d37dcb0-87a1-4b3c-8938-18ec302c083e',
+      GBP_URL,
       'https://www.instagram.com/carencurenursing/',
     ],
     logo: {
@@ -349,6 +347,7 @@ export function LocalBusinessSchema() {
     description:
       'In-home nursing care by registered nurses. Gosnells & Greater Perth, WA. Dedicated nurse coordinators for private nursing, aged care at home, wound care, medication management, and post-hospital support.',
     url: SITE_URL,
+    hasMap: GBP_URL,
     image: `${SITE_URL}/logo.png`,
     telephone: PHONE_SCHEMA,
     email: EMAIL,
@@ -645,6 +644,7 @@ const suburbGeo: Record<string, SuburbGeoData> = {
   scarborough:     { lat: -31.895,  lng: 115.762,  postCode: '6019', nearbySuburbs: 'Trigg, Doubleview, Wembley Downs' },
   sorrento:        { lat: -31.822,  lng: 115.748,  postCode: '6020', nearbySuburbs: 'Hillarys, Marmion, Duncraig' },
   duncraig:        { lat: -31.827,  lng: 115.777,  postCode: '6023', nearbySuburbs: 'Carine, Greenwood, Padbury' },
+  joondanna:       { lat: -31.908,  lng: 115.839,  postCode: '6060', nearbySuburbs: 'Tuart Hill, Yokine, Osborne Park, Coolbinia' },
   karrinyup:       { lat: -31.874,  lng: 115.782,  postCode: '6018', nearbySuburbs: 'Gwelup, Innaloo, Stirling' },
   como:            { lat: -32.001,  lng: 115.864,  postCode: '6152', nearbySuburbs: 'Manning, Salter Point, South Perth' },
   bicton:          { lat: -32.030,  lng: 115.783,  postCode: '6157', nearbySuburbs: 'Palmyra, Attadale, East Fremantle' },
@@ -652,6 +652,17 @@ const suburbGeo: Record<string, SuburbGeoData> = {
   'shenton-park':  { lat: -31.961,  lng: 115.803,  postCode: '6008', nearbySuburbs: 'Daglish, Subiaco, Jolimont' },
   dalkeith:        { lat: -32.001,  lng: 115.801,  postCode: '6009', nearbySuburbs: 'Nedlands, Claremont, Crawley' },
   'city-beach':    { lat: -31.936,  lng: 115.761,  postCode: '6015', nearbySuburbs: 'Floreat, Wembley Downs, Scarborough' },
+  harrisdale:      { lat: -32.121,  lng: 115.932,  postCode: '6112', nearbySuburbs: 'Piara Waters, Southern River, Canning Vale' },
+  byford:          { lat: -32.218,  lng: 116.007,  postCode: '6122', nearbySuburbs: 'Armadale, Cardup, Darling Downs' },
+  'piara-waters':  { lat: -32.126,  lng: 115.918,  postCode: '6112', nearbySuburbs: 'Harrisdale, Southern River, Cockburn Central' },
+  thornlie:        { lat: -32.059,  lng: 115.959,  postCode: '6108', nearbySuburbs: 'Langford, Canning Vale, Gosnells' },
+  'southern-river':{ lat: -32.104,  lng: 115.948,  postCode: '6110', nearbySuburbs: 'Harrisdale, Huntingdale, Gosnells' },
+  forrestdale:     { lat: -32.155,  lng: 115.944,  postCode: '6112', nearbySuburbs: 'Piara Waters, Harrisdale, Hilbert' },
+  willetton:       { lat: -32.054,  lng: 115.882,  postCode: '6155', nearbySuburbs: 'Riverton, Rossmoyne, Bull Creek' },
+  kelmscott:       { lat: -32.117,  lng: 116.013,  postCode: '6111', nearbySuburbs: 'Armadale, Camillo, Champion Lakes' },
+  'cockburn-central':{ lat: -32.123, lng: 115.858, postCode: '6164', nearbySuburbs: 'Success, Atwell, Aubin Grove' },
+  'bull-creek':    { lat: -32.057,  lng: 115.856,  postCode: '6149', nearbySuburbs: 'Leeming, Bateman, Murdoch' },
+  melville:        { lat: -32.041,  lng: 115.805,  postCode: '6156', nearbySuburbs: 'Alfred Cove, Palmyra, Myaree' },
   baldivis:        { lat: -32.336,  lng: 115.811,  postCode: '6171', nearbySuburbs: 'Wellard, Warnbro, Rockingham, Karnup' },
   maddington:      { lat: -32.052,  lng: 115.989,  postCode: '6109', nearbySuburbs: 'Orange Grove, Martin, Kenwick, Gosnells' },
   kenwick:         { lat: -32.036,  lng: 115.975,  postCode: '6107', nearbySuburbs: 'Wattle Grove, Maddington, Beckenham' },
@@ -698,42 +709,53 @@ export function SuburbPageSchema({ suburb, url }: { suburb: string; url: string 
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': ['LocalBusiness', 'MedicalBusiness'],
-        '@id': `${SITE_URL}${url}#localbusiness`,
-        name: `Care N Cure - Private Nursing ${suburb}`,
-        alternateName: `The Nurse Who Knows You - ${suburb}`,
-        url: `${SITE_URL}${url}`,
-        description: `Registered nurse home care services in ${regionLabel}. Private nursing, wound care, and medication management with dedicated nurse coordinators serving ${suburb} and nearby ${geo.nearbySuburbs}.`,
+        '@type': 'MedicalOrganization',
+        '@id': `${SITE_URL}/#medicalorg`,
+        name: 'CARE N CURE NURSING CARE SERVICES',
+        legalName: 'CARE N CURE NURSING CARE SERVICES',
+        taxID: '87152479362',
+        url: SITE_URL,
+        hasMap: GBP_URL,
+        sameAs: [GBP_URL, 'https://www.instagram.com/carencurenursing/'],
+        telephone: PHONE_SCHEMA,
+        email: EMAIL,
         address: {
           '@type': 'PostalAddress',
-          addressLocality: suburb,
-          addressRegion: 'WA',
-          addressCountry: 'AU',
-          postalCode: geo.postCode,
+          ...ADDRESS,
         },
         geo: {
           '@type': 'GeoCoordinates',
-          latitude: geo.lat,
-          longitude: geo.lng,
+          latitude: -32.0713,
+          longitude: 116.0021,
         },
-        telephone: PHONE_SCHEMA,
-        email: EMAIL,
-        areaServed: {
-          '@type': 'GeoCircle',
-          geoMidpoint: {
-            '@type': 'GeoCoordinates',
-            latitude: geo.lat,
-            longitude: geo.lng,
-          },
-          geoRadius: isRegional ? '25000' : '8000',
-          description: `${suburb}, ${geo.nearbySuburbs}`,
-        },
-        priceRange: '$$',
-        openingHours: ['Mo-Fr 09:00-18:00', 'Sa-Su 09:00-17:00'],
-        hasMap: `https://www.google.com/maps/search/Care+N+Cure+${encodeURIComponent(suburb)}+WA`,
-        parentOrganization: {
+      },
+      {
+        '@type': 'Service',
+        '@id': `${SITE_URL}${url}#service`,
+        name: `In-Home Nursing & Aged Care in ${suburb}`,
+        serviceType: ['Private In-Home Nursing Care', 'Aged Care at Home', 'Community Nursing', 'Support at Home Clinical Nursing'],
+        url: `${SITE_URL}${url}`,
+        description: `AHPRA Registered Nurse home care services in ${regionLabel}. Private nursing, wound care, and medication management with dedicated nurse coordinators serving ${suburb} and nearby ${geo.nearbySuburbs} from our Gosnells WA 6110 headquarters.`,
+        provider: {
           '@id': `${SITE_URL}/#medicalorg`,
         },
+        areaServed: [
+          {
+            '@type': 'City',
+            name: suburb,
+            containedInPlace: { '@type': 'State', name: 'Western Australia' },
+          },
+          {
+            '@type': 'GeoCircle',
+            geoMidpoint: {
+              '@type': 'GeoCoordinates',
+              latitude: geo.lat,
+              longitude: geo.lng,
+            },
+            geoRadius: isRegional ? '25000' : '8000',
+            description: `${suburb} (${geo.postCode}), ${geo.nearbySuburbs}`,
+          },
+        ],
       },
       {
         '@type': 'BreadcrumbList',

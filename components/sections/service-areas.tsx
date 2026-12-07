@@ -73,21 +73,21 @@ export function ServiceAreas() {
           <h2 id="areas-heading" className="text-white text-3xl font-bold mb-4">Perth Metropolitan Suburbs & Regional WA Hubs We Cover</h2>
           <div className="w-12 h-1 rounded-full mx-auto mb-5" style={{ background: 'var(--teal-accent)' }} />
           <p style={{ color: 'rgba(255,255,255,0.85)' }} className="max-w-2xl mx-auto text-lg leading-relaxed">
-            Care N Cure provides registered nurse home visits within a <strong>50km radius</strong> of our Gosnells headquarters with <strong>ZERO travel surcharges</strong>, plus scheduled home nursing visits and hospital transition care across key regional Western Australia centres.
+            Care N Cure provides registered nurse home visits across <strong>North of the River</strong> (Joondalup, Joondanna, Scarborough), <strong>Western Suburbs</strong>, and <strong>South-East &amp; Coastal Perth</strong> within a <strong>50km radius</strong> of our Gosnells headquarters (<strong>2232B Albany Hwy</strong>) with <strong>ZERO travel surcharges</strong>, plus regional WA hubs.
           </p>
         </div>
 
-        {/* Embedded Interactive Google Map */}
+        {/* Embedded Interactive Google Map — Verified Gosnells HQ */}
         <div className="mb-12 rounded-2xl overflow-hidden shadow-2xl border border-white/10">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3378.6854087778297!2d115.92314007624874!3d-32.131797273939895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4b2039026a9c40ab%3A0x33a1d36ebabfec5b!2sCARE%20N%20CURE%20NURSING%20CARE%20SERVICES!5e0!3m2!1sen!2sin!4v1785132131562!5m2!1sen!2sin"
+            src="https://maps.google.com/maps?q=Care%20N%20Cure%20Nursing%20Care%20Services%2C%202232B%20Albany%20Hwy%2C%20Gosnells%20WA%206110&t=&z=13&ie=UTF8&iwloc=&output=embed"
             width="100%"
             height="420"
             style={{ border: 0 }}
             allowFullScreen={true}
             loading="lazy"
             referrerPolicy="strict-origin-when-cross-origin"
-            title="Care N Cure Nursing Care Services Perth Location & 50km Service Area"
+            title="Care N Cure Nursing Care Services — 2232B Albany Hwy, Gosnells WA 6110 & 50km Perth Service Radius"
             className="w-full h-[380px] md:h-[450px]"
           />
         </div>
@@ -122,16 +122,37 @@ export function ServiceAreas() {
         {/* Guarantee Banner */}
         <div className="text-center space-y-4 pt-4 border-t border-white/10">
           <p className="text-white/80 text-sm font-medium">
-            ✨ <strong>Transparent Local Coverage:</strong> Dedicated registered nurse home visits across the Perth metropolitan area with travel terms confirmed upfront during intake.
+            ✨ <strong>Transparent Local Coverage:</strong> Dedicated registered nurse home visits across Perth North &amp; South with $0 travel fees within 50km of 2232B Albany Hwy, Gosnells.
           </p>
-          <Link
-            href="/locations"
-            className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-xl transition-all shadow-lg hover:brightness-110"
-            style={{ background: 'var(--teal-accent)', color: 'var(--navy-dark)', minHeight: 48 }}
-          >
-            Explore all locations & regional hubs
-            <ArrowRight className="w-5 h-5" />
-          </Link>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/locations"
+              className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-xl transition-all shadow-lg hover:brightness-110"
+              style={{ background: 'var(--teal-accent)', color: 'var(--navy-dark)', minHeight: 48 }}
+            >
+              Explore all locations &amp; regional hubs
+              <ArrowRight className="w-5 h-5" />
+            </Link>
+            <Link
+              href="/home-care-north-of-the-river"
+              className="inline-flex items-center gap-2 font-semibold px-5 py-3 rounded-xl border border-white/25 bg-white/10 text-white hover:bg-white/20 transition-all"
+              style={{ minHeight: 48 }}
+            >
+              <span>North of the River Hub</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <a
+              href="https://share.google/TWCuyt9lv2XjOgTxH"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 font-semibold px-5 py-3 rounded-xl border border-white/25 bg-white/10 text-white hover:bg-white/20 transition-all"
+              style={{ minHeight: 48 }}
+              id="service-areas-gbp-link"
+            >
+              <span>★ 5.0 Verified Google Business Profile</span>
+              <ArrowRight className="w-4 h-4" />
+            </a>
+          </div>
         </div>
 
       </div>

@@ -183,7 +183,7 @@ export function Footer() {
                 <p className="text-white/50 text-xs font-semibold uppercase tracking-wider">Connect With Us</p>
                 <div className="grid grid-cols-2 gap-y-3 gap-x-2">
                   <a
-                    href="https://share.google/AFv5vHsJl8uVnocto"
+                    href="https://share.google/TWCuyt9lv2XjOgTxH"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Care N Cure Google 5-Star Profile and Reviews"

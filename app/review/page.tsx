@@ -29,7 +29,7 @@ export default function ReviewPage() {
 
       <section className="section-py bg-surface">
         <div className="section-container max-w-4xl">
-          <ReviewFunnel googleReviewUrl="https://share.google/AFv5vHsJl8uVnocto" />
+          <ReviewFunnel googleReviewUrl="https://share.google/TWCuyt9lv2XjOgTxH" />
 
           {/* Practice Trust Summary */}
           <div className="mt-12 p-6 rounded-2xl bg-white border border-border shadow-sm text-center">

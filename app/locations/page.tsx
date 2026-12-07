@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { PageHeader } from '@/components/page-header'
 import { SuburbCard } from '@/components/suburb-card'
 import { CTASection } from '@/components/sections/cta'
@@ -223,7 +224,11 @@ export default function LocationsPage() {
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Northern Corridor & Western Suburbs</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Clinical post-operative surgical nursing, hospital transitions from SCGH and Hollywood Private, sterile wound care, and companion elderly care across Joondalup and the western coastal suburbs.
+              Clinical post-operative surgical nursing, hospital transitions from SCGH, Osborne Park, Joondalup Health Campus &amp; Hollywood Private, sterile wound care, and companion elderly care across{' '}
+              <Link href="/home-care-north-of-the-river" className="text-teal-text font-bold underline hover:text-navy">
+                North of the River Perth
+              </Link>{' '}
+              and the western coastal suburbs.
             </p>
           </div>
 

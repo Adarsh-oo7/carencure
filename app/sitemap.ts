@@ -246,6 +246,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/home-care-north-of-the-river`,
+      lastModified: NOW,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
       url: `${BASE_URL}/about`,
       lastModified: NOW,
       changeFrequency: 'monthly',
