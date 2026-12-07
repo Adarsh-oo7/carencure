@@ -135,11 +135,15 @@ export function CTASection({
             <a
               href={PHONE_HREF}
               onClick={() => trackPhoneClick('bottom_cta')}
-              className="btn-phone text-sm sm:text-base w-full sm:w-auto justify-center cursor-pointer inline-flex items-center gap-2 font-extrabold shadow-2xl hover:scale-[1.02] transition-all"
+              className="btn-phone text-[14px] sm:text-base w-full sm:w-auto justify-center cursor-pointer inline-flex items-center gap-2 font-extrabold shadow-2xl hover:scale-[1.02] transition-all whitespace-nowrap px-4 sm:px-6"
               id="cta-call-btn"
             >
               <Phone className="w-5 h-5 flex-shrink-0 animate-pulse text-navy" />
-              <span>Call Nurse Desk: 1300 919 663</span>
+              <span>
+                <span className="hidden min-[410px]:inline">Call Nurse Desk: </span>
+                <span className="min-[410px]:hidden">Call: </span>
+                1300 919 663
+              </span>
             </a>
             <a
               href={WHATSAPP_HREF}
@@ -154,7 +158,7 @@ export function CTASection({
             <Link
               href={secondaryLink?.href || '/contact'}
               onClick={() => trackConsultationRequest('bottom_cta')}
-              className="btn-outline-white text-sm sm:text-base w-full sm:w-auto justify-center inline-flex items-center gap-2"
+              className="btn-outline-white text-[14px] sm:text-base w-full sm:w-auto justify-center inline-flex items-center gap-2 whitespace-nowrap px-4 sm:px-6"
               id="cta-book-btn"
             >
               <span>{secondaryLink?.text || 'Book Free Assessment'}</span>

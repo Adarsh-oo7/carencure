@@ -127,30 +127,30 @@ export function ServiceAreas() {
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/locations"
-              className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-xl transition-all shadow-lg hover:brightness-110"
+              className="inline-flex items-center justify-center gap-2 font-semibold text-[14px] sm:text-base px-4 sm:px-6 py-3 rounded-xl transition-all shadow-lg hover:brightness-110 whitespace-nowrap"
               style={{ background: 'var(--teal-accent)', color: 'var(--navy-dark)', minHeight: 48 }}
             >
-              Explore all locations &amp; regional hubs
-              <ArrowRight className="w-5 h-5" />
+              <span>Explore All Perth Locations</span>
+              <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />
             </Link>
             <Link
               href="/home-care-north-of-the-river"
-              className="inline-flex items-center gap-2 font-semibold px-5 py-3 rounded-xl border border-white/25 bg-white/10 text-white hover:bg-white/20 transition-all"
+              className="inline-flex items-center justify-center gap-2 font-semibold text-[14px] sm:text-base px-4 sm:px-5 py-3 rounded-xl border border-white/25 bg-white/10 text-white hover:bg-white/20 transition-all whitespace-nowrap"
               style={{ minHeight: 48 }}
             >
               <span>North of the River Hub</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 shrink-0" />
             </Link>
             <a
               href="https://share.google/TWCuyt9lv2XjOgTxH"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 font-semibold px-5 py-3 rounded-xl border border-white/25 bg-white/10 text-white hover:bg-white/20 transition-all"
+              className="inline-flex items-center justify-center gap-2 font-semibold text-[14px] sm:text-base px-4 sm:px-5 py-3 rounded-xl border border-white/25 bg-white/10 text-white hover:bg-white/20 transition-all whitespace-nowrap"
               style={{ minHeight: 48 }}
               id="service-areas-gbp-link"
             >
-              <span>★ 5.0 Verified Google Business Profile</span>
-              <ArrowRight className="w-4 h-4" />
+              <span>★ 5.0 Google Business Profile</span>
+              <ArrowRight className="w-4 h-4 shrink-0" />
             </a>
           </div>
         </div>

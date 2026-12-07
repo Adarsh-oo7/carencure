@@ -131,10 +131,10 @@ export function Navigation() {
         style={{ overflow: 'visible' }}
       >
         {/* Top Utility / Credential Bar — Clean, Stable & Responsive */}
-        <div className="bg-navy-dark text-white py-1.5 text-xs border-b border-navy-light/40 relative z-50">
-          <div className="section-container flex items-center justify-between gap-3">
+        <div className="bg-navy-dark text-white py-1 text-[11px] leading-tight border-b border-navy-light/40 relative z-50">
+          <div className="section-container flex items-center justify-between gap-2">
             {/* Left: Key Credentials */}
-            <div className="hidden md:flex items-center gap-4 lg:gap-5 text-[11px] lg:text-xs text-white/90 font-medium whitespace-nowrap">
+            <div className="hidden md:flex items-center gap-3 lg:gap-4 text-[11px] text-white/90 font-medium whitespace-nowrap min-w-0">
               <span className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-teal-accent shrink-0" />
                 ★ 5.0 Google Rated · AHPRA RNs
@@ -145,7 +145,7 @@ export function Navigation() {
               </span>
               <span className="hidden xl:inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-teal-accent shrink-0" />
-                0% SaH Clinical Co-Pay (Trilogy Care Partner)
+                0% SaH Clinical Co-Pay (Trilogy Partner)
               </span>
             </div>
 
@@ -156,15 +156,15 @@ export function Navigation() {
             </div>
 
             {/* Right: Phone & Location Quick Info (Desktop / Tablet) */}
-            <div className="hidden sm:flex items-center gap-3 lg:gap-4 text-[11px] lg:text-xs font-semibold shrink-0 whitespace-nowrap">
-              <span className="hidden lg:inline text-white/70">Gosnells HQ • All Perth Suburbs</span>
+            <div className="hidden sm:flex items-center gap-3 text-[11px] font-semibold shrink-0 whitespace-nowrap">
+              <span className="hidden xl:inline text-white/75">Gosnells HQ · Perth Metro</span>
               <a
                 href={PHONE_HREF}
-                className="inline-flex items-center gap-1.5 text-teal-accent hover:text-white transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1 text-teal-accent hover:text-white transition-colors cursor-pointer"
                 id="nav-phone-top"
                 aria-label="Direct Nurse Intake: 1300 919 663"
               >
-                <Phone className="w-3.5 h-3.5 text-teal-accent shrink-0" />
+                <Phone className="w-3 h-3 text-teal-accent shrink-0" />
                 <span>Call: 1300 919 663</span>
               </a>
             </div>
@@ -178,31 +178,31 @@ export function Navigation() {
           aria-label="Main navigation"
         >
           <div className="section-container overflow-visible">
-            <div className="flex items-center justify-between h-16 overflow-visible gap-2">
+            <div className="flex items-center justify-between h-[60px] xl:h-[64px] overflow-visible gap-2">
               {/* Logo */}
-              <Link href="/" className="flex items-center gap-2 sm:gap-2.5 shrink-0 min-w-0" aria-label="Care N Cure — Home">
-                <div className="bg-navy rounded-xl p-1 flex items-center justify-center transition-transform duration-200 hover:scale-105 w-10 h-10 sm:w-11 sm:h-11 shrink-0">
+              <Link href="/" className="flex items-center gap-2 shrink-0 min-w-0" aria-label="Care N Cure — Home">
+                <div className="bg-navy rounded-xl p-1 flex items-center justify-center transition-transform duration-200 hover:scale-105 w-9 h-9 sm:w-10 sm:h-10 shrink-0">
                   <Image
                     src="/logo.png"
                     alt="Care N Cure logo"
                     width={48}
                     height={48}
                     style={{ width: 'auto', height: 'auto' }}
-                    className="w-8 h-8 sm:w-9 sm:h-9 object-contain"
+                    className="w-7 h-7 sm:w-8 sm:h-8 object-contain"
                     priority
                   />
                 </div>
                 <div className="flex flex-col min-w-0">
-                  <div className="font-extrabold text-sm sm:text-lg leading-tight text-navy tracking-tight truncate">Care N Cure</div>
-                  <div className="text-[9px] sm:text-[10px] text-teal-text font-bold leading-tight uppercase tracking-wider truncate">Nursing Care Services</div>
+                  <div className="font-extrabold text-[15px] sm:text-[17px] leading-tight text-navy tracking-tight whitespace-nowrap">Care N Cure</div>
+                  <div className="text-[8.5px] sm:text-[9px] text-teal-text font-bold leading-tight uppercase tracking-wider whitespace-nowrap">Nursing Care Services</div>
                 </div>
               </Link>
 
               {/* Desktop Nav Links */}
-              <div className="hidden lg:flex items-center gap-0.5 xl:gap-1.5">
+              <div className="hidden lg:flex items-center gap-0.5 xl:gap-1 min-w-0">
                 <Link
                   href="/"
-                  className="px-2 xl:px-2.5 py-1.5 text-[13px] xl:text-sm font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
+                  className="hidden xl:inline-flex px-2 py-1.5 text-[13px] font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
                 >
                   Home
                 </Link>
@@ -214,7 +214,7 @@ export function Navigation() {
                   onMouseLeave={handleServicesMouseLeave}
                 >
                   <button
-                    className={`px-2 xl:px-2.5 py-1.5 text-[13px] xl:text-sm font-semibold rounded-lg transition-colors flex items-center gap-1 whitespace-nowrap ${
+                    className={`px-1.5 xl:px-2 py-1.5 text-[12.5px] xl:text-[13px] font-semibold rounded-lg transition-colors flex items-center gap-1 whitespace-nowrap ${
                       servicesOpen ? 'text-navy bg-surface' : 'text-body hover:text-navy hover:bg-surface'
                     }`}
                     aria-haspopup="true"
@@ -309,7 +309,7 @@ export function Navigation() {
                   onMouseLeave={handleLocationsMouseLeave}
                 >
                   <button
-                    className={`px-2 xl:px-2.5 py-1.5 text-[13px] xl:text-sm font-semibold rounded-lg transition-colors flex items-center gap-1 whitespace-nowrap ${
+                    className={`px-1.5 xl:px-2 py-1.5 text-[12.5px] xl:text-[13px] font-semibold rounded-lg transition-colors flex items-center gap-1 whitespace-nowrap ${
                       locationsOpen ? 'text-navy bg-surface' : 'text-body hover:text-navy hover:bg-surface'
                     }`}
                     aria-haspopup="true"
@@ -410,58 +410,58 @@ export function Navigation() {
 
                 <Link
                   href="/about"
-                  className="px-2 xl:px-2.5 py-1.5 text-[13px] xl:text-sm font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
+                  className="px-1.5 xl:px-2 py-1.5 text-[12.5px] xl:text-[13px] font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
                 >
                   About
                 </Link>
                 <Link
                   href="/referrals"
-                  className="px-2 xl:px-2.5 py-1.5 text-[13px] xl:text-sm font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
+                  className="px-1.5 xl:px-2 py-1.5 text-[12.5px] xl:text-[13px] font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
                 >
                   Referrals
                 </Link>
                 <Link
                   href="/testimonials"
                   aria-label="Quality and Feedback"
-                  className="px-2 xl:px-2.5 py-1.5 text-[13px] xl:text-sm font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
+                  className="px-1.5 xl:px-2 py-1.5 text-[12.5px] xl:text-[13px] font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
                 >
                   Reviews
                 </Link>
                 <Link
                   href="/faq"
-                  className="px-2 xl:px-2.5 py-1.5 text-[13px] xl:text-sm font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
+                  className="px-1.5 xl:px-2 py-1.5 text-[12.5px] xl:text-[13px] font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
                 >
                   FAQ
                 </Link>
                 <Link
                   href="/contact"
-                  className="px-2 xl:px-2.5 py-1.5 text-[13px] xl:text-sm font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
+                  className="px-1.5 xl:px-2 py-1.5 text-[12.5px] xl:text-[13px] font-semibold text-body hover:text-navy hover:bg-surface rounded-lg transition-colors whitespace-nowrap"
                 >
                   Contact
                 </Link>
               </div>
 
-              {/* Desktop CTA — Dual High-Converting Intake Actions */}
-              <div className="hidden lg:flex items-center gap-1.5 xl:gap-2 shrink-0">
+              {/* Desktop CTA — Fits cleanly inside container at all desktop widths */}
+              <div className="hidden lg:flex items-center gap-1.5 xl:gap-2 shrink-0 ml-2">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center justify-center bg-navy hover:bg-navy-light text-white font-bold text-xs px-3 xl:px-3.5 py-2.5 rounded-xl shadow-xs transition-all shrink-0 cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center justify-center bg-navy hover:bg-navy-light text-white font-bold text-[12px] px-3 py-2 rounded-xl shadow-xs transition-all shrink-0 cursor-pointer whitespace-nowrap min-h-[38px]"
                   id="nav-book-cta"
                 >
-                  Free <span className="hidden xl:inline">&nbsp;24–48h</span>&nbsp;Assessment
+                  Free Assessment
                 </Link>
                 <a
                   href={PHONE_HREF}
-                  className="inline-flex items-center gap-1.5 xl:gap-2 bg-teal-accent hover:bg-teal-dark text-navy font-bold text-sm px-2.5 xl:px-3.5 py-1.5 rounded-xl shadow-sm hover:shadow transition-all group shrink-0 cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 bg-teal-accent hover:bg-teal-dark text-navy font-bold px-2.5 xl:px-3 py-1.5 rounded-xl shadow-xs hover:shadow transition-all group shrink-0 cursor-pointer whitespace-nowrap min-h-[38px]"
                   id="nav-call-cta"
                   aria-label="Call Registered Nurse Team: 1300 919 663"
                 >
-                  <div className="w-6 h-6 xl:w-7 xl:h-7 rounded-lg bg-navy/10 flex items-center justify-center group-hover:bg-navy/15 transition-colors shrink-0">
-                    <Phone className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-navy" />
+                  <div className="w-6 h-6 rounded-md bg-navy/10 flex items-center justify-center group-hover:bg-navy/15 transition-colors shrink-0">
+                    <Phone className="w-3.5 h-3.5 text-navy" />
                   </div>
-                  <div className="flex flex-col text-left leading-tight">
-                    <span className="text-[9px] font-extrabold uppercase tracking-wider text-navy/75">Speak to an RN</span>
-                    <span className="text-xs xl:text-sm font-extrabold text-navy tracking-tight">1300 919 663</span>
+                  <div className="flex flex-col text-left leading-none">
+                    <span className="hidden xl:block text-[8.5px] font-extrabold uppercase tracking-wider text-navy/75 mb-0.5">Speak to RN</span>
+                    <span className="text-[12.5px] xl:text-[13px] font-extrabold text-navy tracking-tight">1300 919 663</span>
                   </div>
                 </a>
               </div>

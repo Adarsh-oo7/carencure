@@ -138,7 +138,7 @@ export function FundedCareSection() {
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3">
             <a
               href="tel:1300919663"
-              className="inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-dark text-white font-bold px-6 py-3 rounded-xl transition-colors w-full sm:w-auto min-h-[48px]"
+              className="inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-dark text-white font-bold text-[14px] sm:text-base px-4 sm:px-6 py-3 rounded-xl transition-colors w-full sm:w-auto min-h-[48px] whitespace-nowrap"
               id="funded-care-call-cta"
             >
               <Phone className="w-4 h-4 text-teal-accent shrink-0" />
@@ -146,14 +146,14 @@ export function FundedCareSection() {
             </a>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center gap-2 bg-white text-teal-700 font-semibold px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors w-full sm:w-auto min-h-[48px]"
+              className="inline-flex items-center justify-center gap-2 bg-white text-teal-700 font-semibold text-[14px] sm:text-base px-4 sm:px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors w-full sm:w-auto min-h-[48px] whitespace-nowrap"
               id="funded-care-chat-cta"
             >
               <span>Book a Free Funding Chat</span>
             </Link>
             <Link
               href="/funded-care"
-              className="inline-flex items-center justify-center gap-2 bg-teal-600/60 hover:bg-teal-600 text-white border border-white/25 font-semibold px-5 py-3 rounded-xl transition-colors w-full sm:w-auto min-h-[48px]"
+              className="inline-flex items-center justify-center gap-2 bg-teal-600/60 hover:bg-teal-600 text-white border border-white/25 font-semibold text-[14px] sm:text-base px-4 sm:px-5 py-3 rounded-xl transition-colors w-full sm:w-auto min-h-[48px] whitespace-nowrap"
               id="funded-care-guide-cta"
             >
               <span>Explore All 7 Funding Pathways</span>

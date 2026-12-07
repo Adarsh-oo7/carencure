@@ -24,7 +24,7 @@ export function HeroSection({
 }: HeroProps) {
   return (
     <section
-      className="relative overflow-hidden min-h-[540px] sm:min-h-[600px] lg:min-h-[78vh] flex items-center"
+      className="relative overflow-hidden min-h-0 lg:min-h-[min(620px,calc(100svh-92px))] flex items-center"
       style={{ background: '#091E30' }}
       aria-labelledby="hero-heading"
       itemScope
@@ -76,12 +76,12 @@ export function HeroSection({
       />
 
       {/* ── Content Container ── */}
-      <div className="relative section-container w-full pt-10 pb-20 sm:pt-14 sm:pb-24 md:pt-16 md:pb-28 z-10">
-        <div style={{ maxWidth: '600px' }} className="animate-fade-in">
+      <div className="relative section-container w-full pt-6 pb-14 sm:pt-9 sm:pb-16 lg:pt-8 lg:pb-16 z-10">
+        <div className="max-w-[650px] animate-fade-in">
 
           {/* Credential Badge */}
           {badge && (
-            <div className="inline-flex items-center gap-2 max-w-full px-3 sm:px-3.5 py-1.5 rounded-full bg-teal-accent/20 border border-teal-accent/40 text-teal-accent text-[11px] sm:text-xs font-bold tracking-wide uppercase mb-3 sm:mb-4 backdrop-blur-md shadow-sm leading-snug">
+            <div className="inline-flex items-center gap-2 max-w-full px-3 py-1 rounded-full bg-teal-accent/20 border border-teal-accent/40 text-teal-accent text-[11px] sm:text-xs font-bold tracking-wide uppercase mb-2.5 sm:mb-3 backdrop-blur-md shadow-sm leading-snug">
               <span className="w-2 h-2 rounded-full bg-teal-accent animate-pulse shrink-0" />
               <span>{badge}</span>
             </div>
@@ -90,11 +90,11 @@ export function HeroSection({
           {/* Main SEO H1 */}
           <h1
             id="hero-heading"
-            className="text-white mb-3 sm:mb-4 tracking-tight font-extrabold"
+            className="text-white mb-2.5 sm:mb-3 tracking-tight font-extrabold"
             itemProp="name"
             style={{
-              fontSize: 'clamp(1.5rem, 3.2vw, 2.65rem)',
-              lineHeight: 1.16,
+              fontSize: 'clamp(1.42rem, 2.7vw, 2.3rem)',
+              lineHeight: 1.14,
               textShadow: '0 2px 20px rgba(0,0,0,0.85)',
             }}
           >
@@ -103,26 +103,34 @@ export function HeroSection({
 
           {/* Subheadline & Value Prop */}
           <div
-            className="mb-5 sm:mb-6 text-white/95 text-sm sm:text-base md:text-lg leading-relaxed"
+            className="mb-4 sm:mb-5 text-white/95 text-[14px] sm:text-[15px] md:text-[16px] leading-relaxed"
             itemProp="description"
             style={{ textShadow: '0 1px 8px rgba(0,0,0,0.7)' }}
           >
             {subheadline}
           </div>
 
-          {/* CTA Actions Group — Visible across mobile & desktop for maximum direct nurse bookings */}
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 mb-3 sm:mb-4">
+          {/* CTA Actions Group — Single-line crisp across mobile, tablet & desktop */}
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3 mb-2.5 sm:mb-3">
             {ctaPrimary && (
               <a
                 href={PHONE_HREF}
                 onClick={() => trackPhoneClick('hero_primary')}
-                className="inline-flex btn-phone cursor-pointer items-center justify-center gap-2.5 h-[50px] text-base sm:text-lg font-extrabold px-6 rounded-xl shadow-xl transition-all duration-200 hover:scale-[1.02] active:scale-95 shrink-0"
+                className="inline-flex btn-phone cursor-pointer items-center justify-center gap-2 h-[46px] sm:h-[48px] text-[14px] sm:text-[15px] font-extrabold px-4 sm:px-5 rounded-xl shadow-xl transition-all duration-200 hover:scale-[1.02] active:scale-95 whitespace-nowrap"
                 id="hero-call-cta"
                 aria-label={ctaPrimary.text}
               >
-                <Phone className="w-5 h-5 flex-shrink-0 text-navy" />
-                <span>{ctaPrimary.text}</span>
-                <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse ml-1" />
+                <Phone className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0 text-navy" />
+                {ctaPrimary.isPhone ? (
+                  <span>
+                    <span className="hidden min-[410px]:inline">Call Nurse Desk: </span>
+                    <span className="min-[410px]:hidden">Call: </span>
+                    1300 919 663
+                  </span>
+                ) : (
+                  <span>{ctaPrimary.text}</span>
+                )}
+                <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse shrink-0" />
               </a>
             )}
 
@@ -130,7 +138,7 @@ export function HeroSection({
               <Link
                 href={ctaSecondary.href}
                 onClick={() => trackConsultationRequest('hero_secondary')}
-                className="inline-flex items-center justify-center gap-2 h-[48px] sm:h-[50px] text-sm sm:text-base font-bold px-6 rounded-xl shadow-xl transition-all duration-200 bg-white text-navy hover:bg-teal-50 hover:shadow-2xl hover:scale-[1.02] active:scale-95 shrink-0 border-2 border-white cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 h-[46px] sm:h-[48px] text-[13.5px] sm:text-[15px] font-bold px-4 sm:px-5 rounded-xl shadow-xl transition-all duration-200 bg-white text-navy hover:bg-teal-50 hover:shadow-2xl hover:scale-[1.02] active:scale-95 border-2 border-white cursor-pointer whitespace-nowrap"
                 id="hero-secondary-cta"
                 aria-label={ctaSecondary.text}
               >
@@ -140,33 +148,33 @@ export function HeroSection({
             )}
           </div>
 
-          <p className="text-[11px] sm:text-xs text-teal-100/90 font-medium mb-4 sm:mb-5">
+          <p className="text-[11.5px] sm:text-xs text-teal-100/90 font-medium mb-3.5 sm:mb-4 leading-snug">
             No GP referral required · Speak directly with a Registered Nurse ·{' '}
             <a
               href="https://wa.me/61481748516?text=Hi%20Care%20N%20Cure%2C%20I%20would%20like%20to%20enquire%20about%20in-home%20nursing%20care%20in%20Perth."
               target="_blank"
               rel="noopener noreferrer"
-              className="underline text-teal-accent hover:text-white font-semibold"
+              className="underline text-teal-accent hover:text-white font-semibold whitespace-nowrap"
             >
               Chat on WhatsApp →
             </a>
           </p>
 
           {/* Reassurance Grid — Top 4 Client & Pricing Proof Points */}
-          <div className="grid grid-cols-1 min-[380px]:grid-cols-2 gap-2 sm:gap-2.5 pt-4 border-t border-white/20 max-w-[560px]">
-            <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 bg-white/12 backdrop-blur-md px-3 sm:px-3.5 py-2.5 rounded-xl border border-white/20 text-white text-xs font-semibold shadow-xs leading-tight">
+          <div className="grid grid-cols-2 gap-2 pt-3 border-t border-white/20 max-w-[540px]">
+            <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <ShieldCheck className="w-4 h-4 text-teal-accent shrink-0" />
               <span>From $110/hr · $0 Travel</span>
             </div>
-            <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 bg-white/12 backdrop-blur-md px-3 sm:px-3.5 py-2.5 rounded-xl border border-white/20 text-white text-xs font-semibold shadow-xs leading-tight">
+            <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <UserCheck className="w-4 h-4 text-teal-accent shrink-0" />
               <span>1 Dedicated AHPRA RN</span>
             </div>
-            <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 bg-white/12 backdrop-blur-md px-3 sm:px-3.5 py-2.5 rounded-xl border border-white/20 text-white text-xs font-semibold shadow-xs leading-tight">
+            <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <Clock className="w-4 h-4 text-teal-accent shrink-0" />
               <span>24–48h Home Start</span>
             </div>
-            <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 bg-white/12 backdrop-blur-md px-3 sm:px-3.5 py-2.5 rounded-xl border border-white/20 text-white text-xs font-semibold shadow-xs leading-tight">
+            <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <MapPin className="w-4 h-4 text-teal-accent shrink-0" />
               <span>0% SaH Clinical Co-Pay</span>
             </div>
