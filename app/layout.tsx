@@ -103,6 +103,8 @@ export default function RootLayout({
   return (
     <html lang="en-AU" className="scroll-smooth">
       <head>
+        <link rel="preload" as="image" href="/herobg-mobile.webp" media="(max-width: 639px)" fetchPriority="high" />
+        <link rel="preload" as="image" href="/herobg.webp" media="(min-width: 640px)" fetchPriority="high" />
         <meta name="geo.region" content="AU-WA" />
         <meta name="geo.placename" content="Gosnells, Perth, WA" />
         <meta name="geo.position" content="-32.0713;116.0021" />

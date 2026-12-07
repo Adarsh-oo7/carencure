@@ -1,7 +1,6 @@
 'use client'
 
 import Link from 'next/link'
-import Image from 'next/image'
 import { Phone, ArrowRight, ShieldCheck, UserCheck, Clock, MapPin } from 'lucide-react'
 import { trackPhoneClick, trackConsultationRequest } from '@/lib/analytics'
 
@@ -30,36 +29,40 @@ export function HeroSection({
       itemScope
       itemType="https://schema.org/MedicalBusiness"
     >
-      {/* ── Background image — full bleed ── */}
+      {/* ── Background image — responsive WebP (lightweight 43KB mobile / 60KB desktop) ── */}
       <div
         className="absolute inset-0 pointer-events-none"
         aria-hidden="true"
       >
-        <Image
-          src="/herobg.webp"
-          alt="Registered nurse providing compassionate in-home care to an elderly patient in Perth, WA — The Nurse Who Knows You"
-          fill
-          priority
-          quality={85}
-          sizes="(max-width: 768px) 100vw, 100vw"
-          style={{ objectFit: 'cover', objectPosition: 'center 22%' }}
-        />
+        <picture className="block w-full h-full">
+          <source media="(max-width: 639px)" srcSet="/herobg-mobile.webp" type="image/webp" />
+          <img
+            src="/herobg.webp"
+            alt="Australian Registered Nurse providing warm, dedicated in-home nursing care in Perth, WA — Care N Cure"
+            fetchPriority="high"
+            loading="eager"
+            decoding="async"
+            width={1376}
+            height={768}
+            className="w-full h-full object-cover object-center sm:object-[68%_22%]"
+          />
+        </picture>
 
-        {/* Mobile overlay: deeper dark gradient so white text is 100% legible without glare */}
+        {/* Mobile overlay: legible contrast while keeping RN and older client visible */}
         <div
           className="absolute inset-0 block sm:hidden"
           style={{
             background:
-              'linear-gradient(180deg, rgba(9,30,48,0.92) 0%, rgba(9,30,48,0.85) 65%, rgba(9,30,48,0.55) 100%)',
+              'linear-gradient(180deg, rgba(9,30,48,0.88) 0%, rgba(9,30,48,0.82) 58%, rgba(9,30,48,0.70) 100%)',
           }}
         />
 
-        {/* Desktop overlay — soft directional gradient allowing nurse & patient on right to shine while text on left has ultra-high contrast */}
+        {/* Desktop overlay — dark navy left legibility with sunlit RN scene bright on right */}
         <div
           className="absolute inset-0 hidden sm:block"
           style={{
             background:
-              'linear-gradient(90deg, rgba(9,30,48,0.96) 0%, rgba(9,30,48,0.88) 46%, rgba(9,30,48,0.45) 75%, rgba(9,30,48,0.15) 100%)',
+              'linear-gradient(90deg, rgba(9,30,48,0.94) 0%, rgba(9,30,48,0.84) 44%, rgba(9,30,48,0.22) 72%, rgba(9,30,48,0.06) 100%)',
           }}
         />
       </div>

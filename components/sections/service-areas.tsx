@@ -77,6 +77,56 @@ export function ServiceAreas() {
           </p>
         </div>
 
+        {/* Corridor Hub Quick Cards with Direct Links */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
+          {[
+            {
+              title: 'South-East Corridor (HQ Hub)',
+              suburbs: 'Gosnells · Thornlie · Harrisdale · Canning Vale · Armadale',
+              href: '/locations/gosnells',
+            },
+            {
+              title: 'North of the River Perth',
+              suburbs: 'Joondanna · Stirling · Scarborough · Duncraig · Joondalup',
+              href: '/home-care-north-of-the-river',
+            },
+            {
+              title: 'Western Suburbs & Coastal',
+              suburbs: 'Nedlands · Subiaco · Cottesloe · Claremont · City Beach',
+              href: '/locations/nedlands',
+            },
+            {
+              title: 'Inner Metro & River Corridor',
+              suburbs: 'South Perth · Applecross · Melville · Victoria Park · Como',
+              href: '/locations/south-perth',
+            },
+            {
+              title: 'Southern Coastal & Peel',
+              suburbs: 'Baldivis · Rockingham · Cockburn Central · Fremantle',
+              href: '/locations/rockingham',
+            },
+            {
+              title: 'Regional Western Australia',
+              suburbs: 'Bunbury · Busselton · Albany · Geraldton',
+              href: '/locations',
+            },
+          ].map((corridor) => (
+            <Link
+              key={corridor.title}
+              href={corridor.href}
+              className="rounded-2xl p-4 sm:p-5 bg-white/10 hover:bg-white/15 border border-white/15 transition-all group block"
+            >
+              <div className="flex items-center justify-between gap-2 mb-1.5">
+                <h3 className="text-white font-bold text-base leading-snug group-hover:text-teal-accent transition-colors">
+                  {corridor.title}
+                </h3>
+                <ArrowRight className="w-4 h-4 text-teal-accent shrink-0 group-hover:translate-x-0.5 transition-transform" />
+              </div>
+              <p className="text-teal-100/80 text-xs leading-relaxed">{corridor.suburbs}</p>
+            </Link>
+          ))}
+        </div>
+
         {/* Embedded Interactive Google Map — Verified Gosnells HQ */}
         <div className="mb-12 rounded-2xl overflow-hidden shadow-2xl border border-white/10">
           <iframe

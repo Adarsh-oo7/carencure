@@ -8,6 +8,7 @@ import {
 } from '@/components/ui/accordion'
 
 import { ServicePageSchema } from '@/components/schema'
+import { ServiceAreas } from '@/components/sections/service-areas'
 import {
   NURSING_HOME_CARE_CAPABILITIES,
   FUNDED_CARE_DISCLAIMER,
@@ -431,6 +432,8 @@ export default function FundedCarePage() {
           </div>
         </div>
       </section>
+
+      <ServiceAreas />
 
       {/* SECTION 5 — BOTTOM CTA */}
       <section

@@ -12,6 +12,7 @@ import { CTASection } from '@/components/sections/cta'
 import { MedicalBusinessSchema, OrganizationSchema, LocalBusinessSchema, FAQPageSchema, HowToSchema } from '@/components/schema'
 import { DedicatedNurseSection } from '@/components/sections/dedicated-nurse-section'
 import { PatientStorySection } from '@/components/sections/patient-story-section'
+import { GoogleReviewsSection } from '@/components/sections/google-reviews-section'
 import { FundedCareSection } from '@/components/sections/funded-care-section'
 
 import { DecisionBlock } from '@/components/sections/decision-block'
@@ -205,6 +206,8 @@ export default function HomePage() {
       <FoundersPreview />
 
       <PatientStorySection />
+
+      <GoogleReviewsSection />
 
       {/* Direct Care Pathways & Corridor Hubs */}
       <section className="py-12 bg-surface border-t border-border" aria-label="Explore Care Pathways and Regional Hubs">

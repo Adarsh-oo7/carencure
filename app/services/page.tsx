@@ -4,6 +4,7 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema, BreadcrumbSchema } from '@/components/schema'
 import { FundedCareSection } from '@/components/sections/funded-care-section'
+import { ServiceAreas } from '@/components/sections/service-areas'
 import {
   HeartPulse,
   Bandage,
@@ -43,6 +44,7 @@ const services = [
     description:
       'AHPRA registered nurse-led aged care in-home support, Home Care Package guidance, Support at Home, and daily living coordination across Perth.',
     href: '/aged-care-at-home-perth',
+    image: '/images/services/aged-care.webp',
     icon: HeartHandshake,
     highlight: true,
   },
@@ -52,6 +54,7 @@ const services = [
     description:
       'Dedicated nurse coordinators for aging parents. Medication safety, health monitoring, chronic disease management, and regular family updates.',
     href: '/private-nursing/elderly-care',
+    image: '/images/services/elderly-care.webp',
     icon: Heart,
     highlight: true,
   },
@@ -61,6 +64,7 @@ const services = [
     description:
       'One client. One nurse coordinator. A single registered nurse who learns your history, builds a relationship with your family, and stays with you across every visit.',
     href: '/your-dedicated-nurse',
+    image: '/images/services/dedicated-nurse.webp',
     icon: Stethoscope,
     highlight: true,
   },
@@ -70,6 +74,7 @@ const services = [
     description:
       'Clinical registered nurse support for NDIS participants with complex health requirements, continence assessments, catheter care, and enteral nutrition.',
     href: '/ndis-nursing',
+    image: '/images/services/ndis-nursing.webp',
     icon: ShieldCheck,
   },
   {
@@ -78,6 +83,7 @@ const services = [
     description:
       'On-demand registered nurse visits for clinical assessments, health monitoring, injections, catheter care, and acute nursing needs.',
     href: '/private-nursing',
+    image: '/images/services/private-nursing.webp',
     icon: Activity,
   },
   {
@@ -86,6 +92,7 @@ const services = [
     description:
       'Gentle, respectful showering, grooming, dressing, and hygiene support supervised by Registered Nurse coordinators.',
     href: '/personal-care',
+    image: '/images/services/personal-care.webp',
     icon: UserCheck,
   },
   {
@@ -94,6 +101,7 @@ const services = [
     description:
       'Government-funded HCP Level 1–4 coordination managed by registered nurses. Transparent fees, no exit charges, and partnership with Trilogy Care.',
     href: '/homecare-packages',
+    image: '/images/services/hcp-packages.webp',
     icon: Package,
   },
   {
@@ -102,6 +110,7 @@ const services = [
     description:
       'Daily living assistance including personal care, domestic support, shopping, and clinical coordination under the Australian Support at Home framework.',
     href: '/support-at-home',
+    image: '/images/services/aged-care.webp',
     icon: Home,
   },
   {
@@ -110,6 +119,7 @@ const services = [
     description:
       'Experienced mobile physiotherapists visiting your home across Perth for post-surgery rehab, falls prevention, and mobility restoration.',
     href: '/physiotherapy',
+    image: '/images/services/physiotherapy.webp',
     icon: PersonStanding,
   },
   {
@@ -118,6 +128,7 @@ const services = [
     description:
       'Accredited Practising Dietitians for diabetic meal planning, dysphagia diets, involuntary weight loss, and aged care nutritional care.',
     href: '/nutritionist',
+    image: '/images/services/nutrition-support.webp',
     icon: Apple,
   },
   {
@@ -126,6 +137,7 @@ const services = [
     description:
       'Safe, supported transitions from hospital to home. Our nurses coordinate with discharge teams and provide clinical oversight during your recovery.',
     href: '/post-hospital-care',
+    image: '/images/services/post-hospital.webp',
     icon: HeartPulse,
   },
   {
@@ -134,6 +146,7 @@ const services = [
     description:
       'Sterile dressing changes, post-surgical wound management, skin tear repair, chronic ulcer care, and infection prevention using advanced wound products.',
     href: '/wound-care',
+    image: '/images/services/wound-care.webp',
     icon: Bandage,
   },
   {
@@ -142,6 +155,7 @@ const services = [
     description:
       'Registered nurse administration of medications, Webster pack setup, medication reconciliation, and monitoring for side effects and drug interactions.',
     href: '/medication-management',
+    image: '/images/services/medication.webp',
     icon: Pill,
   },
   {
@@ -150,6 +164,7 @@ const services = [
     description:
       'Comprehensive RN-led clinical health assessments, ongoing community nursing visits, catheter care, injections, and GP care coordination across Perth.',
     href: '/community-nursing',
+    image: '/images/services/community-clinical.webp',
     icon: Stethoscope,
   },
   {
@@ -158,6 +173,7 @@ const services = [
     description:
       'Social engagement, emotional support, transport assistance, and daily companionship — all under registered nurse oversight to monitor wellbeing.',
     href: '/companion-care',
+    image: '/images/services/aged-care.webp',
     icon: HeartHandshake,
   },
   {
@@ -166,6 +182,7 @@ const services = [
     description:
       'Dignified pain & symptom monitoring, syringe driver checks, pressure protection, and family respite at home alongside your GP and palliative team.',
     href: '/palliative-care-perth',
+    image: '/images/services/dementia-respite.webp',
     icon: Heart,
   },
   {
@@ -174,6 +191,7 @@ const services = [
     description:
       'Consistent One Dedicated Nurse model to reduce sundowning distress, screen early for UTIs/delirium, and protect medication safety at home.',
     href: '/dementia-care-perth',
+    image: '/images/services/dementia-respite.webp',
     icon: UserCheck,
   },
   {
@@ -182,6 +200,7 @@ const services = [
     description:
       'Aseptic indwelling (IDC) & suprapubic (SPC) catheter changes, irrigation protocols, and CAUTI prevention in your own Perth home.',
     href: '/catheter-care-perth',
+    image: '/images/services/catheter-clinical.webp',
     icon: Activity,
   },
   {
@@ -190,6 +209,7 @@ const services = [
     description:
       'Flexible nurse-led carer relief, dementia respite, and urgent 24–48h family support at home without disruptive facility stays.',
     href: '/respite-care-perth',
+    image: '/images/services/elderly-care.webp',
     icon: HeartHandshake,
   },
   {
@@ -198,6 +218,7 @@ const services = [
     description:
       'Structured Registered Nurse monitoring for diabetes, cardiac, respiratory, and chronic conditions — detecting early deterioration before hospitalisation.',
     href: '/registered-nurses-clinical-care-services',
+    image: '/images/services/chronic-monitoring.webp',
     icon: HeartPulse,
   },
   {
@@ -206,6 +227,7 @@ const services = [
     description:
       'Continuous 1-on-1 Registered Nurse clinical care, high-intensity disability/aged care nursing, and dedicated care coordination for complex health needs.',
     href: '/your-dedicated-nurse',
+    image: '/images/services/dedicated-nurse.webp',
     icon: Stethoscope,
   },
 ]
@@ -250,34 +272,43 @@ export default function ServicesPage() {
 
           {/* Services Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-            {services.map(({ id, title, description, href, icon: Icon, highlight }) => (
+            {services.map(({ id, title, description, href, image, icon: Icon, highlight }) => (
               <Link
                 key={id}
                 id={id}
                 href={href}
-                className={`card-base p-6 flex flex-col gap-4 group transition-all hover:shadow-lg hover:-translate-y-0.5 ${
-                  highlight ? 'border-2 border-teal-accent/60 bg-white' : ''
+                className={`card-base overflow-hidden flex flex-col group transition-all hover:shadow-xl hover:-translate-y-0.5 bg-white ${
+                  highlight ? 'border-2 border-teal-accent/60' : 'border border-border'
                 }`}
               >
-                <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 bg-surface group-hover:bg-teal-accent/10 transition-colors">
-                    <Icon className="w-5 h-5 text-teal-accent" />
+                <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100">
+                  <img
+                    src={image}
+                    alt={title}
+                    width={640}
+                    height={360}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute bottom-3 left-3 w-10 h-10 rounded-xl flex items-center justify-center bg-white/95 shadow-md">
+                    <Icon className="w-5 h-5 text-teal-text" />
                   </div>
-                  <div className="flex-1">
-                    <h3 className="text-navy font-bold text-base mb-1 leading-snug">
-                      {title}
-                    </h3>
-                    {highlight && (
-                      <span className="inline-block text-xs font-semibold px-2 py-0.5 rounded bg-teal-accent/10 text-teal-accent mb-1">
-                        Signature Service
-                      </span>
-                    )}
-                  </div>
+                  {highlight && (
+                    <span className="absolute top-3 right-3 text-[11px] font-bold px-2.5 py-1 rounded-full bg-navy/90 text-teal-accent shadow-xs">
+                      Signature Service
+                    </span>
+                  )}
                 </div>
-                <p className="text-body text-sm leading-relaxed">{description}</p>
-                <div className="flex items-center gap-1 text-teal-accent text-sm font-semibold mt-auto">
-                  Learn more
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                <div className="p-6 flex flex-col gap-3 flex-1">
+                  <h3 className="text-navy font-bold text-base leading-snug group-hover:text-teal-text transition-colors">
+                    {title}
+                  </h3>
+                  <p className="text-body text-sm leading-relaxed flex-1">{description}</p>
+                  <div className="flex items-center gap-1 text-teal-text text-sm font-semibold mt-auto pt-2">
+                    Learn more
+                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  </div>
                 </div>
               </Link>
             ))}
@@ -321,6 +352,8 @@ export default function ServicesPage() {
       </section>
 
       <FundedCareSection />
+
+      <ServiceAreas />
 
       <CTASection
         title="Not sure which service you need?"
