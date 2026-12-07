@@ -160,6 +160,24 @@ const services = [
     colour: '#FEF2F2',
     iconColour: '#DC2626',
   },
+  {
+    id: 'service-community-nursing',
+    icon: Stethoscope,
+    title: 'Community Nursing & Assessments',
+    description: 'Comprehensive in-home clinical nursing assessments, vital signs tracking, GP liaison, and ongoing complex care support.',
+    href: '/community-nursing',
+    colour: '#EFF6FF',
+    iconColour: '#1D4ED8',
+  },
+  {
+    id: 'service-chronic-disease',
+    icon: HeartPulse,
+    title: 'Chronic Disease & Complex Care',
+    description: 'Ongoing Registered Nurse health monitoring, diabetes/cardiac/respiratory oversight, and dedicated clinical care for complex needs.',
+    href: '/registered-nurses-clinical-care-services',
+    colour: '#ECFEFF',
+    iconColour: '#0E7490',
+  },
 ]
 
 export function ServicesGrid() {

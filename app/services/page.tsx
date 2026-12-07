@@ -146,9 +146,9 @@ const services = [
   },
   {
     id: 'service-community-nursing',
-    title: 'Community Nursing Care',
+    title: 'Community Nursing & Clinical Assessments',
     description:
-      'Professional registered nurse visits for ongoing clinical treatments, catheter management, injections, and chronic illness oversight across Perth.',
+      'Comprehensive RN-led clinical health assessments, ongoing community nursing visits, catheter care, injections, and GP care coordination across Perth.',
     href: '/community-nursing',
     icon: Stethoscope,
   },
@@ -191,6 +191,22 @@ const services = [
       'Flexible nurse-led carer relief, dementia respite, and urgent 24–48h family support at home without disruptive facility stays.',
     href: '/respite-care-perth',
     icon: HeartHandshake,
+  },
+  {
+    id: 'service-chronic-disease',
+    title: 'Chronic Disease Management & Health Monitoring',
+    description:
+      'Structured Registered Nurse monitoring for diabetes, cardiac, respiratory, and chronic conditions — detecting early deterioration before hospitalisation.',
+    href: '/registered-nurses-clinical-care-services',
+    icon: HeartPulse,
+  },
+  {
+    id: 'service-complex-care',
+    title: 'Ongoing Complex Clinical Nursing Support',
+    description:
+      'Continuous 1-on-1 Registered Nurse clinical care, high-intensity disability/aged care nursing, and dedicated care coordination for complex health needs.',
+    href: '/your-dedicated-nurse',
+    icon: Stethoscope,
   },
 ]
 

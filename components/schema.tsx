@@ -250,6 +250,38 @@ export function MedicalBusinessSchema() {
                 url: `${SITE_URL}/referrals/print`,
               },
             },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'MedicalProcedure',
+                name: 'Community Nursing and Comprehensive Clinical Assessments',
+                url: `${SITE_URL}/community-nursing`,
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'MedicalProcedure',
+                name: 'Chronic Disease Management and Health Monitoring',
+                url: `${SITE_URL}/registered-nurses-clinical-care-services`,
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'MedicalProcedure',
+                name: 'Catheter and Continence Care',
+                url: `${SITE_URL}/catheter-care-perth`,
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'MedicalProcedure',
+                name: 'Ongoing Clinical Nursing Support for Complex Care Needs',
+                url: `${SITE_URL}/your-dedicated-nurse`,
+              },
+            },
           ],
         },
         founder: [

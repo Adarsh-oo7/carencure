@@ -71,6 +71,7 @@
 - Department of Veterans' Affairs (DVA) — nursing and home care services for eligible veterans.
 - Workers Compensation — approved nursing and injury-related care.
 - Motor Injury Insurance — eligible nursing, rehabilitation and personal care following motor vehicle accidents.
+- Core Clinical Nursing Scope: Community nursing and comprehensive clinical assessments; wound care and complex wound management; medication management and administration; catheter and continence care; post-hospital discharge and recovery nursing; chronic disease management and health monitoring; NDIS and aged care nursing services; and ongoing clinical nursing support for clients with complex care needs.
 - Funded Care Hub URL: https://carencure.com.au/funded-care
 - Disclaimer: Services are subject to individual eligibility, funding approval, referral requirements and applicable provider registration, accreditation or contracting arrangements.
 

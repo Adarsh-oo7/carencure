@@ -59,18 +59,21 @@ export const GOVERNMENT_FUNDED_PROGRAMS: GovernmentProgramItem[] = [
 ]
 
 export const NURSING_HOME_CARE_CAPABILITIES: { label: string; href?: string }[] = [
-  { label: 'Registered Nursing and comprehensive clinical assessments', href: '/registered-nurses-clinical-care-services' },
-  { label: 'Complex wound care and dressing management', href: '/wound-care' },
-  { label: 'Catheter care and continence management', href: '/catheter-care-perth' },
+  { label: 'Community nursing and comprehensive clinical assessments', href: '/community-nursing' },
+  { label: 'Wound care and complex wound management', href: '/wound-care' },
   { label: 'Medication management and administration', href: '/medication-management' },
-  { label: 'Diabetes management and monitoring', href: '/ndis-nursing/diabetes-insulin' },
+  { label: 'Catheter and continence care', href: '/catheter-care-perth' },
+  { label: 'Post-hospital discharge and recovery nursing', href: '/hospital-discharge-care-perth' },
+  { label: 'Chronic disease management and health monitoring', href: '/registered-nurses-clinical-care-services' },
+  { label: 'NDIS and aged care nursing services', href: '/ndis-nursing' },
+  { label: 'Ongoing clinical nursing support for clients with complex care needs', href: '/your-dedicated-nurse' },
+  { label: 'Diabetes management and insulin monitoring', href: '/ndis-nursing/diabetes-insulin' },
   { label: 'Pressure injury prevention and management', href: '/ndis-nursing/wound-pressure-care' },
   { label: 'Palliative and end-of-life nursing care', href: '/palliative-care-perth' },
-  { label: 'Post-hospital and post-operative nursing care', href: '/post-hospital-care' },
+  { label: 'Post-operative nursing and recovery coordination', href: '/post-hospital-care' },
   { label: 'Personal care and daily living assistance', href: '/personal-care' },
   { label: 'Showering, hygiene and mobility assistance', href: '/mobility-support' },
-  { label: 'Disability-related and complex nursing support', href: '/ndis-nursing' },
-  { label: 'Ongoing clinical monitoring and care coordination', href: '/your-dedicated-nurse' },
+  { label: 'Dementia and memory nursing support at home', href: '/dementia-care-perth' },
   { label: 'Nursing education and support for families and carers', href: '/respite-care-perth' },
 ]
 

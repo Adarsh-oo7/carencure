@@ -9,15 +9,16 @@ const PHONE_NUMBER = '1300 919 663'
 const PHONE_HREF = 'tel:1300919663'
 
 const clinicalServices = [
+  { label: 'Community Nursing & Assessments', href: '/community-nursing', desc: 'Comprehensive RN assessments & in-home care' },
   { label: 'Registered Nurses Clinical Care', href: '/registered-nurses-clinical-care-services', desc: 'Complex wound, injections, vitals & clinical reviews' },
+  { label: 'Chronic Disease & Health Monitoring', href: '/registered-nurses-clinical-care-services', desc: 'Diabetes, cardiac, respiratory & ongoing RN oversight' },
   { label: 'Private Nursing at Home', href: '/private-nursing', desc: '1-on-1 dedicated clinical nursing visits' },
   { label: 'Hospital Discharge Nursing', href: '/hospital-discharge-care-perth', desc: 'Urgent 24–48h nurse start after hospital discharge' },
-  { label: 'Wound Care at Home', href: '/wound-care', desc: 'Sterile surgical & chronic wound dressings' },
+  { label: 'Wound Care & Complex Management', href: '/wound-care', desc: 'Sterile surgical & chronic wound dressings' },
   { label: 'Catheter & Continence Care', href: '/catheter-care-perth', desc: 'In-home IDC/SPC changes, flushes & stoma support' },
-  { label: 'Palliative Home Nursing', href: '/palliative-care-perth', desc: 'Comfort care, symptom checks & respite at home' },
   { label: 'Medication Management', href: '/medication-management', desc: 'Administration, Webster-pak & safety reviews' },
   { label: 'Post-Hospital Recovery Care', href: '/post-hospital-care', desc: 'Safe transitions home after hospital stay' },
-  { label: 'Mobility & Rehab Support', href: '/mobility-support', desc: 'Gentle rehabilitation & fall prevention' },
+  { label: 'Ongoing Complex Care Support', href: '/your-dedicated-nurse', desc: 'Continuous RN support for complex health needs' },
   { label: 'NDIS Nursing Care', href: '/ndis-nursing', desc: 'Clinical care for NDIS participants' },
 ]
 
