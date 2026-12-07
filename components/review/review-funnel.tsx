@@ -18,10 +18,10 @@ export function ReviewFunnel({ googleReviewUrl }: ReviewFunnelProps) {
   const [showStaffTool, setShowStaffTool] = useState(false)
 
   const reviewTips = [
-    'The registered nurse arrived punctually and explained our wound care clearly.',
-    'Care N Cure made our transition home from the hospital smooth and safe.',
-    'Compassionate, respectful in-home nursing support in Perth.',
-    'Highly recommend for NDIS clinical nursing and medication oversight.',
+    'The registered nurse visited us in Thornlie and explained our complex wound care clearly.',
+    'Care N Cure helped our family arrange Support at Home and aged care nursing in Perth quickly.',
+    'Safe, attentive post-hospital recovery and medication support in Joondanna.',
+    'Highly recommend their DVA, CHSP, and NDIS in-home nursing team across Melville and Perth.',
   ]
 
   const handleCopyTip = (tip: string) => {
@@ -122,7 +122,7 @@ export function ReviewFunnel({ googleReviewUrl }: ReviewFunnelProps) {
           <MessageSquare className="w-4 h-4 text-teal-accent" /> Helpful ideas for your review
         </h3>
         <p className="text-xs text-body mb-4">
-          Unsure what to write? Mentioning your Perth suburb or the type of nursing care (e.g. wound care, hospital recovery, NDIS) helps other families find us:
+          Unsure what to write? Mentioning your Perth suburb or the type of nursing care (e.g. wound care, Support at Home, DVA, CHSP, hospital recovery, or NDIS nursing) helps other families find us:
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
           {reviewTips.map((tip, idx) => (
