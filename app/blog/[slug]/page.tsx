@@ -30,7 +30,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: post.title.length > 52 ? { absolute: post.title } : `${post.title} | Care N Cure`,
+    title: post.title.length > 44 ? { absolute: post.title } : post.title,
     description: post.excerpt,
     authors: [{ name: post.author }],
     keywords: post.tags,
