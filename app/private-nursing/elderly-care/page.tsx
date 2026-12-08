@@ -21,10 +21,10 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Elderly Nursing Care at Home Perth | At Home Nurses for Elderly | Care N Cure',
+    absolute: 'Elderly Nurse at Home Perth | ★5.0 · From $110/hr',
   },
   description:
-    'In-home elderly nursing care in Perth from $110/hr with $0 travel fees within 50km. Dedicated AHPRA Registered Nurse for ageing parents — medication safety, dementia support, palliative care & Support at Home. Call 1300 919 663.',
+    'No GP referral needed. In-home elderly nursing care in Perth from $110/hr with $0 travel fees within 50km. Dedicated AHPRA RN for ageing parents, dementia & Support at Home ($0 co-pay). Call 1300 919 663.',
   keywords: [
     'at home nurse for elderly perth',
     'private in home care for the elderly perth',

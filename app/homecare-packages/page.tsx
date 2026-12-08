@@ -8,10 +8,10 @@ import { Award, ShieldCheck, HeartPulse, UserCheck, CheckCircle, CheckCircle2 } 
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Care Packages Perth | Self-Managed HCP Levels 1-4 & Support at Home | Care N Cure',
+    absolute: 'Home Care Packages Perth | Self-Managed · 0% Co-Pay',
   },
   description:
-    'Nurse-led Home Care Package support in Perth. We partner with self-managed HCP participants (Trilogy Care) for clinical nursing, sterile wound care, medication reviews & Support at Home. Call 1300 919 663.',
+    'Self-managed Home Care Packages & Support at Home nursing in Perth (Trilogy Care partner). 0% client clinical co-pay, $0 travel within 50km & 24–48h AHPRA RN start. Call 1300 919 663.',
   keywords: [
     'home care packages perth',
     'best in-home nursing care providers for support at home',

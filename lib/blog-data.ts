@@ -520,9 +520,9 @@ If you or a loved one has an upcoming procedure at Hollywood Private, Bethesda, 
   {
     id: '9',
     slug: 'best-home-care-providers-perth',
-    title: 'Top Home Care & Nursing Providers in Perth: 2026 Comparison & Guide',
+    title: 'Best Home Care Providers Perth (2026 Rates & Guide)',
     excerpt:
-      'An objective 2026 comparison of Perth’s top home care, aged care, and in-home nursing providers — evaluating clinical oversight, dedicated nurse models, government funding vs private rates, and verified WA coverage.',
+      'Compare Perth’s top home care & nursing providers (2026): private nurse rates ($110/hr vs $180+/hr), Support at Home 0% co-pay, 24–48h start & zero travel fees.',
     content: `Choosing an in-home care provider for an ageing parent, post-hospital recovery, or complex disability support in Perth is one of the most consequential decisions a family will make. With the Australian Government's Support at Home program now in effect and shifting NDIS quality standards, families are faced with an overwhelming mix of hospital conglomerates, faith-based aged care organisations, national carer brokers, and specialized nurse-led practices.
 
 However, many online directories publish misleading "price comparisons" that conflate regulated government funding caps with private hourly nursing rates, or confuse a national corporate head office with actual on-the-ground nurse availability in Perth suburbs.

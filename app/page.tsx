@@ -14,16 +14,17 @@ import { DedicatedNurseSection } from '@/components/sections/dedicated-nurse-sec
 import { PatientStorySection } from '@/components/sections/patient-story-section'
 import { GoogleReviewsSection } from '@/components/sections/google-reviews-section'
 import { FundedCareSection } from '@/components/sections/funded-care-section'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 
 import { DecisionBlock } from '@/components/sections/decision-block'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Care Nurse & Nursing Care Services Perth | Care N Cure',
+    absolute: 'Home Nurse Perth | ★5.0 · From $110/hr · 24h Start',
   },
   description:
-    'Perth nurse-led home care services & home nursing from $110/hr with $0 travel fees within 50km. Dedicated AHPRA Registered Nurse for aged care, wound care & Support at Home (0% clinical co-pay). Start in 24–48h. Call 1300 919 663.',
+    'No GP referral needed. Speak with an AHPRA Registered Nurse at home in Perth today — Support at Home ($0 co-pay), NDIS & private nursing from $110/hr with $0 travel fees within 50km. Call 1300 919 663.',
   keywords: [
     'home care services wa',
     'home care providers perth',
@@ -142,6 +143,9 @@ export default function HomePage() {
         ctaPrimary={{ text: 'Call Nurse Desk: 1300 919 663', href: 'tel:1300919663', isPhone: true }}
         ctaSecondary={{ text: 'Book Free 24–48h Assessment', href: '/contact' }}
       />
+
+      {/* Instant Conversion Strip: 15-second RN Callback Request */}
+      <QuickCallbackStrip />
 
       {/* Decision Block: What kind of support are you looking for? */}
       <DecisionBlock />

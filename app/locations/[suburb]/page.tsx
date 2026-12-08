@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { PageHeader } from '@/components/page-header'
 import { ContactForm } from '@/components/contact-form'
 import { CTASection } from '@/components/sections/cta'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { SuburbPageSchema, FAQPageSchema, BreadcrumbSchema } from '@/components/schema'
 import { CheckCircle2, ShieldCheck, Phone, Stethoscope, HeartPulse, MapPin } from 'lucide-react'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
@@ -611,111 +612,108 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
   // Build a concise surrounding-suburbs string (max 2 suburbs)
   const nearbyShort = data.surroundingSuburbs.split(',').slice(0, 2).join(' &')
 
-  // Mirrors how Perth families actually search (GSC): "aged care [suburb]", "home care [suburb]", "community nursing care [suburb]"
-  let pageTitle = `Aged Care & Home Nurse ${data.name} WA | In-Home Care | Care N Cure`
-  let pageDesc = `Local aged care at home & community nursing in ${data.name}, Perth. Dedicated Registered Nurse coordinator. Private or Support at Home. No referral. Call 1300 919 663.`
+  // Mirrors how Perth families actually search (GSC): concise <=58 char titles with price/rating CTR hook
+  let pageTitle = `Home Nurse & Aged Care ${data.name} | From $110/hr`
+  let pageDesc = `Local aged care at home & community nursing in ${data.name}, Perth from $110/hr ($0 travel fees). Dedicated AHPRA RN coordinator. No GP referral needed. Call 1300 919 663.`
 
   if (suburb === 'gosnells') {
-    pageTitle = 'Home Nurse Gosnells WA | Practice Headquarters & In-Home Aged Care | Care N Cure'
-    pageDesc = 'Care N Cure headquarters at 2232B Albany Hwy, Gosnells. Rapid in-home registered nurse visits, sterile wound care, injections, NDIS & aged care at home. Call 1300 919 663.'
+    pageTitle = 'Home Nurse Gosnells WA (HQ) | ★5.0 · From $110/hr'
+    pageDesc = 'Care N Cure verified clinical HQ at 2232B Albany Hwy, Gosnells. Rapid in-home RN visits from $110/hr ($0 travel fees), sterile wound care, NDIS & aged care at home. Call 1300 919 663.'
   } else if (suburb === 'armadale') {
-    pageTitle = 'At Home Nurse Armadale | In-Home Aged Care & Nursing | Care N Cure'
-    pageDesc = 'AHPRA registered nurses providing at-home nursing care in Armadale & south-east Perth. Wound care, aged care in-home support, post-hospital recovery. Call 1300 919 663.'
+    pageTitle = 'Home Nurse Armadale WA | ★5.0 · From $110/hr'
+    pageDesc = 'AHPRA registered nurses providing at-home nursing care in Armadale & south-east Perth from $110/hr ($0 travel). Wound care, aged care & post-hospital recovery. Call 1300 919 663.'
   } else if (suburb === 'canning-vale') {
-    pageTitle = 'Aged Care Canning Vale & Community Nursing Care | Care N Cure Perth'
-    pageDesc = 'Aged care in-home support & community nursing in Canning Vale, WA. Sterile wound dressings, medication & Support at Home by AHPRA RNs. 10 mins from Gosnells HQ. Call 1300 919 663.'
+    pageTitle = 'Aged Care & Nursing Canning Vale | From $110/hr'
+    pageDesc = 'Aged care in-home support & community nursing in Canning Vale, WA from $110/hr ($0 travel). Sterile wound dressings, medication & Support at Home by AHPRA RNs. Call 1300 919 663.'
   } else if (suburb === 'harrisdale') {
-    pageTitle = 'Aged Care & Home Nurse Harrisdale WA | In-Home Clinical Care | Care N Cure'
-    pageDesc = 'In-home registered nurse visits & aged care in Harrisdale WA. Same-day nurse intake, sterile wound care & aged care with a dedicated RN coordinator. Call 1300 919 663.'
+    pageTitle = 'Home Care & Nurse Harrisdale | ★5.0 · From $110/hr'
+    pageDesc = 'In-home registered nurse visits & aged care in Harrisdale WA from $110/hr ($0 travel fees). 24–48h nurse intake, sterile wound care & dedicated RN coordinator. Call 1300 919 663.'
   } else if (suburb === 'southern-river') {
-    pageTitle = 'Aged Care at Home Southern River WA | Registered Nurse Home Visits | Care N Cure'
-    pageDesc = 'Local aged care at home & clinical nursing in Southern River. Minutes from Gosnells HQ. Sterile wound dressings, post-hospital recovery & senior support. Call 1300 919 663.'
+    pageTitle = 'Aged Care & Nurse Southern River | From $110/hr'
+    pageDesc = 'Local aged care at home & clinical nursing in Southern River ($0 travel from Gosnells HQ). Sterile wound dressings, post-hospital recovery & senior support. Call 1300 919 663.'
   } else if (suburb === 'piara-waters') {
-    pageTitle = 'Home Nurse & Aged Care Piara Waters WA | In-Home Clinical Care | Care N Cure'
-    pageDesc = 'Local registered nurse home visits in Piara Waters WA. Minutes from our Gosnells headquarters. Chronic illness monitoring, wound care & aged care support. Call 1300 919 663.'
+    pageTitle = 'Home Nurse & Aged Care Piara Waters | From $110/hr'
+    pageDesc = 'Local registered nurse home visits in Piara Waters WA ($0 travel from Gosnells HQ). Chronic illness monitoring, wound care & aged care support. Call 1300 919 663.'
   } else if (suburb === 'thornlie') {
-    pageTitle = 'Home Care & Community Nursing Thornlie | From $110/hr ($0 Travel) | Care N Cure'
+    pageTitle = 'Home Care & Nursing Thornlie | $110/hr · $0 Travel'
     pageDesc = 'AHPRA Registered Nurses 5 mins away in Thornlie, Langford & Crestwood. From $110/hr with $0 travel fees, 0% Support at Home clinical co-pay & 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'willetton') {
-    pageTitle = 'Aged Care at Home Willetton & Riverton WA | Registered Nurses | Care N Cure'
-    pageDesc = 'Aged care at home & clinical nursing for Willetton, Riverton & Rossmoyne seniors. Dedicated Registered Nurse coordinator. Zero travel fees. Call 1300 919 663.'
+    pageTitle = 'Aged Care & Nurse Willetton | From $110/hr ($0 Travel)'
+    pageDesc = 'Aged care at home & clinical nursing for Willetton, Riverton & Rossmoyne seniors from $110/hr with $0 travel fees. Dedicated Registered Nurse coordinator. Call 1300 919 663.'
   } else if (suburb === 'cockburn-central') {
-    pageTitle = 'Home Nurse Cockburn Central, Success & Atwell | Aged Care WA | Care N Cure'
-    pageDesc = 'AHPRA Registered Nurses serving Cockburn Central, Success, Atwell & Aubin Grove. Post-hospital discharge nursing near Fiona Stanley Hospital. Call 1300 919 663.'
+    pageTitle = 'Home Nurse Cockburn Central | ★5.0 · From $110/hr'
+    pageDesc = 'AHPRA Registered Nurses serving Cockburn Central, Success & Atwell ($0 travel fees). Post-hospital discharge nursing near Fiona Stanley Hospital. Call 1300 919 663.'
   } else if (suburb === 'bull-creek') {
-    pageTitle = 'In-Home Nursing & Aged Care Bull Creek & Leeming WA | Care N Cure'
-    pageDesc = 'In-home nursing care & aged care support in Bull Creek, Leeming & Bateman. Clinical wound care & medication management near Fiona Stanley. Call 1300 919 663.'
+    pageTitle = 'Home Nursing & Aged Care Bull Creek | From $110/hr'
+    pageDesc = 'In-home nursing care & aged care support in Bull Creek, Leeming & Bateman ($0 travel fees). Clinical wound care & medication management near Fiona Stanley. Call 1300 919 663.'
   } else if (suburb === 'melville') {
-    pageTitle = 'In-Home Aged Care & Home Care Packages Melville | $0 Clinical Co-Pay | Care N Cure'
+    pageTitle = 'Aged Care & Nurse Melville | 0% SaH Co-Pay · ★5.0'
     pageDesc = 'In-home aged care & Support at Home clinical nursing ($0 client co-pay) across Melville, Alfred Cove & Myaree. Private care from $110/hr, $0 travel fees, 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'baldivis') {
-    pageTitle = 'Community Nursing Care Baldivis & Home Nurse WA | $0 Travel · 24–48h Start | Care N Cure'
+    pageTitle = 'Community Nursing & Home Nurse Baldivis | $110/hr'
     pageDesc = 'Dedicated community nursing care & aged care at home in Baldivis, Wellard & Warnbro from $110/hr with $0 travel fees. Sterile wound dressings, NDIS & Support at Home. Call 1300 919 663.'
   } else if (suburb === 'joondanna') {
-    pageTitle = 'Community Nursing Care Joondanna & Tuart Hill | In-Home RN | Care N Cure'
+    pageTitle = 'Community Nursing Joondanna & Tuart Hill | $110/hr'
     pageDesc = 'In-home community nursing care & aged care in Joondanna, Tuart Hill & Yokine. AHPRA Registered Nurses from $110/hr with $0 travel fees, wound care & 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'rockingham') {
-    pageTitle = 'Home Nurse Rockingham & Baldivis | AHPRA Registered In-Home Nursing | Care N Cure'
-    pageDesc = 'Need a home nurse in Rockingham or Baldivis? AHPRA Registered Nurses for wound care, medication management & post-hospital recovery across southern Perth. No referral needed. Call 1300 919 663.'
+    pageTitle = 'Home Nurse Rockingham & Baldivis | From $110/hr'
+    pageDesc = 'Need a home nurse in Rockingham or Baldivis? AHPRA Registered Nurses for wound care, medication & post-hospital recovery from $110/hr ($0 travel fees). No referral needed. Call 1300 919 663.'
   } else if (suburb === 'south-perth') {
-    pageTitle = 'Home Nurse South Perth, Como & Kensington | In-Home Nursing | Care N Cure'
+    pageTitle = 'Home Nurse South Perth & Como | ★5.0 · From $110/hr'
     pageDesc = 'Experienced home nurse services in South Perth, Como, Manning & Kensington. From $110/hr with $0 travel fees within 50km. Medication safety & aged care at home. Call 1300 919 663.'
   } else if (suburb === 'joondalup') {
-    pageTitle = 'Home Care Joondalup & North of the River Perth | In-Home Nursing | Care N Cure'
+    pageTitle = 'Home Care & Nurse Joondalup | ★5.0 · $0 Travel'
     pageDesc = 'AHPRA Registered Nurses across Joondalup & North of the River Perth from $110/hr with $0 travel fees within 50km. Wound care, aged care & 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'claremont') {
-    pageTitle = 'Home Nurse Claremont | Wound Care & In-Home Nursing Perth | Care N Cure'
-    pageDesc = 'AHPRA Registered Nurses providing in-home wound care, medication management & post-hospital nursing in Claremont & western Perth suburbs. Call 1300 919 663.'
-  } else if (suburb === 'gosnells') {
-    pageTitle = 'Aged Care & Home Nurse Gosnells WA | Verified Practice HQ | Care N Cure'
-    pageDesc = 'Care N Cure verified clinical headquarters at 2232B Albany Hwy, Gosnells WA. In-home RN visits from $110/hr, $0 travel fees, sterile wound care & Support at Home. Call 1300 919 663.'
+    pageTitle = 'Home Nurse Claremont | Wound Care · From $110/hr'
+    pageDesc = 'AHPRA Registered Nurses providing in-home wound care, medication management & post-hospital nursing in Claremont & western Perth ($0 travel fees). Call 1300 919 663.'
   } else if (suburb === 'beckenham') {
-    pageTitle = 'Home Care Beckenham & Cannington WA | In-Home Aged Care RN | Care N Cure'
+    pageTitle = 'Home Care & Nurse Beckenham | $110/hr · $0 Travel'
     pageDesc = 'Dedicated AHPRA Registered Nurse home visits in Beckenham & Cannington (10 mins from Gosnells HQ). From $110/hr, $0 travel, 0% SaH co-pay & 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'mount-pleasant') {
-    pageTitle = 'Home Care Services Mount Pleasant & Brentwood WA | Care N Cure'
+    pageTitle = 'Home Care Mount Pleasant WA | ★5.0 · From $110/hr'
     pageDesc = 'Private in-home nursing & aged care across Mount Pleasant & Brentwood from $110/hr ($0 travel fees). Medication safety, wound care & Support at Home. Call 1300 919 663.'
   } else if (suburb === 'floreat') {
-    pageTitle = 'Home Care Services Floreat & Wembley Downs WA | In-Home RN | Care N Cure'
+    pageTitle = 'Home Care Floreat & Wembley Downs | From $110/hr'
     pageDesc = 'AHPRA Registered Nurses delivering in-home aged care & post-hospital support across Floreat & Wembley Downs from $110/hr ($0 travel fees). 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'inglewood') {
-    pageTitle = 'In-Home Nursing Inglewood, Maylands & Bedford WA | Care N Cure'
+    pageTitle = 'In-Home Nursing Inglewood & Maylands | From $110/hr'
     pageDesc = 'Dedicated AHPRA Registered Nurse visits in Inglewood, Maylands & Bedford from $110/hr with $0 travel fees. Sterile dressings, injections & Support at Home. Call 1300 919 663.'
   } else if (suburb === 'forrestdale') {
-    pageTitle = 'Aged Care & In-Home Nursing Forrestdale WA | 24–48h Start | Care N Cure'
+    pageTitle = 'Aged Care & Nursing Forrestdale | 24h Start · $110/hr'
     pageDesc = 'In-home aged care & registered nurse visits in Forrestdale, Hilbert & Piara Waters (10 mins from Gosnells HQ) with $0 travel fees. Call 1300 919 663.'
   } else if (suburb === 'byford') {
-    pageTitle = 'Home Care & In-Home Aged Care Byford WA | $0 Travel · 24–48h Start | Care N Cure'
+    pageTitle = 'Home Care & Nurse Byford WA | $110/hr · 24h Start'
     pageDesc = 'In-home aged care & registered nurse visits in Byford & Serpentine-Jarrahdale from $110/hr with $0 travel surcharges. One dedicated RN coordinator. Call 1300 919 663.'
   } else if (suburb === 'applecross') {
-    pageTitle = 'Home Care Services & Private Nurse Applecross WA | From $110/hr | Care N Cure'
+    pageTitle = 'Home Care & Private Nurse Applecross | From $110/hr'
     pageDesc = 'Private nursing visits, home care & surgical wound dressings in Applecross, Mount Pleasant & Ardross from $110/hr ($0 travel fees). Dedicated AHPRA RN within 24–48h. Call 1300 919 663.'
   } else if (suburb === 'fremantle') {
-    pageTitle = 'Aged Care Agency & Home Nurse Fremantle WA | From $110/hr · $0 Travel | Care N Cure'
+    pageTitle = 'Aged Care & Home Nurse Fremantle | From $110/hr'
     pageDesc = 'Nurse-led aged care at home & clinical nursing across Fremantle, Beaconsfield & South Fremantle from $110/hr ($0 travel fees, 0% SaH co-pay). 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'east-fremantle') {
-    pageTitle = 'Private Nurse & Post-Hospital Recovery East Fremantle WA | Care N Cure'
+    pageTitle = 'Private Nurse & Aged Care East Fremantle | $110/hr'
     pageDesc = 'Discreet 1-on-1 private nursing, surgical wound care & Support at Home nursing in East Fremantle & Bicton ($0 travel fees, 24–48h start). Call 1300 919 663.'
   } else if (suburb === 'nedlands') {
-    pageTitle = 'Private Nurse Nedlands | Surgical Wound Care & Hospital Recovery | Care N Cure'
-    pageDesc = 'Clinical nursing care near Sir Charles Gairdner Hospital & Hollywood Private in Nedlands, Dalkeith & Crawley. Fast 24-48h start. Call 1300 919 663.'
+    pageTitle = 'Private Nurse Nedlands | Post-Op & SCGH Discharge'
+    pageDesc = 'Clinical nursing care near Sir Charles Gairdner Hospital & Hollywood Private in Nedlands, Dalkeith & Crawley from $110/hr ($0 travel). Fast 24-48h start. Call 1300 919 663.'
   } else if (suburb === 'subiaco') {
-    pageTitle = 'Home Nurse Subiaco | Sterile Wound Care & Post-Operative Nursing | Care N Cure'
-    pageDesc = 'Registered nurse visits across Subiaco, Jolimont & West Perth. Sterile wound dressings, stitch/staple removal & medication reviews. Call 1300 919 663.'
+    pageTitle = 'Home Nurse Subiaco | Wound Care · From $110/hr'
+    pageDesc = 'Registered nurse visits across Subiaco, Jolimont & West Perth from $110/hr ($0 travel). Sterile wound dressings, stitch/staple removal & medication reviews. Call 1300 919 663.'
   } else if (suburb === 'cottesloe') {
-    pageTitle = 'Home Nurse Cottesloe | Private Elderly Care & Companion Nursing | Care N Cure'
-    pageDesc = 'Private nursing & aged care companion support in Cottesloe, Swanbourne & Peppermint Grove. AHPRA Registered Nurse coordinator. Call 1300 919 663.'
+    pageTitle = 'Home Nurse Cottesloe | Elderly Care · From $110/hr'
+    pageDesc = 'Private nursing & aged care companion support in Cottesloe, Swanbourne & Peppermint Grove from $110/hr ($0 travel). AHPRA Registered Nurse coordinator. Call 1300 919 663.'
   } else if (suburb === 'bunbury') {
-    pageTitle = 'Home Nurse Bunbury WA & In-Home Aged Care | Care N Cure'
+    pageTitle = 'Home Nurse Bunbury WA | Aged Care & NDIS Nursing'
     pageDesc = 'Professional registered nurse home visits in Bunbury, Eaton & Australind. Bunbury Hospital discharge care, sterile wound dressings & NDIS nursing. Call 1300 919 663.'
   } else if (suburb === 'busselton') {
-    pageTitle = 'Home Nurse Busselton WA & Community Nursing Care | Care N Cure'
+    pageTitle = 'Home Nurse Busselton WA | Community Nursing & Care'
     pageDesc = 'In-home clinical nursing & aged care in Busselton, Dunsborough & Vasse. Busselton Health Campus post-hospital recovery, wound dressings & Support at Home. Call 1300 919 663.'
   } else if (suburb === 'albany') {
-    pageTitle = 'Home Nurse Albany WA & In-Home Aged Care | Care N Cure'
+    pageTitle = 'Home Nurse Albany WA | Aged Care & Wound Nursing'
     pageDesc = 'AHPRA Registered Nurses providing in-home care in Albany, Middleton Beach & Spencer Park. Albany Health Campus discharge care, chronic illness & wound care. Call 1300 919 663.'
   } else if (suburb === 'geraldton') {
-    pageTitle = 'Home Nurse Geraldton WA & In-Home Aged Care | Care N Cure'
+    pageTitle = 'Home Nurse Geraldton WA | Aged Care & Wound Nursing'
     pageDesc = 'Registered nurse visits & aged care at home in Geraldton, Bluff Point & Wandina. Sterile wound care, medication management & Geraldton Hospital discharge support. Call 1300 919 663.'
   }
 
@@ -1328,6 +1326,12 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
           </section>
         )
       })()}
+
+      <QuickCallbackStrip
+        defaultSuburb={data.name}
+        heading={`Request a Free Nurse Callback in ${data.name}`}
+        subheading={`Speak directly with an AHPRA Registered Nurse serving ${data.name} (${data.region}) — no GP referral needed, from $110/hr.`}
+      />
 
       <CTASection
         title={`Need an at-home nurse or aged care support in ${data.name}?`}

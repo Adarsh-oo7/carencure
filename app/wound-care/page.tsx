@@ -8,10 +8,10 @@ import { Bandage, ShieldAlert, Award, Stethoscope, CheckCircle } from 'lucide-re
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Wound Care Nurse Perth | In-Home Wound Dressing & Stitch Removal | Care N Cure',
+    absolute: 'In-Home Wound Care Perth | Skip the Wound Clinic',
   },
   description:
-    'Mobile wound care nurse in Perth from $110/hr ($0 travel within 50km). AHPRA Registered Nurses for sterile wound dressings, removal of stitches & surgical staples, diabetic ulcers & pressure care. 24h intake. Call 1300 919 663.',
+    'Benefits of private wound care at home vs Perth wound clinics: zero painful travel, lower infection risk & same AHPRA RN every visit. Stitches removal & ulcers from $110/hr ($0 travel). Call 1300 919 663.',
   keywords: [
     'wound care nurse perth',
     'wound dressing near me',

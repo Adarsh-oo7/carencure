@@ -18,10 +18,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Aged Care Agency Perth | Home Care Providers WA ($0 Clinical Co-Pay) | Care N Cure',
+    absolute: 'Aged Care Agency Perth | 0% Co-Pay · 24–48h Start',
   },
   description:
-    'Nurse-led aged care agency & home care provider in Perth. Dedicated AHPRA Registered Nurse coordinators for Support at Home ($0 clinical contribution) & private elderly care from $110/hr. 24–48h start. Call 1300 919 663.',
+    'Nurse-led aged care agency & home care provider in Perth. Dedicated AHPRA Registered Nurse coordinators for Support at Home ($0 clinical contribution) & private elderly care from $110/hr. Call 1300 919 663.',
   keywords: [
     'aged care agency perth',
     'aged care agency in perth',

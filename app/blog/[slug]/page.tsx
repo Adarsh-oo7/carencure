@@ -6,6 +6,7 @@ import { getBlogPost, getAllBlogPosts } from '@/lib/blog-data'
 import { Button } from '@/components/ui/button'
 import { Calendar, User, Clock, Tag, ArrowLeft, ArrowRight } from 'lucide-react'
 import { BreadcrumbSchema } from '@/components/schema'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 
 // Pre-build all blog post pages at build time (SSG)
 export function generateStaticParams() {
@@ -29,7 +30,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${post.title} | Care N Cure Blog`,
+    title: post.title.length > 52 ? { absolute: post.title } : `${post.title} | Care N Cure`,
     description: post.excerpt,
     authors: [{ name: post.author }],
     keywords: post.tags,
@@ -279,16 +280,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   </p>
                   <Link
                     href="/contact"
-                    className="btn-primary w-full text-center flex items-center justify-center gap-2"
+                    className="w-full text-center flex items-center justify-center gap-2 bg-navy hover:bg-navy-light text-white font-bold text-sm py-3 px-4 rounded-xl shadow-sm transition-colors"
                   >
                     Book a free consultation
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <a
                     href="tel:1300919663"
-                    className="mt-3 flex items-center justify-center gap-2 text-sm text-teal-accent font-semibold hover:underline"
+                    className="mt-2.5 w-full flex items-center justify-center gap-2 bg-teal-accent hover:bg-teal-dark text-navy font-extrabold text-sm py-3 px-4 rounded-xl transition-colors"
                   >
-                    Or call 1300 919 663
+                    Call RN: 1300 919 663
                   </a>
                 </div>
 
@@ -320,6 +321,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
         </div>
       </section>
+
+      <QuickCallbackStrip
+        defaultNeed={post.category === 'Post-Hospital Care' ? 'Post-Hospital Discharge Care' : 'In-Home Nursing / Assessment'}
+        heading="Need a Registered Nurse in Perth Today?"
+        subheading="Skip agency waitlists. Request a free 15-minute RN callback to confirm rates ($110/hr, $0 travel within 50km) and 24–48h start."
+      />
 
       {/* Back to blog */}
       <section className="py-10 bg-surface border-t border-border">

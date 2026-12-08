@@ -10,10 +10,10 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Private Nurse at Home Perth | From $110/hr AHPRA RN | Care N Cure',
+    absolute: 'Private Nurse at Home Perth | ★5.0 · From $110/hr',
   },
   description:
-    'Hire a private nurse at home in Perth from $110/hr with $0 travel fees within 50km. AHPRA Registered Nurses for wound care, injections, catheter changes & post-op recovery. No GP referral needed. 24–48h start. Call 1300 919 663.',
+    'Hire a private AHPRA Registered Nurse at home in Perth with no GP referral needed. From $110/hr & $0 travel within 50km — wound care, injections & 24–48h post-op start. Call 1300 919 663.',
   keywords: [
     'private nurse perth',
     'private nurse at home perth',
