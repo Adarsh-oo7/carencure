@@ -7,6 +7,7 @@ import { ContactForm } from '@/components/contact-form'
 import { Activity, ShieldCheck, HeartPulse, UserCheck, CheckCircle2, Stethoscope, Phone, Award, Clock, DollarSign, MapPin, AlertCircle } from 'lucide-react'
 
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 
 export const metadata: Metadata = {
   title: {
@@ -419,6 +420,12 @@ export default function PrivateNursing() {
           </div>
         </div>
       </section>
+
+      <QuickCallbackStrip
+        defaultNeed="In-Home Nursing / Assessment"
+        heading="Hire a Private Registered Nurse in Perth Within 24–48 Hours"
+        subheading="No GP referral needed. Leave your number for a free 15-minute RN callback confirming rates ($110/hr) and $0 travel availability."
+      />
 
       <CTASection />
     </>
