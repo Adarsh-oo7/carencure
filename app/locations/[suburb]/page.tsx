@@ -5,6 +5,7 @@ import { PageHeader } from '@/components/page-header'
 import { ContactForm } from '@/components/contact-form'
 import { CTASection } from '@/components/sections/cta'
 import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { SuburbPageSchema, FAQPageSchema, BreadcrumbSchema } from '@/components/schema'
 import { CheckCircle2, ShieldCheck, Phone, Stethoscope, HeartPulse, MapPin } from 'lucide-react'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
@@ -617,23 +618,23 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
   let pageDesc = `Local aged care at home & community nursing in ${data.name}, Perth from $110/hr ($0 travel fees). Dedicated AHPRA RN coordinator. No GP referral needed. Call 1300 919 663.`
 
   if (suburb === 'gosnells') {
-    pageTitle = 'Home Nurse Gosnells WA (HQ) | ★5.0 · From $110/hr'
-    pageDesc = 'Care N Cure verified clinical HQ at 2232B Albany Hwy, Gosnells. Rapid in-home RN visits from $110/hr ($0 travel fees), sterile wound care, NDIS & aged care at home. Call 1300 919 663.'
+    pageTitle = 'Support at Home & Nurse Gosnells | ★5.0 · From $110/hr'
+    pageDesc = 'Support at Home Gosnells & clinical nursing HQ at 2232B Albany Hwy. Rapid in-home RN visits from $110/hr ($0 travel), sterile wound care, NDIS & aged care at home. Call 1300 919 663.'
   } else if (suburb === 'armadale') {
-    pageTitle = 'Home Nurse Armadale WA | ★5.0 · From $110/hr'
-    pageDesc = 'AHPRA registered nurses providing at-home nursing care in Armadale & south-east Perth from $110/hr ($0 travel). Wound care, aged care & post-hospital recovery. Call 1300 919 663.'
+    pageTitle = 'Aged Care Nursing Armadale WA | ★5.0 · From $110/hr'
+    pageDesc = 'AHPRA registered nurses providing aged care nursing in Armadale & south-east Perth from $110/hr ($0 travel). Support at Home ($0 co-pay), wound care & recovery. Call 1300 919 663.'
   } else if (suburb === 'canning-vale') {
-    pageTitle = 'Aged Care & Nursing Canning Vale | From $110/hr'
-    pageDesc = 'Aged care in-home support & community nursing in Canning Vale, WA from $110/hr ($0 travel). Sterile wound dressings, medication & Support at Home by AHPRA RNs. Call 1300 919 663.'
+    pageTitle = 'Home Nursing Canning Vale | Support at Home · $110/hr'
+    pageDesc = 'Home nursing Canning Vale & Support at Home clinical care from $110/hr ($0 travel). Sterile wound dressings, medication & aged care by AHPRA RNs. Call 1300 919 663.'
   } else if (suburb === 'harrisdale') {
-    pageTitle = 'Home Care & Nurse Harrisdale | ★5.0 · From $110/hr'
-    pageDesc = 'In-home registered nurse visits & aged care in Harrisdale WA from $110/hr ($0 travel fees). 24–48h nurse intake, sterile wound care & dedicated RN coordinator. Call 1300 919 663.'
+    pageTitle = 'Support at Home Harrisdale | ★5.0 · RN From $110/hr'
+    pageDesc = 'Support at Home Harrisdale & in-home registered nurse visits from $110/hr ($0 travel fees). 24–48h intake, wound care & dedicated RN coordinator via partner providers. Call 1300 919 663.'
   } else if (suburb === 'southern-river') {
-    pageTitle = 'Aged Care & Nurse Southern River | From $110/hr'
-    pageDesc = 'Local aged care at home & clinical nursing in Southern River ($0 travel from Gosnells HQ). Sterile wound dressings, post-hospital recovery & senior support. Call 1300 919 663.'
+    pageTitle = 'Support at Home Southern River | ★5.0 · From $110/hr'
+    pageDesc = 'Support at Home Southern River & clinical home nursing ($0 travel from Gosnells HQ). Sterile wound dressings, post-hospital recovery & senior support. Call 1300 919 663.'
   } else if (suburb === 'piara-waters') {
-    pageTitle = 'Home Nurse & Aged Care Piara Waters | From $110/hr'
-    pageDesc = 'Local registered nurse home visits in Piara Waters WA ($0 travel from Gosnells HQ). Chronic illness monitoring, wound care & aged care support. Call 1300 919 663.'
+    pageTitle = 'Registered Nurse Piara Waters | ★5.0 · From $110/hr'
+    pageDesc = 'Registered nurse Piara Waters WA ($0 travel from Gosnells HQ). In-home chronic illness monitoring, Support at Home clinical nursing, wound care & aged care. Call 1300 919 663.'
   } else if (suburb === 'thornlie') {
     pageTitle = 'Home Care & Nursing Thornlie | $110/hr · $0 Travel'
     pageDesc = 'AHPRA Registered Nurses 5 mins away in Thornlie, Langford & Crestwood. From $110/hr with $0 travel fees, 0% Support at Home clinical co-pay & 24–48h start. Call 1300 919 663.'
@@ -683,8 +684,8 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     pageTitle = 'Aged Care & Nursing Forrestdale | 24h Start · $110/hr'
     pageDesc = 'In-home aged care & registered nurse visits in Forrestdale, Hilbert & Piara Waters (10 mins from Gosnells HQ) with $0 travel fees. Call 1300 919 663.'
   } else if (suburb === 'byford') {
-    pageTitle = 'Home Care & Nurse Byford WA | $110/hr · 24h Start'
-    pageDesc = 'In-home aged care & registered nurse visits in Byford & Serpentine-Jarrahdale from $110/hr with $0 travel surcharges. One dedicated RN coordinator. Call 1300 919 663.'
+    pageTitle = 'Home Nursing Byford WA | ★5.0 · $110/hr · $0 Travel'
+    pageDesc = 'Home nursing Byford & Serpentine-Jarrahdale from $110/hr with $0 travel surcharges. In-home aged care, Support at Home nursing & dedicated RN coordinator. Call 1300 919 663.'
   } else if (suburb === 'applecross') {
     pageTitle = 'Home Care & Private Nurse Applecross | From $110/hr'
     pageDesc = 'Private nursing visits, home care & surgical wound dressings in Applecross, Mount Pleasant & Ardross from $110/hr ($0 travel fees). Dedicated AHPRA RN within 24–48h. Call 1300 919 663.'
@@ -1265,6 +1266,12 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
             </div>
 
           </div>
+        </div>
+      </section>
+
+      <section className="py-10 bg-white border-t border-border">
+        <div className="section-container">
+          <TrustCredibilityStrip compact />
         </div>
       </section>
 

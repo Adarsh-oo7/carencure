@@ -4,24 +4,28 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { HeartHandshake, ShieldCheck, Home, Car, CheckCircle, ArrowRight } from 'lucide-react'
 import { getFundedPagesByHub } from '@/lib/funded-pages'
 import { AGED_CARE_REGISTRATION } from '@/lib/registration'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Support at Home Perth | $0 Clinical Co-Pay & Bridging RN WA | Care N Cure',
+    absolute: 'Support at Home Nursing Perth | 0% Co-Pay · Care N Cure',
   },
   description:
-    'Clinical nursing under Support at Home attracts 0% participant contribution. Care N Cure delivers RN care as an associated provider (e.g. Trilogy Care) & offers $110–$160/hr private bridging (vs $180–$225/hr WA median) while waiting. Call 1300 919 663.',
+    'Support at Home nursing & clinical care in Perth (0% client contribution). Dedicated Support at Home registered nurses via approved partner providers like Trilogy Care, or $110/hr private bridging. Call 1300 919 663.',
   keywords: [
     'support at home perth',
-    'support at home nursing wa',
-    'government-funded home care services',
-    'best home care package providers perth',
-    'switch home care package provider perth',
-    'support at home clinical care contribution',
-    'support at home waitlist bridging perth',
+    'support at home nursing perth',
+    'support at home clinical care perth',
+    'support at home registered nurse',
+    'support at home nursing services',
+    'support at home provider perth',
+    'support at home harrisdale',
+    'support at home gosnells',
+    'support at home southern river',
     'trilogy care nursing partner perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/support-at-home' },
@@ -77,13 +81,13 @@ export default function SupportAtHome() {
 
 
       <PageHeader
-        title="Support at Home"
-        subtitle="Respectful, high-quality daily support to help you live independently and safely in your own home."
+        title="Support at Home Nursing & Clinical Care Perth"
+        subtitle="Dedicated Support at Home registered nurses delivering clinical nursing and personal support across Perth as an associated provider (0% clinical co-pay)."
         breadcrumbItems={[
           { name: 'Services', href: '/#services' },
           { name: 'Support at Home', href: '/support-at-home' },
         ]}
-        label="In-Home Daily Support"
+        label="Support at Home Nursing Services"
       />
 
       <section className="section-py bg-white">
@@ -289,29 +293,71 @@ export default function SupportAtHome() {
       </section>
 
       <section className="section-py bg-white border-t border-border">
-        <div className="section-container max-w-4xl">
-          <h2 className="text-navy font-bold text-xl mb-6">Related Nursing Services</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {[
-              { label: 'Companion Care', href: '/companion-care' },
-              { label: 'Mobility Support', href: '/mobility-support' },
-              { label: 'Private Nursing', href: '/private-nursing' },
-              { label: 'Home Care Packages', href: '/homecare-packages' },
-              { label: 'Free Support at Home Family Guide', href: '/support-at-home-guide' },
-              { label: 'Hospital Discharge Nursing', href: '/hospital-discharge-care-perth' },
-            ].map(({ label, href }) => (
-              <Link
-                key={href}
-                href={href}
-                className="card-base p-4 text-sm font-semibold text-navy hover:text-teal-accent flex items-center gap-2 transition-colors"
-              >
-                <span className="text-teal-accent">→</span>
-                {label}
-              </Link>
-            ))}
+        <div className="section-container max-w-4xl space-y-10">
+          <div>
+            <h2 className="text-navy font-bold text-xl mb-4">Related Nursing Services &amp; Support at Home Links</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                { label: 'Wound Care at Home Perth', href: '/wound-care' },
+                { label: 'Medication Management', href: '/medication-management' },
+                { label: 'Post-Hospital Care Perth', href: '/post-hospital-care' },
+                { label: 'Private Nursing Perth', href: '/private-nursing' },
+                { label: 'Support at Home Clinical Care', href: '/support-at-home/clinical-nursing' },
+                { label: 'Plan & Partner-Managed Care', href: '/support-at-home/plan-managed' },
+                { label: 'Associated Provider Nursing', href: '/support-at-home/self-managed' },
+                { label: 'Support at Home 2026 Guide', href: '/support-at-home-guide' },
+                { label: 'Hospital Discharge Nursing', href: '/hospital-discharge-care-perth' },
+              ].map(({ label, href }) => (
+                <Link
+                  key={href}
+                  href={href}
+                  className="card-base p-4 text-sm font-semibold text-navy hover:text-teal-accent flex items-center gap-2 transition-colors"
+                >
+                  <span className="text-teal-accent">→</span>
+                  {label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h3 className="text-navy font-bold text-lg mb-3">
+              Priority Support at Home Corridor (Gosnells HQ &amp; South-East Perth)
+            </h3>
+            <p className="text-body text-sm mb-4">
+              Same-day and 24–48h Support at Home Registered Nurse intake from our 2232B Albany Hwy, Gosnells hub with $0 metro travel:
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {[
+                { label: 'Support at Home Gosnells', href: '/locations/gosnells' },
+                { label: 'Support at Home Harrisdale', href: '/locations/harrisdale' },
+                { label: 'Home Nursing Canning Vale', href: '/locations/canning-vale' },
+                { label: 'Registered Nurse Piara Waters', href: '/locations/piara-waters' },
+                { label: 'Support at Home Southern River', href: '/locations/southern-river' },
+                { label: 'Aged Care Nursing Armadale', href: '/locations/armadale' },
+                { label: 'Home Nursing Byford', href: '/locations/byford' },
+                { label: 'All 52+ Perth Locations', href: '/locations' },
+              ].map((loc) => (
+                <Link
+                  key={loc.href}
+                  href={loc.href}
+                  className="px-3.5 py-2 rounded-full bg-surface border border-border text-xs font-semibold text-navy hover:border-teal-accent hover:text-teal-text transition-colors"
+                >
+                  {loc.label}
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
+
+      <QuickCallbackStrip
+        defaultNeed="Aged Care / Support at Home"
+        heading="Ask an RN About Support at Home Clinical Nursing"
+        subheading="Speak directly with an AHPRA Registered Nurse about 0% clinical co-payment nursing via partner providers or $110/hr private bridging."
+      />
 
       <CTASection
         title="Start with a free in-home consultation."

@@ -4,20 +4,23 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { Activity, ShieldCheck, HeartPulse, UserCheck, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Nursing Services Perth | Registered Nurse Clinical Care | Care N Cure',
+    absolute: 'Registered Nurse Home Visit Perth | ★5.0 · RN Care',
   },
   description:
-    'Hospital-grade home nursing services in Perth from $110/hr ($0 travel within 50km). AHPRA Registered Nurses for sterile wound dressings, catheter care, injections & vital signs monitoring. Call 1300 919 663.',
+    'Registered nurse home visits & clinical nursing at home in Perth from $110/hr ($0 travel within 50km) or $0 clinical co-pay via Support at Home & Plan-Managed NDIS. Sterile wounds, catheters & injections. Call 1300 919 663.',
   keywords: [
+    'registered nurse home visit perth',
+    'clinical nursing at home perth',
     'home nursing services perth',
     'clinical nursing services perth',
     'registered nurse clinical care perth',
-    'mobile nursing services perth',
-    'home nursing services',
+    'elderly nursing care perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/registered-nurses-clinical-care-services' },
 }
@@ -185,6 +188,10 @@ export default function ClinicalCareServices() {
               { label: 'Wound Care Services', href: '/wound-care' },
               { label: 'Post-Hospital Care', href: '/post-hospital-care' },
               { label: 'Medication Management', href: '/medication-management' },
+              { label: 'Support at Home Nursing', href: '/support-at-home' },
+              { label: 'Plan-Managed NDIS Nursing', href: '/ndis-nursing/plan-managed' },
+              { label: 'Aged Care Nursing Perth', href: '/aged-care-at-home-perth' },
+              { label: 'All Perth Suburbs', href: '/locations' },
             ].map(({ label, href }) => (
               <Link
                 key={href}
@@ -198,6 +205,14 @@ export default function ClinicalCareServices() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
+
+      <QuickCallbackStrip
+        defaultNeed="Clinical Nursing"
+        heading="Book a Registered Nurse Home Visit in Perth"
+        subheading="Speak directly with an AHPRA Registered Nurse about Support at Home (0% clinical co-pay), Plan-Managed NDIS, or private nursing from $110/hr."
+      />
 
       <CTASection
         title="Arrange clinical home care visits with a Registered Nurse."

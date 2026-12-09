@@ -4,6 +4,8 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import {
   Heart,
   HeartPulse,
@@ -21,9 +23,11 @@ export const metadata: Metadata = {
     absolute: 'Aged Care Agency Perth | 0% Co-Pay · 24–48h Start',
   },
   description:
-    'Nurse-led aged care agency & home care provider in Perth. Dedicated AHPRA Registered Nurse coordinators for Support at Home ($0 clinical contribution) & private elderly care from $110/hr. Call 1300 919 663.',
+    'Nurse-led aged care & elderly nursing care at home in Perth. Dedicated AHPRA Registered Nurse coordinators for Support at Home ($0 clinical contribution) & private elderly care from $110/hr. Call 1300 919 663.',
   keywords: [
     'aged care agency perth',
+    'elderly nursing care perth',
+    'support at home nursing perth',
     'aged care agency in perth',
     'aged care agencies perth',
     'home care providers perth',
@@ -514,6 +518,14 @@ export default function AgedCareAtHomePerthPage() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
+
+      <QuickCallbackStrip
+        defaultNeed="Aged Care / Support at Home"
+        heading="Speak With a Perth Elderly Care Registered Nurse"
+        subheading="Explore 0% clinical co-payment Support at Home nursing (partner-managed or self-managed) or $110/hr private elderly nursing care."
+      />
 
       {/* CTA Section */}
       <CTASection

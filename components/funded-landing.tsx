@@ -3,6 +3,8 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { CheckCircle2, ShieldCheck, Phone, ArrowRight } from 'lucide-react'
 import { type LandingPage, hubPath, getFundedPagesByHub } from '@/lib/funded-pages'
 import { NDIS_REGISTRATION } from '@/lib/registration'
@@ -165,6 +167,12 @@ export function FundedLanding({ page }: { page: LandingPage }) {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
+
+      <QuickCallbackStrip
+        defaultNeed={page.hub === 'ndis' ? 'NDIS Nursing Care' : 'Aged Care / Support at Home'}
+      />
 
       <CTASection />
     </>

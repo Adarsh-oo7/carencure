@@ -34,6 +34,7 @@ export type LandingPage = {
 
 const NDIS_RELATED = [
   { label: 'NDIS Nursing Care (overview)', href: '/ndis-nursing' },
+  { label: 'Plan-Managed NDIS nursing', href: '/ndis-nursing/plan-managed' },
   { label: 'Using NDIS funding for nursing', href: '/ndis-nursing/funding-guide' },
   { label: 'For Support Coordinators', href: '/ndis-nursing/support-coordinators' },
   { label: 'Your Dedicated Nurse model', href: '/your-dedicated-nurse' },
@@ -42,6 +43,7 @@ const NDIS_RELATED = [
 const SAH_RELATED = [
   { label: 'Support at Home (overview)', href: '/support-at-home' },
   { label: 'Support at Home clinical nursing', href: '/support-at-home/clinical-nursing' },
+  { label: 'Plan & partner-managed Support at Home', href: '/support-at-home/plan-managed' },
   { label: 'Self-managed Support at Home', href: '/support-at-home/self-managed' },
   { label: 'Choosing a provider in Perth', href: '/support-at-home/choosing-a-provider' },
 ]
@@ -470,18 +472,84 @@ export const fundedPages: LandingPage[] = [
     formService: 'NDIS Nursing & Clinical Support',
     procedureType: 'Wound and Pressure Injury Care',
   },
+  {
+    slug: 'plan-managed',
+    hub: 'ndis',
+    metaTitle: 'Plan-Managed NDIS Nursing Perth | Direct Invoicing | Care N Cure',
+    metaDescription:
+      'Plan-Managed NDIS nursing in Perth with $0 out-of-pocket fees. Care N Cure bills your Plan Manager directly within NDIS price limits for Registered Nurse clinical care.',
+    label: 'Plan-Managed NDIS',
+    h1: 'Plan-Managed NDIS Nursing Care in Perth',
+    subtitle:
+      'Direct invoices to your NDIS Plan Manager within NDIS Price Limits — $0 out-of-pocket fees and one dedicated Registered Nurse.',
+    answer: `Plan-Managed NDIS participants in Perth can engage Care N Cure immediately for in-home Registered Nurse care under Core or Capacity Building supports without needing an NDIA-registered provider. We send compliant, itemised invoices directly to your Plan Manager within NDIS Pricing Arrangements and Price Limits, with $0 out-of-pocket fees and $0 travel charges within 50km of our Gosnells hub.`,
+    sections: [
+      {
+        heading: 'How Plan-Managed NDIS Nursing Works with Care N Cure',
+        paragraphs: [
+          'Choosing Plan Management gives you the freedom to select specialist clinical nursing teams while your Plan Manager handles all NDIS portal claims and provider payments.',
+          'Under NDIS Choice and Control rules, Plan-Managed participants can appoint Care N Cure directly for Disability-Related Health Supports. Care typically starts within 24–48 hours of signing your clear, no-lock-in Service Agreement.',
+        ],
+        bullets: [
+          'Direct invoice submission straight to your nominated NDIS Plan Manager (e.g. Nib Thrive, My Plan Manager, Plan Partners, Leap In!)',
+          'All rates strictly compliant with current NDIS Pricing Arrangements and Price Limits',
+          'Full written nursing quotes and clinical care plans ready for Plan Managers and Support Coordinators',
+          'Consistent AHPRA Registered Nurse assigned for catheter care, PEG feeding, complex bowel care, wounds & medication',
+        ],
+      },
+      {
+        heading: 'What We Need to Get Started Within 24–48 Hours',
+        bullets: [
+          'Your NDIS participant details and Plan Manager contact email',
+          'Relevant GP, hospital, or allied health care directives if clinical procedures require medical orders',
+          'Whether nursing is funded under Core Supports or Capacity Building (or Support Coordinator approval)',
+        ],
+      },
+    ],
+    steps: [
+      { title: 'Share your Plan Manager details', text: 'Call 1300 919 663 or enquire online with your Plan Manager email and clinical needs.' },
+      { title: 'Free RN clinical assessment', text: 'A Registered Nurse visits your Perth home to assess needs and draft a clear care plan.' },
+      { title: 'Direct Plan Manager setup', text: 'We issue an NDIS-compliant Service Agreement and invoice your Plan Manager directly.' },
+      { title: 'Dedicated nurse visits begin', text: 'Scheduled visits start within 24–48 hours with zero out-of-pocket bills to you.' },
+    ],
+    faqs: [
+      {
+        question: 'Can Plan-Managed NDIS participants use Care N Cure?',
+        answer:
+          'Yes. Plan-Managed (as well as Self-Managed) NDIS participants have full Choice and Control to engage Care N Cure for Registered Nurse clinical supports.',
+      },
+      {
+        question: 'Will I ever pay a gap fee for Plan-Managed NDIS nursing?',
+        answer:
+          'No. We bill at or below official NDIS Pricing Arrangements and Price Limits and invoice your Plan Manager directly, so you pay zero out-of-pocket gap fees.',
+      },
+      {
+        question: 'Do you work alongside our existing Plan Manager and Support Coordinator?',
+        answer:
+          'Yes. We regularly partner with Plan Managers and Support Coordinators across Perth, providing fast quotes, service agreements, and written clinical progress summaries.',
+      },
+    ],
+    related: [
+      { label: 'NDIS Nursing Care (overview)', href: '/ndis-nursing' },
+      { label: 'Using NDIS funding for nursing', href: '/ndis-nursing/funding-guide' },
+      { label: 'For Support Coordinators', href: '/ndis-nursing/support-coordinators' },
+      { label: 'NDIS Wound & Pressure Care', href: '/ndis-nursing/wound-pressure-care' },
+    ],
+    formService: 'NDIS Nursing & Clinical Support',
+    procedureType: 'Plan-Managed NDIS Nursing',
+  },
 
   // ─────────────────────────── SUPPORT AT HOME ───────────────────────────
   {
     slug: 'clinical-nursing',
     hub: 'sah',
-    metaTitle: 'Support at Home Clinical Nursing Perth | No Client Contribution | Care N Cure',
+    metaTitle: 'Support at Home Clinical Care Perth | $0 Co-Pay RN',
     metaDescription:
-      'Get Registered Nurse care at home through Support at Home in Perth. Clinical care has no client contribution. Learn how to ask your provider for Care N Cure nurses.',
+      'Support at Home clinical nursing Perth with 0% participant contribution. Care N Cure provides a dedicated Support at Home registered nurse via registered providers such as Trilogy Care.',
     label: 'Support at Home — Clinical Care',
-    h1: 'Support at Home Clinical Nursing in Perth',
+    h1: 'Support at Home Clinical Care & Nursing in Perth',
     subtitle:
-      'Registered Nurse care at home, funded through your Support at Home budget — with no client contribution for clinical care.',
+      'Support at Home registered nurse care across Perth, funded through your Support at Home budget with 0% client contribution for clinical care.',
     answer: `Under the Australian Government's Support at Home program (which began on 1 November 2025), clinical supports such as nursing care do not attract a client contribution. That means wound care, medication management, continence care and other nursing can be delivered at home in Perth from your budget at no extra cost to you. ${SAH_STATUS}`,
     sections: [
       {
@@ -551,13 +619,13 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'self-managed',
     hub: 'sah',
-    metaTitle: 'Self-Managed Support at Home & Home Care Package Nurse Perth | Care N Cure',
+    metaTitle: 'Self-Managed Support at Home Nurse Perth | Care N Cure',
     metaDescription:
-      'Self-managing your Support at Home or Home Care Package in Perth? Choose your own Registered Nurse. Care N Cure works with registered self-management providers such as Trilogy Care.',
-    label: 'Self-Managed Aged Care',
-    h1: 'Self-Managed Support at Home & Home Care Packages: Choose Your Own Nurse in Perth',
+      'Associated nursing provider services for self-managed Support at Home in Perth. Choose your own Support at Home registered nurse via Trilogy Care & approved partners. Call 1300 919 663.',
+    label: 'Associated Provider Nursing',
+    h1: 'Associated Support at Home Nursing Provider Services in Perth',
     subtitle:
-      'Self-management lets you choose who comes into your home. Choose a Registered Nurse who will get to know you.',
+      'Self-managing Support at Home lets you choose an AHPRA Registered Nurse who visits consistently via your registered provider.',
     answer: `If you self-manage your Support at Home budget (or a transitioned Home Care Package) in Perth, you can usually ask your registered provider to engage the workers you choose. Care N Cure Registered Nurses work with self-managing clients through registered providers such as ${AGED_CARE_REGISTRATION.partnerExample}, delivering clinical care — which has no client contribution — while you stay in control.`,
     sections: [
       {
@@ -679,6 +747,70 @@ export const fundedPages: LandingPage[] = [
     ],
     formService: 'Support at Home Program',
     procedureType: 'Aged Care Provider Guidance',
+  },
+  {
+    slug: 'plan-managed',
+    hub: 'sah',
+    metaTitle: 'Plan & Partner-Managed Support at Home Nurse Perth | Care N Cure',
+    metaDescription:
+      'Support at Home nursing Perth through partner-managed or plan-managed arrangements with $0 clinical co-pay. Associated AHPRA Registered Nurses alongside your registered provider.',
+    label: 'Partner & Plan-Managed Support at Home',
+    h1: 'Plan-Managed & Partner-Managed Support at Home Nursing in Perth',
+    subtitle:
+      'Keep your registered Support at Home provider while adding Care N Cure as your dedicated clinical nursing team — with 0% clinical co-payment.',
+    answer: `Many Perth families looking for "plan-managed Support at Home" either use a full-service registered provider who manages their quarterly budget, or partner with a self-managed platform such as ${AGED_CARE_REGISTRATION.partnerExample}. In both arrangements, Care N Cure can be engaged as your associated clinical nursing provider so a dedicated AHPRA Registered Nurse delivers wound care, medication management and health monitoring with 0% participant co-payment for clinical care.`,
+    sections: [
+      {
+        heading: 'How Partner-Managed & Plan-Managed Support at Home Nursing Works',
+        paragraphs: [
+          SAH_STATUS,
+          'Because registered providers may engage specialist clinical nursing teams as associated providers, you do not have to accept rotating casual nurses or long internal waitlists when clinical care becomes urgent.',
+        ],
+        bullets: [
+          'Keep your preferred registered provider managing your quarterly budget and non-clinical services',
+          'Care N Cure invoices your registered provider directly — 0% client co-pay for approved Support at Home clinical nursing',
+          'Works seamlessly alongside providers including Trilogy Care, Bethanie, Juniper, Silverchain, and local WA providers',
+          'Ideal across Gosnells, Harrisdale, Canning Vale, Piara Waters, Southern River, Armadale, Byford and greater Perth',
+        ],
+      },
+      {
+        heading: 'Also Holding a Plan-Managed NDIS Plan?',
+        paragraphs: [
+          'If you are comparing Support at Home (older Australians aged 65+) with Plan-Managed NDIS funding (participants under 65), Care N Cure supports both programs directly with itemised provider invoicing and no lock-in contracts.',
+        ],
+      },
+    ],
+    steps: [
+      { title: 'Tell us your provider', text: 'Call 1300 919 663 and let us know who holds your Support at Home budget.' },
+      { title: 'We coordinate nursing engagement', text: 'With your consent, we contact your care coordinator to set up Care N Cure as your associated clinical nurse.' },
+      { title: 'In-home RN assessment', text: 'One dedicated Registered Nurse assesses wounds, medications, catheters or post-hospital needs.' },
+      { title: 'Zero-gap clinical care begins', text: 'Visits start within 24–48 hours with itemised clinical notes sent to your GP and provider.' },
+    ],
+    faqs: [
+      {
+        question: 'Is there a "plan-managed" option under Support at Home in Perth?',
+        answer:
+          'Under Support at Home, you can have a registered provider fully manage your budget (full-service management) or use a low-fee self-managed partner such as Trilogy Care. In either setup, your registered provider can engage Care N Cure as an associated nursing provider with 0% clinical co-payment.',
+      },
+      {
+        question: 'Can Care N Cure work with both Plan-Managed NDIS and Support at Home?',
+        answer:
+          'Yes. For Support at Home we work as an associated provider through your registered aged care provider, and for NDIS we invoice Plan Managers directly (or work with Self-Managed participants) within NDIS Price Limits.',
+      },
+      {
+        question: 'Will I pay an out-of-pocket fee for clinical nursing under Support at Home?',
+        answer:
+          'Under Australian Government Support at Home rules, approved clinical supports — including Registered Nursing — attract a 0% participant co-payment from your budget, and Care N Cure charges $0 metro travel within 50km of Gosnells.',
+      },
+    ],
+    related: [
+      { label: 'Support at Home nursing Perth', href: '/support-at-home' },
+      { label: 'Support at Home clinical care', href: '/support-at-home/clinical-nursing' },
+      { label: 'Self-managed Support at Home', href: '/support-at-home/self-managed' },
+      { label: 'Plan-Managed NDIS nursing', href: '/ndis-nursing/plan-managed' },
+    ],
+    formService: 'Support at Home Program',
+    procedureType: 'Partner-Managed Support at Home Nursing',
   },
 ]
 

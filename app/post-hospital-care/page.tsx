@@ -4,13 +4,21 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { ClipboardCheck, Heart, Shield, RefreshCw, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Post Hospital Care Perth | Discharge Nursing Support | Care N Cure',
+    absolute: 'Post Hospital Nursing Care Perth | ★5.0 · RN Discharge',
   },
-  description: 'Smooth hospital-to-home transitions with dedicated nurse coordinators. Discharge planning, medication checks & follow-up care across Perth. Call 1300 919 663.',
+  description: 'Post-hospital nursing care at home in Perth from AHPRA Registered Nurses. Hospital-to-home transitions, sterile wound care, medication checks, Support at Home ($0 clinical co-pay), NDIS & private nursing. Call 1300 919 663.',
+  keywords: [
+    'post hospital nursing care perth',
+    'post hospital care perth',
+    'hospital discharge nursing perth',
+    'registered nurse home visit perth',
+  ],
   alternates: { canonical: 'https://carencure.com.au/post-hospital-care' },
 }
 
@@ -192,8 +200,9 @@ export default function PostHospitalCare() {
               { label: 'Medication Management', href: '/medication-management' },
               { label: 'Clinical Nursing Care', href: '/registered-nurses-clinical-care-services' },
               { label: 'Home Care Packages', href: '/homecare-packages' },
+              { label: 'Support at Home Clinical Care', href: '/support-at-home/clinical-nursing' },
               { label: 'Hospital Discharge Referrals', href: '/hospital-discharge-care-perth' },
-              { label: 'Support at Home Family Guide', href: '/support-at-home-guide' },
+              { label: 'All Perth Service Suburbs', href: '/locations' },
             ].map(({ label, href }) => (
               <Link
                 key={href}
@@ -207,6 +216,14 @@ export default function PostHospitalCare() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
+
+      <QuickCallbackStrip
+        defaultNeed="Post-Hospital Recovery"
+        heading="Plan Post-Hospital Nursing Care Before Discharge"
+        subheading="Speak directly with a Registered Nurse coordinator for 24–48h Perth home recovery via Support at Home, NDIS, or private care."
+      />
 
       <CTASection
         title="Discharged soon? Plan ahead today."

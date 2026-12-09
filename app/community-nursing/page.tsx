@@ -5,6 +5,8 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import {
   Stethoscope,
   ShieldCheck,
@@ -19,15 +21,21 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Community Nursing Care Perth | Registered Nurse Home Visits | Care N Cure',
+    absolute: 'Clinical Nursing at Home Perth | ★5.0 · AHPRA RN',
   },
   description:
-    'Community nursing in Perth for clinical support at home, including monitoring, wound care, medication support and post-hospital recovery. Ask about availability.',
+    'Clinical nursing & community nursing at home in Perth from AHPRA Registered Nurses. Wound care, medication management, catheter care & chronic disease monitoring under Support at Home ($0 clinical co-pay), Plan-Managed NDIS, or $110/hr private.',
+  keywords: [
+    'clinical nursing at home perth',
+    'community nursing perth',
+    'registered nurse home visit perth',
+    'elderly nursing care perth',
+  ],
   alternates: { canonical: 'https://carencure.com.au/community-nursing' },
   openGraph: {
-    title: 'Community Nursing Care Perth | Registered Nurse Home Visits | Care N Cure',
+    title: 'Clinical Nursing at Home Perth | ★5.0 · AHPRA RN | Care N Cure',
     description:
-      'Community nursing in Perth for clinical support at home, including monitoring, wound care, medication support and post-hospital recovery. Ask about availability.',
+      'Clinical and community nursing at home in Perth: wound care, medication support, chronic monitoring & post-hospital recovery. Ask about 24–48h availability.',
     url: 'https://carencure.com.au/community-nursing',
   },
 }
@@ -254,6 +262,41 @@ export default function CommunityNursingPage() {
           </div>
         </div>
       </section>
+
+      <section className="section-py bg-white border-t border-border">
+        <div className="section-container max-w-4xl">
+          <h2 className="text-navy font-bold text-xl mb-6">Related Clinical Nursing &amp; Support Pages</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {[
+              { label: 'Wound Care at Home', href: '/wound-care' },
+              { label: 'Medication Management', href: '/medication-management' },
+              { label: 'Post-Hospital Care Perth', href: '/post-hospital-care' },
+              { label: 'Support at Home Clinical Care', href: '/support-at-home/clinical-nursing' },
+              { label: 'Plan-Managed NDIS Nursing', href: '/ndis-nursing/plan-managed' },
+              { label: 'Registered Nurse Home Visits', href: '/registered-nurses-clinical-care-services' },
+              { label: 'Aged Care Nursing Perth', href: '/aged-care-at-home-perth' },
+              { label: 'All Perth Service Locations', href: '/locations' },
+            ].map(({ label, href }) => (
+              <Link
+                key={href}
+                href={href}
+                className="card-base p-4 text-sm font-semibold text-navy hover:text-teal-accent flex items-center gap-2 transition-colors"
+              >
+                <span className="text-teal-accent">→</span>
+                {label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <TrustCredibilityStrip />
+
+      <QuickCallbackStrip
+        defaultNeed="Clinical Nursing"
+        heading="Request Clinical Nursing at Home in Perth"
+        subheading="Speak directly with an AHPRA Registered Nurse about Support at Home, Plan-Managed NDIS, or private clinical visits from $110/hr."
+      />
 
       <CTASection
         title="Need community nursing support at home?"

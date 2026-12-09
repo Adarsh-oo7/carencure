@@ -4,6 +4,7 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { Bandage, ShieldAlert, Award, Stethoscope, CheckCircle } from 'lucide-react'
 
@@ -251,9 +252,9 @@ export default function WoundCare() {
           <h2 className="text-navy font-bold text-xl mb-6">Related Nursing Services</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { label: 'Private Nursing', href: '/private-nursing' },
-              { label: 'Clinical Oversight', href: '/registered-nurses-clinical-care-services' },
-              { label: 'Post-Surgical Care', href: '/post-hospital-care' },
+              { label: 'Support at Home Clinical Care', href: '/support-at-home/clinical-nursing' },
+              { label: 'Private Nursing Perth', href: '/private-nursing' },
+              { label: 'Post-Surgical Recovery', href: '/post-hospital-care' },
               { label: 'Medication Management', href: '/medication-management' },
             ].map(({ label, href }) => (
               <Link
@@ -268,6 +269,8 @@ export default function WoundCare() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
 
       <QuickCallbackStrip
         defaultNeed="Wound Care / Stitch Removal"

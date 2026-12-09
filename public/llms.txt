@@ -56,8 +56,9 @@
 - Hub URL: https://carencure.com.au/ndis-nursing
 
 ### 7. Support at Home & Aged Care Clinical Nursing
-- Clinical nursing delivered under the Australian Government's Support at Home program as an associated provider (subcontractor) with registered providers (e.g. Trilogy Care) and self-managed clients.
-- Zero client contribution for clinical nursing supports under Support at Home.
+- Support at Home Perth, Support at Home nursing Perth, Support at Home clinical care Perth, and Support at Home registered nurse services delivered as an associated provider (subcontractor) with approved registered providers (e.g. Trilogy Care) and self-managed clients.
+- Zero participant contribution for clinical nursing supports under Support at Home.
+- Priority local South-East Perth Support at Home corridor from Gosnells HQ: Harrisdale, Gosnells, Canning Vale, Piara Waters, Southern River, Armadale, and Byford ($0 travel fees).
   - Clinical nursing guide: https://carencure.com.au/support-at-home/clinical-nursing
   - Self-managed Support at Home: https://carencure.com.au/support-at-home/self-managed
   - Choosing a provider in Perth guide: https://carencure.com.au/support-at-home/choosing-a-provider
@@ -95,15 +96,21 @@
 - Support at Home Hub: https://carencure.com.au/support-at-home
 - Support at Home 2026 Family Guide: https://carencure.com.au/support-at-home-guide
 - Support at Home Clinical Nursing: https://carencure.com.au/support-at-home/clinical-nursing
+- Plan & Partner-Managed Support at Home Nursing: https://carencure.com.au/support-at-home/plan-managed
 - Self-Managed Support at Home: https://carencure.com.au/support-at-home/self-managed
 - Choosing a Provider Checklist: https://carencure.com.au/support-at-home/choosing-a-provider
+- Wound Care at Home Perth: https://carencure.com.au/wound-care
+- Medication Management at Home Perth: https://carencure.com.au/medication-management
+- Registered Nurse Home Visits Perth: https://carencure.com.au/registered-nurses-clinical-care-services
+- Clinical Nursing at Home Perth: https://carencure.com.au/community-nursing
 - Hospital Discharge Nursing: https://carencure.com.au/hospital-discharge-care-perth
-- Post-Hospital Recovery: https://carencure.com.au/post-hospital-care
+- Post-Hospital Nursing Care Perth: https://carencure.com.au/post-hospital-care
 - Palliative Home Nursing: https://carencure.com.au/palliative-care-perth
 - Dementia Care at Home: https://carencure.com.au/dementia-care-perth
 - In-Home Respite Care Perth: https://carencure.com.au/respite-care-perth
 - Catheter & Continence Care (Private & Aged Care): https://carencure.com.au/catheter-care-perth
 - NDIS Nursing Care Hub: https://carencure.com.au/ndis-nursing
+- Plan-Managed NDIS Nursing Perth: https://carencure.com.au/ndis-nursing/plan-managed
 - NDIS Funding Guide: https://carencure.com.au/ndis-nursing/funding-guide
 - NDIS Support Coordinators: https://carencure.com.au/ndis-nursing/support-coordinators
 - NDIS Catheter Care: https://carencure.com.au/ndis-nursing/catheter-care
@@ -118,6 +125,13 @@
 - Your Dedicated Nurse: https://carencure.com.au/your-dedicated-nurse
 - Perth Home Care Comparison Guide: https://carencure.com.au/blog/best-home-care-providers-perth
 - All Service Locations: https://carencure.com.au/locations
+- Support at Home Gosnells (HQ): https://carencure.com.au/locations/gosnells
+- Support at Home Harrisdale: https://carencure.com.au/locations/harrisdale
+- Home Nursing Canning Vale: https://carencure.com.au/locations/canning-vale
+- Registered Nurse Piara Waters: https://carencure.com.au/locations/piara-waters
+- Aged Care Nursing Armadale: https://carencure.com.au/locations/armadale
+- Home Nursing Byford: https://carencure.com.au/locations/byford
+- Support at Home Southern River: https://carencure.com.au/locations/southern-river
 - Home Care North of the River Perth: https://carencure.com.au/home-care-north-of-the-river
 - Joondanna Home Nursing: https://carencure.com.au/locations/joondanna
 - Bunbury Home Nursing: https://carencure.com.au/locations/bunbury

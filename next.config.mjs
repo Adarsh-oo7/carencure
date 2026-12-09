@@ -25,6 +25,22 @@ const nextConfig = {
         destination: '/:path*',
         permanent: true,
       },
+      // Redirect canonical /services/* aliases without duplicating pages
+      {
+        source: '/services/wound-care',
+        destination: '/wound-care',
+        permanent: true,
+      },
+      {
+        source: '/services/medication-management',
+        destination: '/medication-management',
+        permanent: true,
+      },
+      {
+        source: '/services/registered-nurses',
+        destination: '/registered-nurses-clinical-care-services',
+        permanent: true,
+      },
       // Redirect /aged-care to primary canonical URL to avoid keyword cannibalization
       {
         source: '/aged-care',

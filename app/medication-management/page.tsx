@@ -4,13 +4,22 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { Pill, ShieldCheck, Heart, FileSpreadsheet, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Medication Management Perth | Home Medication Monitoring | Care N Cure',
+    absolute: 'Medication Management at Home Perth | ★5.0 · RN Care',
   },
-  description: 'Ensure medication safety at home with RN oversight. Medication reconciliation, compliance monitoring & early change detection. Serving all Perth suburbs.',
+  description:
+    'Medication management at home in Perth by AHPRA Registered Nurses from $110/hr ($0 travel within 50km) or 0% co-pay under Support at Home clinical care & NDIS. Call 1300 919 663.',
+  keywords: [
+    'medication management at home perth',
+    'medication nurse perth',
+    'in home injections perth',
+    'support at home medication management perth',
+  ],
   alternates: { canonical: 'https://carencure.com.au/medication-management' },
 }
 
@@ -174,9 +183,9 @@ export default function MedicationManagement() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               { label: 'Private Nursing', href: '/private-nursing' },
+              { label: 'Support at Home Clinical Care', href: '/support-at-home/clinical-nursing' },
+              { label: 'Wound Care at Home', href: '/wound-care' },
               { label: 'Post-Hospital Care', href: '/post-hospital-care' },
-              { label: 'Wound Care Services', href: '/wound-care' },
-              { label: 'Home Care Packages', href: '/homecare-packages' },
             ].map(({ label, href }) => (
               <Link
                 key={href}
@@ -190,6 +199,14 @@ export default function MedicationManagement() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
+
+      <QuickCallbackStrip
+        defaultNeed="Medication / Catheter Care"
+        heading="Need Medication Management or Injections at Home?"
+        subheading="Speak directly with an AHPRA Registered Nurse about Support at Home (0% clinical co-pay), NDIS or private medication oversight in Perth."
+      />
 
       <CTASection
         title="Concerned about complex new medication schedules?"

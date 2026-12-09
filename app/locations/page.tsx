@@ -5,10 +5,12 @@ import { SuburbCard } from '@/components/suburb-card'
 import { CTASection } from '@/components/sections/cta'
 import { LocalBusinessSchema } from '@/components/schema'
 import { Building2, Stethoscope, Landmark, HeartHandshake } from 'lucide-react'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Perth Service Areas & Regional WA Hubs | Care N Cure Locations' },
-  description: 'Explore Care N Cure in-home nursing & aged care coverage across 52+ Perth suburbs & regional WA hubs (Bunbury, Busselton, Albany, Geraldton). $0 travel within 50km of 2232B Albany Hwy, Gosnells. Call 1300 919 663.',
+  title: { absolute: 'Perth Home Nursing Locations | ★5.0 · $0 Travel WA' },
+  description: 'Explore Perth home nursing & Support at Home locations across 52+ WA suburbs including Gosnells, Harrisdale, Canning Vale, Piara Waters, Armadale, Byford & Southern River. $0 travel within 50km. Call 1300 919 663.',
   keywords: [
     'care n cure service areas',
     'aged care service areas perth',
@@ -314,6 +316,13 @@ export default function LocationsPage() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
+
+      <QuickCallbackStrip
+        heading="Request a Registered Nurse in Your Perth Suburb"
+        subheading="Check immediate 24–48h availability in Harrisdale, Gosnells, Canning Vale, Piara Waters, Southern River, Armadale, Byford or any Perth suburb."
+      />
 
       <CTASection
         title="Don't see your suburb listed? We likely still cover it."
