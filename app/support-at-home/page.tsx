@@ -111,6 +111,7 @@ export default function SupportAtHome() {
                 <p className="text-body leading-relaxed">
                   Care N Cure is not a registered Support at Home provider. Your registered provider remains responsible for your care agreement and funding. Ask them whether they can engage an external nursing team under an approved written arrangement, or ask us about private visits. View local coverage for <Link href="/locations/canning-vale" className="text-teal-text hover:underline font-semibold">Canning Vale</Link> and <Link href="/locations/gosnells" className="text-teal-text hover:underline font-semibold">Gosnells</Link>.
                 </p>
+                <Link href="/funded-care#hcp" className="inline-block font-semibold text-teal-text underline">See how to arrange Support at Home funding and nursing</Link>
                 <div className="bg-surface p-6 rounded-2xl border border-border">
                   <p className="text-navy font-bold mb-2">Support at Home typically covers:</p>
                   <ul className="space-y-3 text-body text-sm">

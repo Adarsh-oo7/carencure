@@ -21,10 +21,10 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Nurse Perth | ★5.0 · From $110/hr · 24h Start',
+    absolute: 'Home Nursing & Aged Care Perth | Care N Cure',
   },
   description:
-    'No GP referral needed. Speak with an AHPRA Registered Nurse at home in Perth today — Support at Home ($0 co-pay), NDIS & private nursing from $110/hr with $0 travel fees within 50km. Call 1300 919 663.',
+    'Talk to a Perth nurse about care at home, aged care nursing and disability-related nursing. Explore NDIS and Support at Home pathways before booking.',
   keywords: [
     'home care services wa',
     'home care providers perth',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Home Care Services WA & Private Home Nurse Perth | Care N Cure',
     description:
-      'Nurse-led home care services in Perth & WA from $110/hr with $0 travel fees within 50km. Dedicated AHPRA Registered Nurse for aged care, wound care & Support at Home.',
+      'Nurse-led home care in Perth, including aged care nursing, wound care and support after hospital. Read our guide to NDIS and Support at Home.',
     url: 'https://carencure.com.au',
     type: 'website',
     siteName: 'Care N Cure Nursing Care Services',
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Home Nursing Perth | Aged Care Support & Dedicated RNs | Care N Cure',
     description:
-      'Perth nurse-led home care & clinical visits for seniors. AHPRA Registered Nurses for wound care, medication & recovery. Private or Support at Home.',
+      'Perth nurse-led home care & clinical visits for seniors. AHPRA Registered Nurses for wound care, medication & recovery. Ask about private nursing and check funded options with the relevant provider.',
   },
 }
 
@@ -72,7 +72,7 @@ const homeFaqs = [
     id: 'faq-aged-care-support',
     question: 'What aged care in-home support do you provide?',
     answer:
-      'We provide clinical aged care in-home support for seniors across Perth, delivered by AHPRA Registered Nurses. This includes comprehensive health assessments, wound dressing and staple removal, medication management and injections, catheter care, vital signs monitoring, and coordination with GPs and specialists. Services are available privately, or funded through Home Care Packages (HCP Levels 1–4), Support at Home, or NDIS.',
+      'We provide clinical aged care in-home support for seniors across Perth, delivered by AHPRA Registered Nurses. This includes comprehensive health assessments, wound dressing and staple removal, medication management and injections, catheter care, vital signs monitoring, and coordination with GPs and specialists. Private nursing is available subject to staffing. For funded care, check eligibility and arrangements with your plan manager or registered aged-care provider before booking.',
   },
   {
     id: 'faq-aged-care-agency',
@@ -136,7 +136,7 @@ export default function HomePage() {
               One Client. One Dedicated Nurse Coordinator. 24–48h Home Start.
             </p>
             <p className="text-white/90 text-xs sm:text-base leading-relaxed">
-              Nurse-led aged care, sterile wound dressings, and post-hospital recovery across Perth &amp; WA. Speak directly with an AHPRA Registered Nurse — Support at Home (0% clinical co-payment), NDIS, or private care from $110/hr with $0 travel surcharges within 50km.
+              Nurse-led aged care, wound dressings and support after hospital in Perth. Speak with a registered nurse about your care needs and see our guide to NDIS and Support at Home.
             </p>
           </div>
         }
@@ -224,7 +224,7 @@ export default function HomePage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
             {[
-              { title: 'Aged Care Agency Perth', desc: 'In-home senior support (not a facility) & Support at Home 0% co-pay', href: '/aged-care-at-home-perth' },
+              { title: 'Aged Care Agency Perth', desc: 'In-home nursing for older people and a guide to Support at Home', href: '/aged-care-at-home-perth' },
               { title: 'Private Nurse at Home Perth', desc: 'From $110/hr · Injections, clinical reviews & 1-on-1 RN visits', href: '/private-nursing' },
               { title: 'Home Care North of the River', desc: 'Joondalup, Joondanna, Scarborough, Duncraig & Inner North ($0 travel)', href: '/home-care-north-of-the-river' },
               { title: 'Hospital Discharge Nursing', desc: 'Urgent 24–48h nurse intake from Fiona Stanley, SCGH & Royal Perth', href: '/hospital-discharge-care-perth' },

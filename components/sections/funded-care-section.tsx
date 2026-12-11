@@ -33,13 +33,13 @@ export function FundedCareSection() {
       <div className="section-container">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12">
-          <p className="section-label mb-3">Australian Care Pathways &amp; Approved Funding</p>
+          <p className="section-label mb-3">Care and Funding Information</p>
           <h2 id="funded-care-heading" className="text-navy font-extrabold text-2xl sm:text-3xl lg:text-4xl mb-4 leading-tight">
-            Government-Funded Nursing, Aged Care &amp; Home Care Services in Australia
+            NDIS, Support at Home &amp; Aged Care Pathways in Perth
           </h2>
           <div className="section-divider mx-auto" />
           <p className="text-body text-base sm:text-lg leading-relaxed">
-            <strong>CARE N CURE Nursing Care Services</strong> provides professional, Registered Nurse-led nursing, aged care and in-home support services to eligible individuals accessing Australian government-funded and other approved care programs.
+            <strong>CARE N CURE Nursing Care Services</strong> provides nurse-led support at home in Perth. Learn what to check with your NDIS plan manager or registered aged-care provider before arranging nursing. We do not manage government funding.
           </p>
           <p className="text-body text-sm sm:text-base leading-relaxed mt-3">
             We support older Australians, people living with disabilities, veterans and individuals requiring ongoing nursing care to maintain their health, independence, dignity and quality of life in the comfort of their own homes.
@@ -49,8 +49,9 @@ export function FundedCareSection() {
         {/* 7 Government-Funded & Approved Programs Grid */}
         <div className="mb-10 sm:mb-12">
           <h3 className="text-navy font-bold text-xl sm:text-2xl text-center mb-6">
-            Government-Funded Programs We Support
+            Care and Funding Options to Explore
           </h3>
+          <div className="mb-5 text-center font-semibold text-teal-text underline"><Link href="/funded-care#ndis">NDIS plan management and nursing</Link> · <Link href="/funded-care#hcp">Support at Home</Link> · <Link href="/aged-care-at-home-perth">Aged care nursing in Perth</Link></div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             {GOVERNMENT_FUNDED_PROGRAMS.map((program, idx) => {
               const Icon = PROGRAM_ICONS[idx % PROGRAM_ICONS.length]
@@ -133,7 +134,7 @@ export function FundedCareSection() {
         {/* Action Strip */}
         <div className="bg-teal-700 rounded-2xl px-6 py-7 sm:px-8 sm:py-8 text-center shadow-sm">
           <p className="text-white text-base sm:text-lg font-medium mb-5 max-w-2xl mx-auto">
-            Not sure which government program, compensation scheme, or nursing pathway applies to you? Speak directly with a Registered Nurse — at no cost.
+            Have a question about home nursing in Perth? Speak with a registered nurse about your care needs, or read our funding guide.
           </p>
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3">
             <a
@@ -149,14 +150,14 @@ export function FundedCareSection() {
               className="inline-flex items-center justify-center gap-2 bg-white text-teal-700 font-semibold text-[14px] sm:text-base px-4 sm:px-6 py-3 rounded-xl hover:bg-teal-50 transition-colors w-full sm:w-auto min-h-[48px] whitespace-nowrap"
               id="funded-care-chat-cta"
             >
-              <span>Book a Free Funding Chat</span>
+              <span>Enquire About Home Nursing</span>
             </Link>
             <Link
               href="/funded-care"
               className="inline-flex items-center justify-center gap-2 bg-teal-600/60 hover:bg-teal-600 text-white border border-white/25 font-semibold text-[14px] sm:text-base px-4 sm:px-5 py-3 rounded-xl transition-colors w-full sm:w-auto min-h-[48px] whitespace-nowrap"
               id="funded-care-guide-cta"
             >
-              <span>Explore All 7 Funding Pathways</span>
+              <span>Read the Funding Guide</span>
               <ArrowRight className="w-4 h-4 shrink-0" />
             </Link>
           </div>

@@ -58,13 +58,13 @@ export default function NdisNursingPage() {
       />
 
       <PageHeader
-        title="NDIS Nursing Care in Perth (Plan & Self-Managed)"
+        title="Home Nursing for NDIS Participants in Perth"
         subtitle="Specialised in-home clinical nursing for NDIS participants, delivered by dedicated AHPRA Registered Nurses across Greater Perth."
         breadcrumbItems={[
           { name: 'Services', href: '/services' },
           { name: 'NDIS Nursing Care', href: '/ndis-nursing' },
         ]}
-        label="Plan-Managed & Self-Managed NDIS Care"
+        label="For eligible plan-managed and self-managed supports"
       />
 
       {/* Answer-First Section */}
@@ -94,6 +94,7 @@ export default function NdisNursingPage() {
                 <p className="text-body text-sm leading-relaxed">
                   {NDIS_STATUS_LINE} <a href="https://ndis.gov.au/participants/working-providers/get-know-your-providers/guide-working-providers" className="text-teal-text underline">Read the NDIS guide to registered and unregistered providers</a>.
                 </p>
+                <Link href="/funded-care#ndis" className="inline-block font-semibold text-teal-text underline">NDIS plan management and nursing: what to check before booking</Link>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs font-semibold text-navy">
                   <li className="flex items-center gap-2 bg-white p-3 rounded-xl border border-border">
                     <CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0" />
@@ -108,7 +109,7 @@ export default function NdisNursingPage() {
 
               {/* What We Cover */}
               <div className="space-y-4">
-                <h2 className="text-navy text-2xl font-bold">Clinical Nursing Supports Covered</h2>
+                <h2 className="text-navy text-2xl font-bold">Clinical Nursing Services to Ask About</h2>
                 <p className="text-body leading-relaxed">
                   When health needs exceed the scope of general support workers, qualified clinical nursing intervention is necessary. Under NDIS Disability-Related Health Supports, our AHPRA-Registered Nurses perform essential medical procedures directly in your home, including:
                 </p>
@@ -188,7 +189,7 @@ export default function NdisNursingPage() {
               <div className="space-y-4 pt-4">
                 <h2 className="text-navy text-2xl font-bold">NDIS Nursing Service Areas in Perth</h2>
                 <p className="text-body leading-relaxed">
-                  Our Registered Nurses provide in-home NDIS clinical visits across all Perth regions, including the Western Suburbs, Northern Perth, Eastern Corridor, and Southern Suburbs. Learn more about our localized care in <Link href="/locations/joondalup" className="text-teal-text hover:underline font-semibold">Joondalup</Link>, <Link href="/locations/canning-vale" className="text-teal-text hover:underline font-semibold">Canning Vale</Link>, <Link href="/locations/midland" className="text-teal-text hover:underline font-semibold">Midland</Link>, and <Link href="/locations/armadale" className="text-teal-text hover:underline font-semibold">Armadale</Link>.
+                  Ask about nurse availability in your Perth suburb. Eligibility and funding must be confirmed before booking. Learn more about our localized care in <Link href="/locations/joondalup" className="text-teal-text hover:underline font-semibold">Joondalup</Link>, <Link href="/locations/canning-vale" className="text-teal-text hover:underline font-semibold">Canning Vale</Link>, <Link href="/locations/midland" className="text-teal-text hover:underline font-semibold">Midland</Link>, and <Link href="/locations/armadale" className="text-teal-text hover:underline font-semibold">Armadale</Link>.
                 </p>
               </div>
 
