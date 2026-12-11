@@ -1,8 +1,8 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Send, CheckCircle } from 'lucide-react'
-import { trackFormSubmit } from '@/lib/analytics'
+import { requireAcceptedEnquiry } from '@/lib/confirmed-enquiry'
 
 const GUIDE_URL = 'https://carencure.com.au/support-at-home-guide'
 
@@ -17,10 +17,13 @@ const situations = [
 export function GuideLeadForm() {
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)
+  const [error, setError] = useState('')
+  const sending = useRef(false)
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    setLoading(true)
+    if (sending.current || !e.currentTarget.reportValidity()) return
+    setError('')
     const fd = new FormData(e.currentTarget)
     const name = (fd.get('name') as string) || ''
     const email = (fd.get('email') as string) || ''
@@ -29,10 +32,14 @@ export function GuideLeadForm() {
     const situation = (fd.get('situation') as string) || ''
     const callback = fd.get('callback') ? 'Yes' : 'No'
 
-    trackFormSubmit('support_at_home_guide', 'Support at Home Guide', suburb, situation)
-
+    if (!name.trim()) {
+      setError('Please enter your name.')
+      return
+    }
+    sending.current = true
+    setLoading(true)
     try {
-      await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
+      const response = await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
@@ -50,11 +57,14 @@ export function GuideLeadForm() {
           'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
         }),
       })
-    } catch (err) {
-      console.warn('Guide form network notice:', err)
+      await requireAcceptedEnquiry(response)
+      setSubmitted(true)
+    } catch {
+      setError('We couldn’t confirm your request. Please try again, or read the guide online.')
+    } finally {
+      sending.current = false
+      setLoading(false)
     }
-    setLoading(false)
-    setSubmitted(true)
   }
 
   if (submitted) {
@@ -89,6 +99,7 @@ export function GuideLeadForm() {
         <input type="checkbox" name="callback" className="mt-1 accent-teal-600" id="guide-callback" />
         Yes, I&apos;d like a free call with a Registered Nurse to talk through our options.
       </label>
+      {error && <p role="alert" className="text-sm text-red-800">{error}</p>}
       <button
         type="submit"
         disabled={loading}

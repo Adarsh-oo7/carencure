@@ -1,8 +1,9 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Phone, Send } from 'lucide-react'
-import { trackFormSubmit, trackPhoneClick } from '@/lib/analytics'
+import { trackPhoneClick } from '@/lib/analytics'
+import { requireAcceptedEnquiry } from '@/lib/confirmed-enquiry'
 
 const PHONE_HREF = 'tel:1300919663'
 const PHONE_NUMBER = '1300 919 663'
@@ -50,15 +51,13 @@ export function ContactForm({
 }: ContactFormProps) {
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)
-  const [submittedData, setSubmittedData] = useState<{
-    name: string
-    suburb: string
-    service: string
-  } | null>(null)
+  const [error, setError] = useState('')
+  const sending = useRef(false)
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    setLoading(true)
+    if (sending.current || !e.currentTarget.reportValidity()) return
+    setError('')
     const formData = new FormData(e.currentTarget)
     const name = (formData.get('name') as string) || ''
     const phone = (formData.get('phone') as string) || ''
@@ -67,10 +66,14 @@ export function ContactForm({
     const funding = (formData.get('funding') as string) || ''
     const message = (formData.get('message') as string) || ''
 
-    trackFormSubmit('contact_form', service, suburb, funding)
-
+    if (!name.trim() || phone.replace(/\D/g, '').length < 8) {
+      setError('Please enter your name and a valid phone number.')
+      return
+    }
+    sending.current = true
+    setLoading(true)
     try {
-      await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
+      const response = await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -90,20 +93,19 @@ export function ContactForm({
           'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
         }),
       })
-    } catch (err) {
-      console.warn('Form submission network notice:', err)
+      await requireAcceptedEnquiry(response)
+      setSubmitted(true)
+    } catch {
+      setError('We couldn’t confirm your enquiry. Please try again or call 1300 919 663.')
+    } finally {
+      sending.current = false
+      setLoading(false)
     }
-
-    setSubmittedData({ name, suburb, service })
-    setLoading(false)
-    setSubmitted(true)
   }
 
   if (submitted) {
     const waText = encodeURIComponent(
-      `Hi Care N Cure, I just submitted an enquiry for ${submittedData?.name || 'care'} in ${
-        submittedData?.suburb || 'Perth'
-      }${submittedData?.service ? ` regarding ${submittedData.service}` : ''}. Would love to speak with a Registered Nurse coordinator.`
+      'Hi Care N Cure, I would like to follow up on an enquiry.'
     )
     const waUrl = `https://wa.me/61481748516?text=${waText}`
 
@@ -153,7 +155,6 @@ export function ContactForm({
       className="card-base p-5 sm:p-8 flex flex-col gap-5 bg-white"
       id="contact-form"
       aria-label="Contact enquiry form"
-      noValidate
     >
       {(title || subtitle) && (
         <div className="flex flex-col gap-1.5 border-b border-border pb-4 mb-2">
@@ -259,6 +260,7 @@ export function ContactForm({
         />
       </div>
 
+      {error && <p role="alert" className="text-sm text-red-800">{error}</p>}
       <button
         type="submit"
         disabled={loading}
@@ -289,7 +291,7 @@ export function ContactForm({
           </span>
           <span className="text-navy font-medium">Direct RN Intake</span>
         </div>
-        
+
         {/* Emergency disclaimer required for healthcare compliance */}
         <p className="text-[11px] text-amber-800 bg-amber-50/80 p-2.5 rounded-lg border border-amber-200/60 leading-relaxed">
           <strong>Medical Notice:</strong> This form is not for emergencies. If someone is seriously unwell or in immediate danger, call <strong>000</strong> or contact your treating medical service.

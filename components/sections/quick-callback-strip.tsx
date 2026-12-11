@@ -1,8 +1,9 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Phone, CheckCircle2, ArrowRight, ShieldCheck } from 'lucide-react'
-import { trackFormSubmit, trackPhoneClick } from '@/lib/analytics'
+import { trackPhoneClick } from '@/lib/analytics'
+import { requireAcceptedEnquiry } from '@/lib/confirmed-enquiry'
 
 interface QuickCallbackStripProps {
   defaultNeed?: string
@@ -23,14 +24,20 @@ export function QuickCallbackStrip({
   const [phone, setPhone] = useState('')
   const [need, setNeed] = useState(defaultNeed)
   const [suburb, setSuburb] = useState(defaultSuburb)
-  const [error, setError] = useState(false)
+  const [error, setError] = useState('')
+  const sending = useRef(false)
   const [loading, setLoading] = useState(false)
   const [submitted, setSubmitted] = useState(false)
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    if (loading || !phone.trim()) return
-    setError(false)
+    if (sending.current || !e.currentTarget.reportValidity()) return
+    if (phone.replace(/\D/g, '').length < 8) {
+      setError('Please enter a valid phone number.')
+      return
+    }
+    sending.current = true
+    setError('')
     setLoading(true)
 
     try {
@@ -53,14 +60,12 @@ export function QuickCallbackStrip({
           'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
         }),
       })
-      if (!response.ok) throw new Error('Callback request rejected')
-      const result = await response.json()
-      if (result.success !== true && result.success !== 'true') throw new Error('Callback request not confirmed')
-      trackFormSubmit('quick_callback_strip')
+      await requireAcceptedEnquiry(response)
       setSubmitted(true)
     } catch {
-      setError(true)
+      setError('We couldn’t confirm your request.')
     } finally {
+      sending.current = false
       setLoading(false)
     }
   }
@@ -161,7 +166,7 @@ export function QuickCallbackStrip({
                 <span>{loading ? 'Sending...' : 'Free RN Callback'}</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />
               </button>
-              {error && <p role="alert" className="text-sm text-white sm:col-span-2 xl:col-span-4">We couldn’t confirm your request. Please try again or <a className="underline" href="tel:1300919663">call 1300 919 663</a>.</p>}
+              {error && <p role="alert" className="text-sm text-white sm:col-span-2 xl:col-span-4">{error} Please try again or <a className="underline" href="tel:1300919663">call 1300 919 663</a>.</p>}
             </form>
 
             <a
