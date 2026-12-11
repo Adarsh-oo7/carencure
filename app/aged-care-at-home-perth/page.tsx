@@ -20,10 +20,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Aged Care Agency Perth | 0% Co-Pay · 24–48h Start',
+    absolute: 'Aged Care at Home Perth | Nurse-Led Care | Care N Cure',
   },
   description:
-    'Nurse-led aged care & elderly nursing care at home in Perth. Dedicated AHPRA Registered Nurse coordinators for Support at Home ($0 clinical contribution) & private elderly care from $110/hr. Call 1300 919 663.',
+    'Explore nurse-led aged care and private home nursing in Perth. Ask about local availability, fees and how to speak with your registered Support at Home provider.',
   keywords: [
     'aged care agency perth',
     'elderly nursing care perth',
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://carencure.com.au/aged-care-at-home-perth' },
   openGraph: {
-    title: 'Aged Care Agency Perth | Home Care Providers WA ($0 Clinical Co-Pay) | Care N Cure',
+    title: 'Aged Care at Home Perth | Care N Cure',
     description:
-      'Trusted nurse-led aged care agency in Perth. One dedicated Registered Nurse coordinator, Support at Home ($0 clinical contribution) & private care from $110/hr. 24–48h assessment across Perth.',
+      'Explore nurse-led care at home in Perth and ask about private nursing availability and fees.',
     url: 'https://carencure.com.au/aged-care-at-home-perth',
   },
 }
@@ -50,7 +50,7 @@ const faqs = [
   {
     question: 'How do I arrange aged care at home for my elderly parent in Perth?',
     answer:
-      'Call Care N Cure on 1300 919 663 to speak with a Registered Nurse. If your parent already has a Support at Home budget (formerly a Home Care Package), or you prefer to pay privately, we complete an in-home assessment and can start care within 24 to 48 hours. If you have not yet applied, register with My Aged Care (1800 200 422) — we guide your family through each step.',
+      'Call Care N Cure on 1300 919 663 to speak with a Registered Nurse. If you prefer to pay privately, ask for a quote and the next available assessment. If your parent has a Support at Home budget, ask their registered provider to confirm any funded arrangement first. If you have not yet applied, register with My Aged Care (1800 200 422) — we guide your family through each step.',
   },
   {
     question: 'Is Care N Cure an aged care agency in Perth?',
@@ -65,7 +65,7 @@ const faqs = [
   {
     question: 'Home Care Packages changed to Support at Home — what does that mean for us?',
     answer:
-      'On 1 November 2025, Home Care Packages were replaced by the Support at Home program. People now receive one of eight funding classifications, managed as quarterly budgets. Existing package holders moved across automatically. Under Support at Home, clinical care such as registered nursing does not attract a participant contribution. The Commonwealth Home Support Programme (CHSP) continues until at least July 2027. We work with your Support at Home provider or self-managed arrangement — including our partnership with Trilogy Care.',
+      'On 1 November 2025, Home Care Packages were replaced by the Support at Home program. People now receive one of eight funding classifications, managed as quarterly budgets. Existing package holders moved across automatically. Under Support at Home, clinical care such as registered nursing does not attract a participant contribution. CHSP and Support at Home are separate programmes. Care N Cure does not manage Support at Home budgets. Ask your registered provider to confirm any funded care arrangements, or enquire about private nursing.',
   },
   {
     question: 'Do you offer aged care at home in Gosnells, Harrisdale, Piara Waters, and surrounding suburbs?',
@@ -97,7 +97,7 @@ export default function AgedCareAtHomePerthPage() {
       {/* Page Header */}
       <PageHeader
         title="Aged Care Agency in Perth — Nurse-Led In-Home Care"
-        subtitle="Perth's trusted nurse-led aged care agency headquartered in Gosnells (50km metro radius, $0 travel fee). One dedicated Registered Nurse coordinator, Support at Home budgets & private care, with assessments starting in 24–48 hours."
+        subtitle="Nurse-led aged care and private nursing for families in Perth. Ask about your suburb, visit availability and fees before booking."
         breadcrumbItems={[
           { name: 'Services', href: '/services' },
           { name: 'Aged Care Agency Perth', href: '/aged-care-at-home-perth' },
@@ -130,8 +130,8 @@ export default function AgedCareAtHomePerthPage() {
               {/* High-Converting Direct RN Intake Callout */}
               <div className="p-4 sm:p-5 rounded-2xl bg-navy text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
                 <div>
-                  <p className="text-teal-accent text-[11px] font-bold uppercase tracking-wider">24–48h Home Start · No Referral Needed</p>
-                  <p className="font-bold text-sm sm:text-base mt-0.5">From $110/hr · $0 Travel (50km) · 0% SaH Clinical Co-Pay</p>
+                  <p className="text-teal-accent text-[11px] font-bold uppercase tracking-wider">Private Home Nursing Enquiries</p>
+                  <p className="font-bold text-sm sm:text-base mt-0.5">Ask about private rates, coverage and upcoming visits</p>
                 </div>
                 <div className="flex flex-wrap gap-2 shrink-0">
                   <a
@@ -276,7 +276,7 @@ export default function AgedCareAtHomePerthPage() {
                     <span>Immediate Start Available</span>
                   </div>
                   <p className="text-body leading-relaxed">
-                    No waiting lists for private home nursing. We can conduct an in-home assessment and start care within 24–48 hours across Perth.
+                    Ask our Perth team about the next private nursing assessment and available home visits.
                   </p>
                   <div className="pt-2 border-t border-teal-200 flex items-center justify-between">
                     <span className="font-semibold text-slate-700">Need urgent advice?</span>
@@ -388,7 +388,7 @@ export default function AgedCareAtHomePerthPage() {
                 <tr>
                   <td className="p-4 font-semibold text-navy">How fast can care start?</td>
                   <td className="p-4">Often a waitlist for new clients</td>
-                  <td className="p-4">Assessment within 24–48 hours</td>
+                  <td className="p-4">Ask about the next assessment</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-navy">Clinical skills</td>
@@ -409,12 +409,13 @@ export default function AgedCareAtHomePerthPage() {
               <li>Home Care Packages were replaced by <strong>Support at Home</strong> on 1 November 2025.</li>
               <li>Funding is now one of <strong>eight classifications</strong>, managed as <strong>quarterly budgets</strong>.</li>
               <li><strong>Clinical care</strong> (such as registered nursing) has <strong>no participant contribution</strong>.</li>
-              <li>Existing package holders moved across automatically; CHSP continues until at least July 2027.</li>
+              <li>CHSP is separate from Support at Home. Ask My Aged Care which programme applies to you.</li>
               <li>Start with <strong>My Aged Care: 1800 200 422</strong>. Waiting? We can start private visits now.</li>
             </ul>
             <Link href="/support-at-home" className="inline-flex items-center gap-1 mt-3 text-teal-text font-bold hover:underline">
               Full Support at Home guide <ArrowRight className="w-3.5 h-3.5" />
             </Link>
+            <Link href="/your-dedicated-nurse#private-care-planning" className="block mt-3 font-bold text-teal-text hover:underline">Private care planning and coordination</Link>
           </div>
         </div>
       </section>
@@ -524,7 +525,7 @@ export default function AgedCareAtHomePerthPage() {
       <QuickCallbackStrip
         defaultNeed="Aged Care / Support at Home"
         heading="Speak With a Perth Elderly Care Registered Nurse"
-        subheading="Explore 0% clinical co-payment Support at Home nursing (partner-managed or self-managed) or $110/hr private elderly nursing care."
+        subheading="Ask about private elderly nursing, availability and what your registered provider would need to confirm."
       />
 
       {/* CTA Section */}

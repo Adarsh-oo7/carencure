@@ -1,3 +1,5 @@
+const siteContentSecurityPolicy = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://vitals.vercel-insights.com https://*.vercel-analytics.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://*.google.com https://stats.g.doubleclick.net; font-src 'self' data:;"
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   typescript: {
@@ -168,9 +170,13 @@ const nextConfig = {
           },
           {
             key: 'Content-Security-Policy',
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://vitals.vercel-insights.com https://*.vercel-analytics.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://*.google.com https://stats.g.doubleclick.net; font-src 'self' data:;",
+            value: siteContentSecurityPolicy,
           },
         ],
+      },
+      {
+        source: '/private-nursing',
+        headers: [{ key: 'Content-Security-Policy', value: siteContentSecurityPolicy.replace('connect-src ', 'connect-src https://formsubmit.co ') }],
       },
     ]
   },

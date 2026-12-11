@@ -52,7 +52,7 @@ const options: DecisionOption[] = [
   },
   {
     title: 'Home Care Packages & Support at Home',
-    description: 'Navigating government aged care funding, HCP Levels 1–4, self-managed platforms (Trilogy Care), and Support at Home.',
+    description: 'Understand aged-care funding, Support at Home and self-management options.',
     href: '/homecare-packages',
     icon: HelpCircle,
     badge: 'Aged Care Funding',

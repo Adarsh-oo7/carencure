@@ -12,20 +12,20 @@ import { getFundedPagesByHub } from '@/lib/funded-pages'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'NDIS Nursing Perth | In-Home Clinical Nurses (Plan & Self-Managed) | Care N Cure',
+    absolute: 'NDIS Community Nursing Perth | Care N Cure',
   },
-  description: 'Qualified in-home NDIS nursing care in Perth for Plan-Managed & Self-Managed participants. AHPRA Registered Nurses for catheter care, PEG feeding, complex wound care, bowel management & diabetes.',
+  description: 'Ask Care N Cure about in-home community nursing in Perth, including wound, catheter and PEG care. Check your NDIS funding and service eligibility before booking.',
   alternates: { canonical: 'https://carencure.com.au/ndis-nursing' },
 }
 
 const faqs = [
   {
     question: "Can I use my NDIS funding for Care N Cure nursing care in Perth?",
-    answer: "Yes! If your NDIS plan is Plan-Managed or Self-Managed, you can engage Care N Cure for registered nurse clinical care under your Core or Capacity Building budgets. We invoice your Plan Manager directly with zero out-of-pocket expenses for you.",
+    answer: "It depends on whether nursing is a funded support, how your plan is managed and whether the service is suitable. Confirm the support and billing arrangements with your plan manager if you have one, or check your plan if you self-manage.",
   },
   {
     question: "Do I need to be with an NDIS registered provider to hire an in-home nurse?",
-    answer: "No. Under NDIS choice-and-control rules, Plan-Managed and Self-Managed participants have full freedom to engage qualified independent nursing providers. Every nurse at Care N Cure is an AHPRA-registered nurse with extensive hospital and community clinical experience.",
+    answer: "NDIA-managed supports must be delivered by registered providers. For many self-managed or plan-managed supports you can choose an unregistered provider, but some supports require registration. Check the rules for your specific support.",
   },
   {
     question: "What NDIS clinical nursing services does Care N Cure provide?",
@@ -33,11 +33,11 @@ const faqs = [
   },
   {
     question: "How does billing work for Plan-Managed participants?",
-    answer: "We send itemised invoices directly to your NDIS Plan Manager under the official NDIS Pricing Arrangements and Price Limits. You do not have to pay out of pocket or manage paperwork.",
+    answer: "Ask your registered plan manager to confirm that the nursing is funded and how invoices should be submitted. Care N Cure does not provide NDIS plan management. Ask us for a quote before booking.",
   },
   {
     question: "How quickly can NDIS nursing care start in Perth?",
-    answer: "Once a service agreement or care plan is finalized, we can initiate clinical assessments and in-home visits within 24 to 48 hours across all metropolitan Perth suburbs.",
+    answer: "Timing depends on your suburb, the support you need and nurse availability. Call to discuss the next available assessment.",
   },
 ]
 
@@ -45,7 +45,7 @@ export default function NdisNursingPage() {
   return (
     <>
       <ServicePageSchema
-        serviceName="NDIS Nursing Perth | In-Home Clinical Nurses (Plan & Self-Managed) | Care N Cure"
+        serviceName="NDIS Community Nursing Perth | Care N Cure"
         description="In-home NDIS nursing care in Perth for Plan-Managed & Self-Managed participants: catheter care, PEG feeding, bowel care, wound care and insulin management."
         url="/ndis-nursing"
         procedureType="NDIS Community Nursing Care"
@@ -92,16 +92,16 @@ export default function NdisNursingPage() {
                   <span>How NDIS Funding Works With Care N Cure</span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
-                  {NDIS_STATUS_LINE} Under NDIS guidelines, participants with <strong>Plan-Managed</strong> or <strong>Self-Managed</strong> funding have full choice and control to engage independent nursing services. Every nurse on our team holds active <strong>AHPRA registration</strong>.
+                  {NDIS_STATUS_LINE} <a href="https://ndis.gov.au/participants/working-providers/get-know-your-providers/guide-working-providers" className="text-teal-text underline">Read the NDIS guide to registered and unregistered providers</a>.
                 </p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs font-semibold text-navy">
                   <li className="flex items-center gap-2 bg-white p-3 rounded-xl border border-border">
                     <CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0" />
-                    <span>Plan-Managed: Direct billing to your plan manager</span>
+                    <span>Plan-managed: confirm invoicing with your plan manager</span>
                   </li>
                   <li className="flex items-center gap-2 bg-white p-3 rounded-xl border border-border">
                     <CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0" />
-                    <span>Self-Managed: Simple portal invoice reimbursement</span>
+                    <span>Self-managed: check your funding and claim requirements</span>
                   </li>
                 </ul>
               </div>
@@ -232,7 +232,7 @@ export default function NdisNursingPage() {
       <QuickCallbackStrip
         defaultNeed="NDIS Clinical Nursing"
         heading="Request Plan-Managed or Self-Managed NDIS Nursing"
-        subheading="Speak directly with an AHPRA Registered Nurse about direct Plan Manager invoicing ($0 out-of-pocket) and 24–48h Perth intake."
+        subheading="Ask a nurse about home-visit availability, fees and the next step for your funding arrangement."
       />
 
       <CTASection />

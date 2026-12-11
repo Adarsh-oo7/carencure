@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
-import { AGED_CARE_REGISTRATION } from '@/lib/registration'
 import { Heart, ShieldCheck, Clock, CheckCircle2, Phone, MessageCircle, HeartHandshake, Users } from 'lucide-react'
 
 const PAGE_TITLE = 'In-Home Respite Care Perth | Private & Nurse-Led Carer Relief | Care N Cure'
@@ -48,7 +47,7 @@ const faqs = [
   },
   {
     question: 'Can we use Support at Home, Home Care Packages, or NDIS for in-home respite?',
-    answer: `Yes. Care N Cure delivers clinical nursing respite as an associated provider alongside your registered Support at Home provider (for example ${AGED_CARE_REGISTRATION.partnerExample}) and supports Plan-Managed and Self-Managed NDIS participants. Clinical supports under Support at Home incur 0% participant contribution.`,
+    answer: `Ask your registered Support at Home provider or NDIS plan manager to check which respite and clinical nursing supports, if any, are approved. Private respite nursing is a separate enquiry.`,
   },
   {
     question: 'Why choose nurse-led in-home respite instead of moving Mum or Dad to a residential facility?',
@@ -163,7 +162,7 @@ export default function RespiteCarePerthPage() {
                   <span>Respite Rates &amp; Funding Compatibility</span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
-                  Private weekday clinical respite rates are <Link href="/pricing" className="text-teal-text font-semibold hover:underline">$110–$160/hr</Link> with <strong>$0 travel charges within 50km of Gosnells HQ</strong>. Respite can also be arranged through <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> via approved providers such as {AGED_CARE_REGISTRATION.partnerExample} (0% clinical co-payment), or Plan/Self-Managed <Link href="/ndis-nursing" className="text-teal-text font-semibold hover:underline">NDIS funding</Link>.
+                  Private weekday clinical respite rates are <Link href="/pricing" className="text-teal-text font-semibold hover:underline">$110–$160/hr</Link> with <strong>$0 travel charges within 50km of Gosnells HQ</strong>. Respite can also be arranged through <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> only if your registered provider arranges the approved service, or through eligible plan-managed or self-managed <Link href="/ndis-nursing" className="text-teal-text font-semibold hover:underline">NDIS funding</Link>.
                 </p>
               </div>
 

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: 'Home Care Packages Perth | Self-Managed · 0% Co-Pay',
   },
   description:
-    'Self-managed Home Care Packages & Support at Home nursing in Perth (Trilogy Care partner). 0% client clinical co-pay, $0 travel within 50km & 24–48h AHPRA RN start. Call 1300 919 663.',
+    'What Perth families need to know as Home Care Packages transition to Support at Home. Learn what your registered provider can arrange and ask about private nursing.',
   keywords: [
     'home care packages perth',
     'best in-home nursing care providers for support at home',
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     question: 'Can I use Care N Cure for clinical nursing with a self-managed package?',
-    answer: 'Yes! We actively support self-managed Home Care Package clients (including participants partnering with Trilogy Care or other approved management platforms). You can engage our AHPRA-registered nurses directly for wound care, medication oversight, and clinical visits, paying via your package funds.',
+    answer: 'If your Home Care Package moved to Support at Home, speak with your registered provider about self-management and any approved clinical services. Care N Cure does not manage programme funds.',
   },
   {
     question: 'What is the transition from Home Care Packages to Support at Home?',
@@ -97,7 +97,7 @@ export default function HomecarePackages() {
                     <li className="flex items-start gap-2"><span className="text-teal-accent font-bold">✓</span><span><strong>Choose your own RN</strong> — work directly with Care N Cure’s dedicated Nurse Coordinator.</span></li>
                     <li className="flex items-start gap-2"><span className="text-teal-accent font-bold">✓</span><span><strong>Flexible scheduling</strong> — adjust visit frequency and services as your needs change.</span></li>
                   </ul>
-                  <p className="text-xs text-muted pt-1">We actively support self-managed HCP clients partnering with Trilogy Care and other approved management platforms across Perth WA.</p>
+                  <p className="text-xs text-muted pt-1">For funded clinical care, confirm the arrangement with your registered provider before booking.</p>
                 </div>
               </div>
 

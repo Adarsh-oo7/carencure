@@ -8,14 +8,13 @@ import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-s
 import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { HeartHandshake, ShieldCheck, Home, Car, CheckCircle, ArrowRight } from 'lucide-react'
 import { getFundedPagesByHub } from '@/lib/funded-pages'
-import { AGED_CARE_REGISTRATION } from '@/lib/registration'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Support at Home Nursing Perth | 0% Co-Pay · Care N Cure',
+    absolute: 'Support at Home Nursing in Perth | Care N Cure',
   },
   description:
-    'Support at Home nursing & clinical care in Perth (0% client contribution). Dedicated Support at Home registered nurses via approved partner providers like Trilogy Care, or $110/hr private bridging. Call 1300 919 663.',
+    'Ask about nursing at home in Perth, private visits and how a registered Support at Home provider can arrange approved clinical care. Call 1300 919 663.',
   keywords: [
     'support at home perth',
     'support at home nursing perth',
@@ -26,7 +25,6 @@ export const metadata: Metadata = {
     'support at home harrisdale',
     'support at home gosnells',
     'support at home southern river',
-    'trilogy care nursing partner perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/support-at-home' },
 }
@@ -35,7 +33,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     question: "Is Support at Home the same as a Home Care Package?",
-    answer: "Support at Home is the newer government program that has replaced Home Care Packages for new participants. If you already have an existing Home Care Package, your current arrangement continues — we manage both.",
+    answer: "Support at Home is the newer government program that has replaced Home Care Packages for new participants. If you previously had a Home Care Package, ask your registered provider about your transitioned budget and services.",
   },
   {
     question: "Do I need an assessment to access Support at Home funding?",
@@ -43,7 +41,7 @@ const faqs = [
   },
   {
     question: "Is Care N Cure a registered Support at Home provider?",
-    answer: `No. We deliver nursing and nurse-led care as an associated provider (subcontractor) through your registered Support at Home provider — for example ${AGED_CARE_REGISTRATION.partnerExample} — or privately. Your registered provider holds your agreement and budget; we provide a dedicated Registered Nurse.`,
+    answer: 'No. Care N Cure is not registered for Support at Home and does not manage the programme budget. Your registered provider would need to approve the service and agree to a written arrangement before any funded nursing could be delivered. You can also enquire about private visits.',
   },
   {
     question: "What makes Care N Cure's Support at Home nursing different?",
@@ -55,11 +53,11 @@ const faqs = [
   },
   {
     question: "How quickly can Support at Home begin?",
-    answer: "Once your funding is confirmed, we can typically begin within 24–48 hours.",
+    answer: "Ask your registered provider to confirm any approved nursing arrangement. Visit timing depends on the suburb, care needs and nurse availability.",
   },
   {
     question: "How do I switch Home Care Package / Support at Home providers to use Care N Cure nursing?",
-    answer: `Switching providers in Perth carries zero exit fees under Australian Government rules. You can call 1300 919 663 and we will guide your family through choosing a low-admin self-managed or partner provider (such as ${AGED_CARE_REGISTRATION.partnerExample}) so your quarterly clinical nursing allocation delivers maximum RN hours with 0% clinical co-payment.`,
+    answer: 'Speak with your current registered provider first about nursing options and your service agreement. If you are considering a change, My Aged Care explains how to choose or switch providers.',
   },
 ]
 
@@ -82,7 +80,7 @@ export default function SupportAtHome() {
 
       <PageHeader
         title="Support at Home Nursing & Clinical Care Perth"
-        subtitle="Dedicated Support at Home registered nurses delivering clinical nursing and personal support across Perth as an associated provider (0% clinical co-pay)."
+        subtitle="Explore home nursing in Perth, the role of a registered Support at Home provider, and private visits while you arrange care."
         breadcrumbItems={[
           { name: 'Services', href: '/#services' },
           { name: 'Support at Home', href: '/support-at-home' },
@@ -111,7 +109,7 @@ export default function SupportAtHome() {
                   Support at Home is the Australian Government's home care program (replacing the old <Link href="/homecare-packages" className="text-teal-text hover:underline font-semibold">Home Care Packages</Link> system) for older Australians who want to stay independent at home rather than move into residential aged care. It funds a mix of personal care, domestic assistance, social support, and — where Care N Cure is involved — nurse-led clinical oversight on top of the everyday support.
                 </p>
                 <p className="text-body leading-relaxed">
-                  This is where Care N Cure helps: through your registered provider, we add a dedicated Registered Nurse who checks in, monitors changes in health, and flags concerns before they become hospital visits. We are not a registered Support at Home provider ourselves — we work as an associated provider for registered providers such as {AGED_CARE_REGISTRATION.partnerExample}, or privately. We provide clinical guidance and home care visits throughout the metropolitan area, including <Link href="/locations/canning-vale" className="text-teal-text hover:underline font-semibold">Canning Vale</Link> and <Link href="/locations/gosnells" className="text-teal-text hover:underline font-semibold">Gosnells</Link>.
+                  Care N Cure is not a registered Support at Home provider. Your registered provider remains responsible for your care agreement and funding. Ask them whether they can engage an external nursing team under an approved written arrangement, or ask us about private visits. View local coverage for <Link href="/locations/canning-vale" className="text-teal-text hover:underline font-semibold">Canning Vale</Link> and <Link href="/locations/gosnells" className="text-teal-text hover:underline font-semibold">Gosnells</Link>.
                 </p>
                 <div className="bg-surface p-6 rounded-2xl border border-border">
                   <p className="text-navy font-bold mb-2">Support at Home typically covers:</p>
@@ -182,9 +180,9 @@ export default function SupportAtHome() {
               </div>
 
               <div className="space-y-4">
-                <h3 className="text-navy text-2xl font-bold">Perth Nursing Rates &amp; Support at Home Comparison</h3>
+                <h3 className="text-navy text-2xl font-bold">Private Fees and Support at Home Contributions</h3>
                 <p className="text-body text-sm leading-relaxed">
-                  Under Support at Home, clinical supports such as Registered Nursing attract <strong>0% participant co-payment</strong>. If you are still waiting for your My Aged Care budget or combining funded hours with private visits, Care N Cure keeps private RN pricing transparent and well below typical Perth corporate home-care RN rates:
+                  Under Support at Home, clinical supports such as Registered Nursing attract <strong>0% participant co-payment</strong>. That applies to approved clinical services arranged through your registered provider, not to private visits. Ask for a written quote and availability before booking.
                 </p>
                 <div className="overflow-x-auto rounded-2xl border border-border">
                   <table className="w-full min-w-[540px] text-left text-sm">
@@ -192,29 +190,29 @@ export default function SupportAtHome() {
                       <tr className="bg-navy text-white">
                         <th className="p-3.5 font-bold">Funding / Service Option</th>
                         <th className="p-3.5 font-bold text-teal-accent">Care N Cure</th>
-                        <th className="p-3.5 font-bold text-slate-300">Typical Perth Metro Providers</th>
+                        <th className="p-3.5 font-bold text-slate-300">What to check</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-border bg-white">
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Support at Home Clinical Nursing Co-Payment</td>
-                        <td className="p-3.5 text-navy bg-teal-50/40 font-medium">$0 client contribution (0% clinical rate)</td>
-                        <td className="p-3.5 text-slate-600">0% clinical rate, often with admin/coordination markups</td>
+                        <td className="p-3.5 text-navy bg-teal-50/40 font-medium">Only if approved and arranged by your registered provider</td>
+                        <td className="p-3.5 text-slate-600">Ask your registered provider what your plan covers</td>
                       </tr>
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Private Bridging Weekday RN Rate</td>
-                        <td className="p-3.5 text-navy bg-teal-50/40 font-medium">$110 – $160 / hr (no lock-in)</td>
-                        <td className="p-3.5 text-slate-600">$180 – $225 / hr typical WA provider range</td>
+                        <td className="p-3.5 text-navy bg-teal-50/40 font-medium">Ask about weekday rates and minimum visit charges</td>
+                        <td className="p-3.5 text-slate-600">Request a written quote</td>
                       </tr>
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Metro Travel Surcharge</td>
-                        <td className="p-3.5 text-navy bg-teal-50/40 font-medium">$0 within 50km of Gosnells HQ</td>
-                        <td className="p-3.5 text-slate-600">Per-km or travel-time charges common</td>
+                        <td className="p-3.5 text-navy bg-teal-50/40 font-medium">Check your suburb and quote</td>
+                        <td className="p-3.5 text-slate-600">Confirm whether travel is included</td>
                       </tr>
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Start Timeframe (Urgent / Waitlist)</td>
-                        <td className="p-3.5 text-navy bg-teal-50/40 font-medium">24 – 48 hours; keep same RN once funded</td>
-                        <td className="p-3.5 text-slate-600">2 – 3+ week intake waitlists; rotating rosters</td>
+                        <td className="p-3.5 text-navy bg-teal-50/40 font-medium">Depends on availability and your care needs</td>
+                        <td className="p-3.5 text-slate-600">Ask for the next available visit</td>
                       </tr>
                     </tbody>
                   </table>
@@ -325,7 +323,7 @@ export default function SupportAtHome() {
               Priority Support at Home Corridor (Gosnells HQ &amp; South-East Perth)
             </h3>
             <p className="text-body text-sm mb-4">
-              Same-day and 24–48h Support at Home Registered Nurse intake from our 2232B Albany Hwy, Gosnells hub with $0 metro travel:
+              Browse local home nursing pages, then confirm your postcode and visit availability with our team:
             </p>
             <div className="flex flex-wrap gap-2">
               {[
@@ -356,7 +354,7 @@ export default function SupportAtHome() {
       <QuickCallbackStrip
         defaultNeed="Aged Care / Support at Home"
         heading="Ask an RN About Support at Home Clinical Nursing"
-        subheading="Speak directly with an AHPRA Registered Nurse about 0% clinical co-payment nursing via partner providers or $110/hr private bridging."
+        subheading="Ask about private visit availability and what your registered provider would need to confirm for approved nursing."
       />
 
       <CTASection

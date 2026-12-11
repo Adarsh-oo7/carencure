@@ -569,17 +569,14 @@ export function PrintReferralForm() {
                 <CheckCircle2 className="w-4 h-4 text-teal-accent" /> How to Submit This Form:
               </p>
               <p className="text-[11px]">
-                <strong>Option 1 (Fastest):</strong> Email scanned/saved form + discharge summary to{' '}
-                <a href="mailto:hello@carencure.com.au" className="text-teal-accent underline font-semibold">
-                  hello@carencure.com.au
-                </a>
+                Please do not email this completed form, discharge summaries or other patient records to a general inbox. Keep the form in your approved clinical record system until you have confirmed how to transfer it securely.
               </p>
               <p className="text-[11px]">
-                <strong>Option 2:</strong> Call nurse triage directly on{' '}
+                <strong>Before sending:</strong> Call nurse intake on{' '}
                 <a href="tel:1300919663" className="text-teal-accent underline font-semibold">
                   1300 919 663
                 </a>{' '}
-                for immediate verbal intake.
+                to confirm the secure referral method and consent requirements.
               </p>
               <p className="text-[10px] text-slate-500 mt-1">
                 Clinical intake is acknowledged within 24 hours. Emergency: Call 000.

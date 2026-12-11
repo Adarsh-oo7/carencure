@@ -99,7 +99,7 @@ const services = [
     id: 'service-homecare-packages',
     title: 'Home Care Packages (HCP)',
     description:
-      'Government-funded HCP Level 1–4 coordination managed by registered nurses. Transparent fees, no exit charges, and partnership with Trilogy Care.',
+      'Guidance on the move from Home Care Packages to Support at Home and what your registered provider can arrange.',
     href: '/homecare-packages',
     image: '/images/services/hcp-packages.webp',
     icon: Package,

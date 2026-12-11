@@ -52,7 +52,7 @@ const fundingCards = [
     howToAccess:
       'Register with My Aged Care at myagedcare.gov.au or call 1800 200 422 to request an ACAT assessment.',
     howWeHelp:
-      'We deliver registered nursing care for self-managed package holders and subcontract with approved care management providers such as Trilogy Care. We help families understand their clinical budget without promising funding approval.',
+      'We can explain private nursing options. Your registered aged-care provider must confirm funded clinical services and approve any outside nursing arrangement.',
   },
 
   {
@@ -181,7 +181,7 @@ const faqs = [
     id: 'fq-hcp',
     question: 'Can I use my Home Care Package or Support at Home funds with Care N Cure?',
     answer:
-      'Yes. If you self-manage your package or your approved care management provider (such as Trilogy Care) allows choice of clinical subcontractor, our registered nurses can deliver your clinical care under your approved budget.',
+      'Ask your registered provider whether self-management and an external clinical nurse are available under your agreement. Care N Cure does not manage your programme budget.',
   },
   {
     id: 'fq-no-package',

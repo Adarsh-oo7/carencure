@@ -19,9 +19,10 @@ const trustItems = [
   },
   {
     icon: Handshake,
-    label: 'Partnering with Trilogy Care',
-    sub: 'Support at Home & HCP Approved Partner',
+    label: 'Support at Home Guidance',
+    sub: 'Check funded care with your registered provider',
     id: 'trust-trilogy',
+    href: '/support-at-home',
     iconColor: '#0D9488',
   },
   {

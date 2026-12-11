@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
-import { AGED_CARE_REGISTRATION } from '@/lib/registration'
 import { Brain, ShieldCheck, UserCheck, CheckCircle2, HeartHandshake, Pill } from 'lucide-react'
 
 const PAGE_TITLE = 'Dementia Care at Home Perth | Nurse-Led Memory Support | Care N Cure'
@@ -53,7 +52,7 @@ const faqs = [
   {
     question: 'Can Support at Home or Home Care Packages pay for dementia nursing at home?',
     answer:
-      `Yes. Care N Cure provides registered nursing and nurse-supervised dementia care via private pay ($110–$160/hr weekdays) or as an associated provider under your registered Support at Home provider (for example ${AGED_CARE_REGISTRATION.partnerExample}). Clinical nursing under Support at Home attracts 0% participant co-payment.`,
+      `Ask about private nursing and nurse-supervised dementia support. If you have Support at Home, ask your registered provider which clinical services are approved and how nursing can be arranged.`,
   },
   {
     question: 'How fast can you start dementia support visits in Perth?',
@@ -153,7 +152,7 @@ export default function DementiaCarePerthPage() {
                   <span>Flexible Private Care &amp; Support at Home Integration</span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
-                  Engage us immediately while waiting for My Aged Care ($110–$160/hr weekdays, $0 travel surcharge within 50km) or connect Care N Cure as an associated clinical nursing provider under your existing <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> arrangement (with registered providers such as {AGED_CARE_REGISTRATION.partnerExample}).
+                  Engage us immediately while waiting for My Aged Care ($110–$160/hr weekdays, $0 travel surcharge within 50km) or connect Care N Cure as an associated clinical nursing provider under your existing <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> arrangement, subject to your registered provider approving a written agreement.
                 </p>
                 <ul className="space-y-2 text-xs text-navy font-medium pt-1">
                   <li className="flex items-center gap-2">

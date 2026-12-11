@@ -60,7 +60,7 @@ const faqs = [
   {
     question: 'Can private nursing care be covered by Home Care Packages (HCP) or Support at Home?',
     answer:
-      'Yes. Most elderly clients fund their nursing visits through a Home Care Package (HCP Levels 1 to 4) or the Australian Support at Home program. We work seamlessly with self-managed and plan-managed package providers (including Trilogy Care) with zero lock-in contracts. If you are waiting for an ACAT assessment or government package assignment, you can also fund private nursing visits on an affordable fee-for-service basis.',
+      'Your registered Support at Home provider must confirm which nursing services can be funded and approve any arrangement. If you are waiting for an assessment, ask about private fees and availability.',
   },
   {
     question: 'What is the difference between a support worker and a private registered nurse for elderly care?',
@@ -360,7 +360,7 @@ export default function ElderlyPrivateNursing() {
                   <div className="p-4 bg-white rounded-xl border border-border space-y-2">
                     <h5 className="font-bold text-navy text-sm">Home Care Packages (HCP)</h5>
                     <p className="text-body text-xs">
-                      Fully compatible with Level 1, 2, 3, and 4 packages. We partner with self-managed platforms (like Trilogy Care) and traditional providers.
+                      Ask your registered Support at Home provider about eligibility and any approved external nursing arrangements.
                     </p>
                   </div>
                   <div className="p-4 bg-white rounded-xl border border-border space-y-2">

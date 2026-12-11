@@ -147,7 +147,7 @@ export default function LocationsPage() {
               <span className="p-2 bg-teal-subtle text-teal-text rounded-lg font-bold shrink-0">Aged Care</span>
               <div>
                 <p className="font-bold text-sm">Support at Home (Formerly Home Care Packages)</p>
-                <p className="text-body mt-0.5">Clinical nursing has $0 client contribution under Support at Home. We deliver clinical care across all Perth suburbs through partner providers like Trilogy Care and self-managed arrangements.</p>
+                <p className="text-body mt-0.5">Clinical nursing has $0 client contribution under Support at Home. Ask your registered provider which clinical services are approved and whether they can arrange a nursing visit in your suburb.</p>
               </div>
             </div>
             <div className="flex items-start gap-3 bg-white p-4 rounded-xl border border-border">

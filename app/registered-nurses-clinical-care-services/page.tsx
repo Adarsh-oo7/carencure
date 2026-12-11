@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     question: 'Can clinical nursing be funded through a Home Care Package (HCP)?',
-    answer: 'Yes. Clinical nursing care is a primary service funded under Home Care Packages (Level 1–4). Care N Cure coordinates directly with your package provider (such as Trilogy Care) to deliver RN visits funded by your package.',
+    answer: 'Support at Home replaced Home Care Packages. Ask your registered provider whether your plan covers the nursing and how they can arrange approved visits. Private visits have separate fees.',
   },
 ]
 

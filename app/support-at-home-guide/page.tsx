@@ -4,7 +4,6 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { GuideLeadForm } from '@/components/forms/guide-lead-form'
-import { AGED_CARE_REGISTRATION } from '@/lib/registration'
 import { BookOpen, CheckCircle, AlertTriangle, ArrowRight, Phone } from 'lucide-react'
 
 const PAGE_TITLE = 'Support at Home Guide for Perth Families (2026) | Care N Cure'
@@ -74,7 +73,7 @@ const faqs = [
   },
   {
     question: 'Is Care N Cure a registered Support at Home provider?',
-    answer: `No. Care N Cure delivers nursing as an associated provider through your registered provider — for example ${AGED_CARE_REGISTRATION.partnerExample} — or privately. Your registered provider stays responsible for your budget and agreement; we provide the Registered Nurse.`,
+    answer: `No. Your registered Support at Home provider remains responsible for your agreement and budget and must approve any outside nursing arrangement. Care N Cure can discuss private visits separately.`,
   },
 ]
 

@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
-import { AGED_CARE_REGISTRATION } from '@/lib/registration'
 import { Heart, ShieldCheck, HeartPulse, CheckCircle2, Phone, Stethoscope, Clock } from 'lucide-react'
 
 const PAGE_TITLE = 'Palliative Care at Home Perth | Private End-of-Life Nursing | Care N Cure'
@@ -53,7 +52,7 @@ const faqs = [
   {
     question: 'How is palliative nursing at home funded in WA?',
     answer:
-      `Care can be funded privately ($110–$160/hr weekday RN rates, $0 travel fees within 50km of Gosnells) or through the Support at Home End-of-Life Pathway and quarterly budgets — delivered as an associated provider alongside your registered provider (such as ${AGED_CARE_REGISTRATION.partnerExample}). Clinical care attracts 0% participant contribution under Support at Home.`,
+      `Ask about private palliative nursing. If you have Support at Home, ask your registered provider whether the End-of-Life Pathway or other approved clinical nursing applies.`,
   },
   {
     question: 'Why does One Dedicated Nurse Coordinator matter in palliative care?',
@@ -156,7 +155,7 @@ export default function PalliativeCarePerthPage() {
                   <span>Funding Options: Support at Home End-of-Life &amp; Private Care</span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
-                  Under the Australian Government’s <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home program</Link>, clinical nursing carries <strong>0% participant co-payment</strong>. Care N Cure delivers nursing as an associated provider through your registered provider (for example {AGED_CARE_REGISTRATION.partnerExample}) or on a transparent private fee-for-service basis ($110–$160/hr weekdays) to supplement community palliative visits whenever families need dedicated extra hours.
+                  Under the Australian Government’s <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home program</Link>, clinical nursing carries <strong>0% participant co-payment</strong>. Your registered provider must approve any funded arrangement. Ask about separate private visits if you need additional support and confirm the quote before booking.
                 </p>
                 <ul className="space-y-2 text-xs text-navy font-medium pt-1">
                   <li className="flex items-center gap-2">

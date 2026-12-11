@@ -6,9 +6,9 @@ import { ServicePageSchema } from '@/components/schema'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Your Dedicated Nurse Perth | Personal Nurse Coordinator | Care N Cure',
+    absolute: 'Private Care Planning & Coordination Perth | Care N Cure',
   },
-  description: 'One dedicated nurse coordinator assigned to your care journey. Consistent, personalised nursing care across Perth. Call 1300 919 663.',
+  description: 'Private, nurse-led care planning and coordination in Perth. Discuss care at home, family communication and next steps after hospital discharge.',
   alternates: { canonical: 'https://carencure.com.au/your-dedicated-nurse' },
 }
 
@@ -110,6 +110,21 @@ export default function YourDedicatedNursePage() {
             you — your medical history, your preferences, your family, your goals. They stay with
             you throughout your entire care journey.
           </p>
+        </div>
+      </section>
+
+      <section id="private-care-planning" className="section-py bg-white" aria-labelledby="private-care-planning-heading">
+        <div className="section-container grid items-center gap-8 md:grid-cols-2">
+          <div className="space-y-4">
+            <h2 id="private-care-planning-heading" className="text-navy text-3xl font-bold">Private Care Planning and Coordination in Perth</h2>
+            <p className="text-body">Plan for care at home after hospital, or when an older family member needs more support. A nurse can discuss your priorities, home-visit needs and who should be involved. With your consent, we can coordinate with family and the clinicians already supporting you.</p>
+            <p className="text-body">This is a private care service, not NDIS plan management or control of government funding. Ask about availability and fees before booking.</p>
+            <a href="tel:1300919663" className="font-semibold text-teal-text underline">Call a nurse about care planning</a>
+          </div>
+          <figure>
+            <img src="/nurse-home-visit.webp" alt="Illustration of a nurse discussing care during a home visit" width={1200} height={1200} loading="lazy" decoding="async" className="max-h-80 w-full rounded-2xl object-cover" />
+            <figcaption className="mt-2 text-sm text-body">Illustrative image</figcaption>
+          </figure>
         </div>
       </section>
 

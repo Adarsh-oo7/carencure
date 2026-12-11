@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { Breadcrumb } from '@/components/breadcrumb'
 
 interface PageHeaderProps {
@@ -5,9 +6,10 @@ interface PageHeaderProps {
   subtitle?: string
   breadcrumbItems: { name: string; href: string }[]
   label?: string
+  actions?: ReactNode
 }
 
-export function PageHeader({ title, subtitle, breadcrumbItems, label }: PageHeaderProps) {
+export function PageHeader({ title, subtitle, breadcrumbItems, label, actions }: PageHeaderProps) {
   return (
     <section
       className="relative overflow-hidden pt-14 pb-16"
@@ -48,6 +50,7 @@ export function PageHeader({ title, subtitle, breadcrumbItems, label }: PageHead
             {subtitle}
           </p>
         )}
+        {actions && <div className="relative z-10 mt-6 flex flex-wrap gap-3">{actions}</div>}
       </div>
 
       {/* Bottom wave */}

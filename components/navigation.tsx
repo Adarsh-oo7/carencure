@@ -142,18 +142,18 @@ export function Navigation() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-teal-accent shrink-0" />
-                From $110/hr · $0 Travel (50km)
+                Perth metro nursing · Ask about rates
               </span>
               <span className="hidden xl:inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-teal-accent shrink-0" />
-                0% SaH Clinical Co-Pay (Trilogy Partner)
+                Support at Home Nursing Information
               </span>
             </div>
 
             {/* Mobile / Tablet Left */}
             <div className="flex md:hidden items-center gap-1.5 text-[11px] text-white/90 font-medium min-w-0">
               <span className="w-1.5 h-1.5 rounded-full bg-teal-accent shrink-0" />
-              <span className="truncate">From $110/hr · $0 Travel (50km) · 24–48h Start</span>
+              <span className="truncate">Perth metro nursing · Ask about rates and availability</span>
             </div>
 
             {/* Right: Phone & Location Quick Info (Desktop / Tablet) */}

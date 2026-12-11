@@ -9,10 +9,12 @@ interface QuickCallbackStripProps {
   defaultSuburb?: string
   heading?: string
   subheading?: string
+  contactOnly?: boolean
 }
 
 export function QuickCallbackStrip({
   defaultNeed = 'In-Home Nursing / Assessment',
+  contactOnly = false,
   defaultSuburb = '',
   heading = 'Request a Free 15-Minute Registered Nurse Callback',
   subheading = 'Leave your number — an AHPRA Registered Nurse Coordinator (not a call centre) will call back to confirm rates, availability & a 24–48h start.',
@@ -20,42 +22,47 @@ export function QuickCallbackStrip({
   const [name, setName] = useState('')
   const [phone, setPhone] = useState('')
   const [need, setNeed] = useState(defaultNeed)
-  const suburb = defaultSuburb
+  const [suburb, setSuburb] = useState(defaultSuburb)
+  const [error, setError] = useState(false)
   const [loading, setLoading] = useState(false)
   const [submitted, setSubmitted] = useState(false)
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    if (!phone.trim()) return
+    if (loading || !phone.trim()) return
+    setError(false)
     setLoading(true)
-    trackFormSubmit('quick_callback_strip', need, suburb || 'Perth')
 
     try {
-      await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
+      const response = await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
         },
         body: JSON.stringify({
-          _subject: `⚡ Fast RN Callback Request: ${name || 'Family Enquiry'} (${phone})`,
+          _subject: 'Nursing callback request',
           _template: 'table',
           _captcha: 'false',
           _cc: 'hello@carencure.com.au',
           'Full Name': name || 'Not provided',
           'Phone Number': phone,
           'Suburb / Area': suburb || 'Perth Metro',
-          'Care Need': need,
+          ...(!contactOnly ? { 'Care Need': need } : {}),
           Source: 'Quick Callback Strip',
           'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
         }),
       })
-    } catch (err) {
-      console.warn('Callback submit notice:', err)
+      if (!response.ok) throw new Error('Callback request rejected')
+      const result = await response.json()
+      if (result.success !== true && result.success !== 'true') throw new Error('Callback request not confirmed')
+      trackFormSubmit('quick_callback_strip')
+      setSubmitted(true)
+    } catch {
+      setError(true)
+    } finally {
+      setLoading(false)
     }
-
-    setLoading(false)
-    setSubmitted(true)
   }
 
   return (
@@ -71,20 +78,19 @@ export function QuickCallbackStrip({
               <CheckCircle2 className="w-7 h-7 text-teal-accent shrink-0" />
               <div>
                 <p className="text-white font-bold text-base m-0">
-                  Callback Request Sent — Nurse Coordinator Notified
+                  Callback request submitted
                 </p>
                 <p className="text-teal-100/90 text-xs sm:text-sm m-0 mt-0.5">
-                  Need immediate clinical advice now? Call{' '}
+                  For a general follow-up, call{' '}
                   <a href="tel:1300919663" className="text-teal-accent font-bold underline">
                     1300 919 663
-                  </a>{' '}
-                  or message us directly on WhatsApp.
+                  </a>. For an emergency, call 000.
                 </p>
               </div>
             </div>
             <a
               href={`https://wa.me/61481748516?text=${encodeURIComponent(
-                `Hi Care N Cure, I just requested a callback on ${phone} regarding ${need}${suburb ? ` in ${suburb}` : ''}.`
+                'Hi Care N Cure, I would like to follow up on a callback request.'
               )}`}
               target="_blank"
               rel="noopener noreferrer"
@@ -99,7 +105,7 @@ export function QuickCallbackStrip({
             <div className="lg:max-w-sm">
               <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-teal-accent mb-1">
                 <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
-                <span>24–48h Home Start · No GP Referral Needed</span>
+                <span>Speak with a nurse about a home visit</span>
               </div>
               <h2 className="text-white font-extrabold text-lg sm:text-xl leading-snug m-0">
                 {heading}
@@ -130,7 +136,9 @@ export function QuickCallbackStrip({
                 aria-label="Phone or Mobile Number"
                 className="w-full h-11 px-3.5 rounded-xl bg-white text-navy placeholder:text-slate-400 text-sm font-medium border border-white/20 focus:outline-none focus:ring-2 focus:ring-teal-accent"
               />
-              <select
+              {contactOnly ? (
+                <input type="text" name="suburb" value={suburb} onChange={(e) => setSuburb(e.target.value)} maxLength={60} placeholder="Perth suburb" aria-label="Suburb" className="w-full h-11 px-3.5 rounded-xl bg-white text-navy placeholder:text-slate-400 text-sm font-medium" />
+              ) : <select
                 name="need"
                 value={need}
                 onChange={(e) => setNeed(e.target.value)}
@@ -143,7 +151,7 @@ export function QuickCallbackStrip({
                 <option value="Post-Hospital Discharge Care">Post-Hospital Discharge</option>
                 <option value="NDIS Nursing Care">NDIS Nursing Care</option>
                 <option value="Medication / Catheter Care">Medication / Catheter Care</option>
-              </select>
+              </select>}
               <button
                 type="submit"
                 disabled={loading}
@@ -153,6 +161,7 @@ export function QuickCallbackStrip({
                 <span>{loading ? 'Sending...' : 'Free RN Callback'}</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />
               </button>
+              {error && <p role="alert" className="text-sm text-white sm:col-span-2 xl:col-span-4">We couldn’t confirm your request. Please try again or <a className="underline" href="tel:1300919663">call 1300 919 663</a>.</p>}
             </form>
 
             <a

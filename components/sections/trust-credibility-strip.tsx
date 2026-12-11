@@ -55,7 +55,7 @@ export function TrustCredibilityStrip({ compact = false }: TrustCredibilityStrip
             <Award className="w-5 h-5 text-teal-text shrink-0 mt-0.5" />
             <div>
               <p className="font-bold text-navy text-xs sm:text-sm m-0">ABN 87 152 479 362</p>
-              <p className="text-body text-xs mt-0.5 mb-0">Associated nursing partner for Support at Home (Trilogy Care) &amp; NDIS.</p>
+              <p className="text-body text-xs mt-0.5 mb-0">Ask about private nursing and what your provider needs to confirm for funded care.</p>
             </div>
           </div>
 

@@ -7,8 +7,7 @@
 export const NDIS_REGISTRATION = {
   /**
    * Set to false until official NDIS Commission registration certificate
-   * and registration ID are confirmed. Care N Cure delivers clinical nursing
-   * for Plan-Managed and Self-Managed NDIS participants legally and compliantly.
+   * and registration ID are confirmed. Check service and funding eligibility for each enquiry.
    */
   isRegistered: false,
   registrationNumber: '',
@@ -19,13 +18,10 @@ export const NDIS_REGISTRATION = {
 export const AGED_CARE_REGISTRATION = {
   /**
    * Care N Cure is NOT a registered Support at Home provider.
-   * Clinical nursing is delivered as an associated provider (subcontractor)
-   * for registered providers such as Trilogy Care, or for self-managing clients
-   * through their registered provider.
+   * Do not name an associated-provider relationship without a verified written agreement.
    */
   isRegistered: false,
-  partnerExample: 'Trilogy Care',
 }
 
 export const NDIS_STATUS_LINE =
-  'Care N Cure provides clinical nursing care for Plan-Managed and Self-Managed NDIS participants across Perth with AHPRA Registered Nurses. We invoice your Plan Manager directly at standard NDIS price limits with zero out-of-pocket hassle.'
+  'Care N Cure is not an NDIS-registered provider and does not manage NDIS plans. For eligible nursing supports, self-managed or plan-managed participants may be able to use an unregistered provider. Confirm the support, available funding and billing arrangements before booking.'

@@ -75,7 +75,7 @@ const services = [
     id: 'service-homecare-packages',
     icon: Award,
     title: 'Home Care Packages (HCP)',
-    description: 'Coordinated government-funded care (HCP Levels 1–4) partnering with Trilogy Care and self-managed providers with zero lock-in contracts.',
+    description: 'Learn what changed from Home Care Packages and what your registered provider needs to arrange.',
     href: '/homecare-packages',
     image: '/images/services/hcp-packages.webp',
     imageAlt: 'Nurse coordinator reviewing Home Care Package budget and support options with family',

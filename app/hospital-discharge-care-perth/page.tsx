@@ -216,6 +216,7 @@ export default function HospitalDischargeCarePage() {
               <Link href="/post-hospital-care" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Post-hospital recovery care <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/wound-care" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Wound care at home <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/medication-management" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Medication management <ArrowRight className="w-3.5 h-3.5" /></Link>
+              <Link href="/your-dedicated-nurse#private-care-planning" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Private care planning and coordination <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/referrals" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Clinician referral info <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/referrals/print" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Printable hospital referral slip (PDF) <ArrowRight className="w-3.5 h-3.5" /></Link>
             </div>

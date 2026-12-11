@@ -61,7 +61,7 @@ const faqs = [
   {
     question: 'Can I access clinical nursing north of the river through Support at Home or privately?',
     answer:
-      'Yes. Under the Australian Government Support at Home program, clinical nursing has 0% participant contribution, and we operate as an associated provider alongside approved providers such as Trilogy Care as well as Plan/Self-Managed NDIS. Private nurse visits ($110–$160/hr weekdays) can start within 24–48 hours with no GP referral or ACAT waitlist.',
+      'For Support at Home or NDIS enquiries, ask your registered provider or plan manager to confirm whether the service is eligible. Private nursing is separate; confirm rates, postcode coverage and availability before booking.',
   },
   {
     question: 'Is this residential aged care or in-home support?',

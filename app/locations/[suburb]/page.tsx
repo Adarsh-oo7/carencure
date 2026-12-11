@@ -10,6 +10,9 @@ import { SuburbPageSchema, FAQPageSchema, BreadcrumbSchema } from '@/components/
 import { CheckCircle2, ShieldCheck, Phone, Stethoscope, HeartPulse, MapPin } from 'lucide-react'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
 
+// Keep regional enquiry URLs accessible without advertising unconfirmed local coverage.
+const regionalEnquiryOnly = new Set(['bunbury', 'busselton', 'albany', 'geraldton'])
+
 // Define the suburb data mapping
 interface SuburbData {
   id: string
@@ -476,7 +479,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Aged care at home, Support at Home clinical nursing ($0 client co-pay), and registered nurse visits across Melville, Alfred Cove, Palmyra, and Myaree.',
     surroundingSuburbs: 'Alfred Cove, Palmyra, Myaree, and Bicton',
     localHealthcareFocus: 'Support at Home nursing, extended home care shifts, dementia care, medication management, and wound care',
-    localSpecificText: 'The City of Melville has one of Perth\'s largest populations of older homeowners choosing to remain independent rather than move to residential facilities. Melville families regularly engage Care N Cure both as their Support at Home clinical nursing partner (where clinical nursing attracts 0% participant co-payment, partnering seamlessly with providers like Trilogy Care) and for flexible extended private shifts, wound dressings, catheter care, and dementia nursing near Fiona Stanley Hospital.',
+    localSpecificText: 'The City of Melville has one of Perth\'s largest populations of older homeowners choosing to remain independent rather than move to residential facilities. Melville families can ask about private home nursing, wound dressings, catheter care and dementia nursing. Speak with your registered Support at Home provider before assuming funding is available.',
   },
   baldivis: {
     id: 'baldivis',
@@ -609,6 +612,14 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
   const { suburb } = await params
   const data = suburbsMap[suburb]
   if (!data) return {}
+  if (regionalEnquiryOnly.has(suburb)) {
+    return {
+      title: { absolute: `Home Nursing Enquiries for ${data.name}, WA | Care N Cure` },
+      description: `Based in Gosnells, Care N Cure can discuss whether home nursing in ${data.name} can be arranged. Ask about coverage, availability and fees before booking.`,
+      alternates: { canonical: `https://carencure.com.au/locations/${suburb}` },
+      robots: { index: false, follow: true },
+    }
+  }
 
   // Build a concise surrounding-suburbs string (max 2 suburbs)
   const nearbyShort = data.surroundingSuburbs.split(',').slice(0, 2).join(' &')
@@ -795,7 +806,31 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
     notFound()
   }
 
-  const isRegional = ['bunbury', 'busselton', 'albany', 'geraldton'].includes(suburb)
+  const isRegional = regionalEnquiryOnly.has(suburb)
+  if (isRegional) {
+    return (
+      <>
+        <PageHeader
+          title={`Home Nursing Enquiries for ${data.name}, WA`}
+          subtitle="Our team is based in Gosnells. Please check regional availability before arranging a visit."
+          breadcrumbItems={[
+            { name: 'Locations', href: '/locations' },
+            { name: data.name, href: `/locations/${suburb}` },
+          ]}
+          label={data.region}
+        />
+        <section className="section-py bg-white">
+          <div className="section-container max-w-3xl space-y-5">
+            <h2 className="text-navy text-2xl font-bold">Check availability in {data.name}</h2>
+            <p className="text-body">Tell us your suburb and ask whether we can arrange the type of nursing visit you need. Perth metro prices, travel terms and start times do not apply to regional enquiries. Confirm any proposed visit and fees in writing first.</p>
+            <a className="text-teal-text font-semibold underline" href="tel:1300919663">Call 1300 919 663</a>
+            <p className="text-body">For a medical emergency, call 000.</p>
+            <Link className="text-teal-text font-semibold underline" href="/locations">Browse Perth metro locations</Link>
+          </div>
+        </section>
+      </>
+    )
+  }
   const isNorthOfRiver = ['Inner North', 'Northern Suburbs'].includes(data.region)
 
   const faqs = [
@@ -810,7 +845,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
     },
     {
       question: `What aged care in-home support is available in ${data.name}? (Is this a residential nursing home?)`,
-      answer: `Care N Cure provides 100% in-home care only (we are not a residential nursing home or accommodation facility). Our Registered Nurses visit seniors at home in ${data.name} for clinical nursing assessments, wound dressing, medication safety, subcutaneous injections, catheter care, dementia nursing, and health monitoring — funded privately or through Support at Home (0% clinical contribution), NDIS, or DVA.`,
+      answer: `Care N Cure provides 100% in-home care only (we are not a residential nursing home or accommodation facility). Our Registered Nurses visit seniors at home in ${data.name} for clinical nursing assessments, wound dressing, medication safety, subcutaneous injections, catheter care, dementia nursing, and health monitoring — Private visits can be quoted separately. Ask your registered provider or plan manager to confirm any funded arrangement before booking.`,
     },
     {
       question: `Can care start in ${data.name} while waiting for a My Aged Care assessment or hospital discharge from ${data.nearestHospital}?`,
@@ -959,7 +994,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
 
                     <h3 className="text-navy text-xl font-bold">Flexible Funding: Private-Pay, Home Care Packages & NDIS</h3>
                     <p className="text-body leading-relaxed text-sm">
-                      Clinical nursing in Armadale is available through private fee-for-service with transparent hourly rates ($110–$160/hr weekdays). We also support clients with active <strong>Home Care Packages (HCP Levels 1 to 4)</strong> and <strong>Support at Home</strong> via self-managed and provider partnerships (including Trilogy Care), as well as <strong>NDIS</strong> self-managed and plan-managed participants.
+                      Clinical nursing in Armadale is available through private fee-for-service with transparent hourly rates ($110–$160/hr weekdays). For <strong>Support at Home</strong> or <strong>NDIS</strong> enquiries, confirm the specific service and billing with your registered provider or plan manager before booking.
                     </p>
 
                     <h3 className="text-navy text-xl font-bold">What Happens on Your First Armadale Home Visit?</h3>
@@ -1043,7 +1078,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                     </span>
                     <h3 className="text-navy font-bold text-lg">Support at Home in {data.name}</h3>
                     <p className="text-body text-xs leading-relaxed">
-                      Under the Australian Government Support at Home program, <strong>clinical nursing has $0 client contribution</strong>. If you or your parent in {data.name} holds an approved package or self-manages through a partner like Trilogy Care, our Registered Nurses deliver clinical care at no out-of-pocket cost to you.
+                      Under the Australian Government Support at Home program, <strong>clinical nursing has $0 client contribution</strong>. If you or your parent in {data.name} has a Support at Home budget, ask the registered provider whether the service is approved and can be arranged with an outside nurse. Private visits are billed separately.
                     </p>
                     <ul className="text-xs text-body space-y-1.5 pt-1">
                       <li className="flex items-center gap-1.5 font-medium text-navy">
@@ -1342,7 +1377,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
 
       <CTASection
         title={`Need an at-home nurse or aged care support in ${data.name}?`}
-        description={`Our AHPRA Registered Nurses visit ${data.name} residents within 24–48 hours. No referral needed. Private funding, Support at Home (formerly Home Care Packages), NDIS, and DVA. Call 1300 919 663.`}
+        description={`Our AHPRA Registered Nurses visit ${data.name} residents within 24–48 hours. No referral needed. Ask about private visits, or check any funded arrangement with the provider responsible for your plan. Call 1300 919 663.`}
         secondaryLink={{ text: 'Book a Nurse in ' + data.name, href: '/contact', isPhone: false }}
       />
     </>

@@ -5,7 +5,7 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
-import { AGED_CARE_REGISTRATION, NDIS_STATUS_LINE } from '@/lib/registration'
+import { NDIS_STATUS_LINE } from '@/lib/registration'
 import { ShieldCheck, CheckCircle2, Stethoscope, Activity, ClipboardCheck } from 'lucide-react'
 
 const PAGE_TITLE = 'Catheter Care at Home Perth | IDC, SPC & Continence Nurse | Care N Cure'
@@ -53,7 +53,7 @@ const faqs = [
   {
     question: 'Can Support at Home, NDIS, or private pay cover catheter nursing?',
     answer:
-      `Yes. Catheter management can be funded privately ($110–$160/hr weekdays, $0 travel fee within 50km of Gosnells), through Support at Home ($0 clinical contribution via your registered provider such as ${AGED_CARE_REGISTRATION.partnerExample}), or through Plan-Managed / Self-Managed NDIS funding.`,
+      `Private catheter care is available subject to suitability and availability. Ask your registered Support at Home provider or NDIS plan manager to confirm eligibility and billing before booking funded services.`,
   },
   {
     question: 'Do you also assist with Trial Without Catheter (TWOC) and stoma oversight?',
@@ -153,7 +153,7 @@ export default function CatheterCarePerthPage() {
               <div className="bg-surface p-6 rounded-2xl border border-border space-y-3">
                 <h3 className="text-navy font-bold text-lg">Funding: Private, Support at Home &amp; NDIS</h3>
                 <p className="text-body text-sm leading-relaxed">
-                  Private weekday Registered Nurse catheter visits are billed transparently at $110–$160/hr with $0 travel surcharges within 50km of Gosnells. Support at Home participants enjoy <strong>0% clinical co-payment</strong> when delivered via your registered provider (e.g. {AGED_CARE_REGISTRATION.partnerExample}).
+                  Private weekday Registered Nurse catheter visits are billed transparently at $110–$160/hr with $0 travel surcharges within 50km of Gosnells. Support at Home participants enjoy <strong>0% clinical co-payment</strong> for approved clinical nursing arranged by their registered provider.
                 </p>
                 <p className="text-body text-xs leading-relaxed">{NDIS_STATUS_LINE}</p>
                 <ul className="space-y-2 text-xs text-navy font-medium pt-1">

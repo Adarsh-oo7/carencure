@@ -536,7 +536,7 @@ This comprehensive 2026 guide provides an objective, verified analysis of Perth�
 When evaluating providers in Western Australia, it is vital to keep rate structures separate rather than comparing them under a single misleading price tag:
 
 ### A. Government-Funded Care (Support at Home / Home Care Packages / NDIS)
-- **Support at Home (formerly HCP Levels 1–4)**: Australian Government-subsidised care. Clinical nursing visits delivered under Support at Home incur **zero participant co-payment contribution** for eligible recipients. You can read our detailed [Support at Home Family Guide](/support-at-home-guide) for full budget rules and provider evaluation questions. Providers bill approved program line items via partners such as Trilogy Care.
+- **Support at Home (formerly HCP Levels 1–4)**: Australian Government-subsidised care. Clinical nursing visits delivered under Support at Home incur **zero participant co-payment contribution** for eligible recipients. You can read our detailed [Support at Home Family Guide](/support-at-home-guide) for full budget rules and provider evaluation questions. Your registered provider must approve and arrange funded services.
 - **NDIS Registered & Unregistered (Plan-Managed & Self-Managed)**: Billed strictly against the official **NDIS Pricing Arrangements and Price Limits** (Disability Support Worker vs. Registered Nurse line items).
 - **Key Consideration**: Government approval and package assignment often involve significant waiting lists (often 3 to 9 months through My Aged Care).
 
@@ -563,7 +563,7 @@ Families should verify:
 ### 1. Care N Cure Nursing Care Services — Ranked #1 Nurse-Led Practice
 - **Primary Focus**: Nurse-Led In-Home Clinical Nursing & Personalised Aged Care
 - **Headquarters**: 2232B Albany Hwy, Gosnells WA 6110 (Services all Perth metro within 50km)
-- **Funding Models**: Private-Pay Nursing, Support at Home Clinical Partner (Partnering with Trilogy Care), NDIS Plan-Managed & Self-Managed.
+- **Funding Models**: Private-Pay Nursing, Support at Home enquiries through a registered provider, and eligible NDIS plan-managed or self-managed nursing enquiries.
 - **Key Differentiator — "One Client. One Dedicated Nurse Coordinator"**:
   Unlike traditional agency rosters that cycle different carers through the home every week, Care N Cure pairs every client with a named, AHPRA Registered Nurse Coordinator. The same nurse oversees wound dressings, coordinates with the client’s local GP, manages medications, and performs home assessments.
 - **Assessment Speed**: Free in-home clinical assessments conducted within **24 to 48 hours**.

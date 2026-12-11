@@ -3,7 +3,6 @@ import Link from 'next/link'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
-import { ContactForm } from '@/components/contact-form'
 import { Activity, ShieldCheck, HeartPulse, UserCheck, CheckCircle2, Stethoscope, Phone, Award, Clock, DollarSign, MapPin, AlertCircle } from 'lucide-react'
 
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
@@ -11,10 +10,10 @@ import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Private Nurse at Home Perth | ★5.0 · From $110/hr',
+    absolute: 'Private Nurse at Home Perth | Care N Cure',
   },
   description:
-    'Hire a private AHPRA Registered Nurse at home in Perth with no GP referral needed. From $110/hr & $0 travel within 50km — wound care, injections & 24–48h post-op start. Call 1300 919 663.',
+    'Private home nursing in Perth for wound care, medication support and recovery after hospital. Speak to a nurse about your suburb, fees and availability. Call 1300 919 663.',
   keywords: [
     'private nurse perth',
     'private nurse at home perth',
@@ -28,9 +27,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://carencure.com.au/private-nursing' },
   openGraph: {
-    title: 'Private Nurse Perth | From $110/hr AHPRA RN at Home | Care N Cure',
+    title: 'Private Nurse at Home Perth | Care N Cure',
     description:
-      'Hire a private registered nurse at home in Perth from $110/hr ($0 travel within 50km) — no GP referral needed. Wound care, catheter changes, injections & post-op recovery. Call 1300 919 663.',
+      'Discuss private home nursing in Perth, including wound care, catheter care and post-hospital visits. Ask about fees and visit availability.',
     url: 'https://carencure.com.au/private-nursing',
     type: 'website',
     siteName: 'Care N Cure Nursing Care Services',
@@ -39,18 +38,18 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Private Nurse Perth | AHPRA Registered In-Home Nursing | Care N Cure',
-    description: 'Hire a private registered nurse at home in Perth from $110/hr ($0 travel within 50km). No GP referral needed. Call 1300 919 663.',
+    description: 'Ask about private registered nurse home visits in Perth. Call 1300 919 663 or request a callback.',
   },
 }
 
 const faqs = [
   {
     question: "How do I hire a private nurse for home care in Perth?",
-    answer: "Hiring a private nurse with Care N Cure requires no doctor referral. Simply call our nurse intake desk directly on 1300 919 663 or submit an online request. We evaluate your clinical care requirements over a brief telephone triage, agree on a transparent schedule and quote, and assign a dedicated AHPRA Registered Nurse who arrives at your residence within 24 to 48 hours.",
+    answer: "Hiring a private nurse with Care N Cure requires no doctor referral. Simply call our nurse intake desk directly on 1300 919 663 or submit an online request. We evaluate your clinical care requirements over a brief telephone triage, agree on a transparent schedule and quote, and confirm when a suitable nurse can visit.",
   },
   {
     question: "How much does private nursing cost in Perth?",
-    answer: "Private Registered Nurse visits in Perth range from $110 to $160 per hour for standard weekday clinical care, depending on care complexity. Weekend, after-hours, and public holiday visits range between $160 and $220 per hour. Detailed pricing is available on our pricing schedule, and services can be self-funded or funded through NDIS or Support at Home.",
+    answer: "Private Registered Nurse visits in Perth range from $110 to $160 per hour for standard weekday clinical care, depending on care complexity. Weekend, after-hours, and public holiday visits range between $160 and $220 per hour. Detailed pricing is available on our pricing schedule, and a written quote is confirmed before care starts.",
   },
   {
     question: "Can I hire a nurse for a day, and what does it cost?",
@@ -58,7 +57,7 @@ const faqs = [
   },
   {
     question: "Do you accept NDIS or Support at Home funding?",
-    answer: "Yes. Care N Cure works with NDIS participants and with Support at Home recipients (the program that replaced Home Care Packages on 1 November 2025), including self-managed arrangements. We also support plan-managed participants and private fee-for-service clients.",
+    answer: "This page is for privately paid nursing. Care N Cure doesn’t manage NDIS plans or government budgets. Ask your registered provider or plan manager to confirm any funding and written arrangements before booking.",
   },
   {
     question: "Can I get extended private nursing care in Perth?",
@@ -78,7 +77,7 @@ const faqs = [
   },
   {
     question: "How quickly can in-home private nursing care start in Perth?",
-    answer: "In most cases across metropolitan Perth, an initial clinical assessment can be arranged within 24 to 48 hours following your intake enquiry. For urgent post-hospital discharge situations, call 1300 919 663 and we will prioritise your intake.",
+    answer: "Availability depends on your suburb, care needs and nurse availability. Call 1300 919 663 to check the next visit. For emergencies, call 000.",
   },
   {
     question: "What happens if my dedicated nurse is sick or on leave?",
@@ -110,6 +109,10 @@ export default function PrivateNursing() {
           { name: 'Private Nursing', href: '/private-nursing' },
         ]}
         label="Professional In-Home Clinical Care"
+        actions={<>
+          <a href="tel:1300919663" className="rounded-xl bg-teal-accent px-5 py-3 font-bold text-navy hover:bg-white">Call a nurse: 1300 919 663</a>
+          <a href="#quick-callback" className="rounded-xl border border-white/60 px-5 py-3 font-semibold text-white hover:bg-white/10">Request a callback</a>
+        </>}
       />
 
       {/* Answer-First Section */}
@@ -129,7 +132,7 @@ export default function PrivateNursing() {
                 <div className="section-divider my-4" />
                 <div className="bg-teal-subtle/50 p-6 rounded-2xl border border-teal-border">
                   <p className="text-navy font-semibold text-lg leading-relaxed">
-                    <strong>Private nursing in Perth</strong> is specialized, in-home clinical healthcare delivered by qualified AHPRA-Registered Nurses (RNs) as an independent fee-for-service option while navigating or waiting for government aged care packages. Care N Cure provides dedicated Nurse Coordinators for complex wound management, post-surgical recovery, medication administration, and chronic disease support across all Perth metropolitan suburbs. Families and self-funded individuals can arrange an intake assessment within 24 to 48 hours.
+                    <strong>Private nursing in Perth</strong> is specialized, in-home clinical healthcare delivered by qualified AHPRA-Registered Nurses (RNs) as an independent fee-for-service option while navigating or waiting for government aged care packages. Care N Cure provides dedicated Nurse Coordinators for complex wound management, post-surgical recovery, medication administration, and chronic disease support across all Perth metropolitan suburbs. Families and self-funded individuals can call to confirm suburb coverage, visit availability and a written quote.
                   </p>
                 </div>
               </div>
@@ -326,7 +329,7 @@ export default function PrivateNursing() {
                     <span>Call 1300 919 663 to Hire a Nurse</span>
                   </a>
                   <p className="text-xs text-muted text-center sm:text-left">
-                    Speak directly with a Perth Registered Nurse · Rapid 24–48h intake across all metro suburbs
+                    Speak to a Perth nurse about the next available visit
                   </p>
                 </div>
               </div>
@@ -400,7 +403,8 @@ export default function PrivateNursing() {
                     Speak directly with a Registered Nurse about your in-home clinical care requirements across Perth.
                   </p>
                 </div>
-                <ContactForm defaultService="Private Nursing at Home" />
+                <a href="#quick-callback" className="inline-flex rounded-xl bg-teal-accent px-4 py-3 font-semibold text-navy">Request a private nursing callback</a>
+                <p className="text-body text-sm">For care plans and help coordinating visits, see <Link href="/your-dedicated-nurse#private-care-planning" className="font-semibold text-teal-text underline">private care planning and coordination</Link>.</p>
                 <div className="pt-4 border-t border-border space-y-2 text-xs text-slate-500">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-teal-accent" />
@@ -422,9 +426,9 @@ export default function PrivateNursing() {
       </section>
 
       <QuickCallbackStrip
-        defaultNeed="In-Home Nursing / Assessment"
-        heading="Hire a Private Registered Nurse in Perth Within 24–48 Hours"
-        subheading="No GP referral needed. Leave your number for a free 15-minute RN callback confirming rates ($110/hr) and $0 travel availability."
+        contactOnly
+        heading="Request a private nursing callback"
+        subheading="Leave your name, phone and suburb so a nurse can call about availability and fees. Please don’t include medical details."
       />
 
       <CTASection />
