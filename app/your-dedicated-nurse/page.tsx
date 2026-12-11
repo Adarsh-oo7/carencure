@@ -117,7 +117,8 @@ export default function YourDedicatedNursePage() {
         <div className="section-container grid items-center gap-8 md:grid-cols-2">
           <div className="space-y-4">
             <h2 id="private-care-planning-heading" className="text-navy text-3xl font-bold">Private Care Planning and Coordination in Perth</h2>
-            <p className="text-body">Plan for care at home after hospital, or when an older family member needs more support. A nurse can discuss your priorities, home-visit needs and who should be involved. With your consent, we can coordinate with family and the clinicians already supporting you.</p>
+            <h3 className="text-navy text-xl font-semibold">Talk to a Private Care Planner and Coordinator</h3>
+            <p className="text-body">A nurse can help you plan care at home after hospital, or when an older family member needs more support. Discuss your priorities, home visits and who should be involved. With your consent, we can coordinate with family and the clinicians already supporting you.</p>
             <p className="text-body">This is a private care service, not NDIS plan management or control of government funding. Ask about availability and fees before booking.</p>
             <a href="tel:1300919663" className="font-semibold text-teal-text underline">Call a nurse about care planning</a>
           </div>
