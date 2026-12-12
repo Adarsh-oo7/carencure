@@ -112,16 +112,17 @@ export default function RootLayout({
         <meta name="msvalidate.01" content="DA5104495A63BDB0DC26BCB169A94A40" />
         <meta
           httpEquiv="Content-Security-Policy"
-          content="default-src 'self'; frame-src 'self' https://www.google.com https://*.google.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://va.vercel-scripts.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; connect-src 'self' https://formsubmit.co https://vitals.vercel-insights.com https://*.vercel-analytics.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://cloudflareinsights.com; font-src 'self' data: https://fonts.gstatic.com; form-action 'self' https://formsubmit.co;"
+          content="default-src 'self'; frame-src 'self' https://www.google.com https://*.google.com https://bid.g.doubleclick.net; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://va.vercel-scripts.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; connect-src 'self' https://formsubmit.co https://vitals.vercel-insights.com https://*.vercel-analytics.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://www.google.com https://*.google.com https://www.google.com.au https://cloudflareinsights.com; font-src 'self' data: https://fonts.gstatic.com; form-action 'self' https://formsubmit.co;"
         />
-        {/* Google Analytics 4 — G-STW2MFLRC5 */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-STW2MFLRC5" />
+        {/* Google tag (gtag.js) — Google Ads AW-18619597584 + GA4 G-STW2MFLRC5 */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18619597584" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
+              gtag('config', 'AW-18619597584');
               gtag('config', 'G-STW2MFLRC5', {
                 'anonymize_ip': true,
                 'cookie_flags': 'SameSite=None;Secure'
