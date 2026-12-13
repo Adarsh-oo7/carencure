@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import {
   Heart,
   HeartPulse,
@@ -521,12 +520,6 @@ export default function AgedCareAtHomePerthPage() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        defaultNeed="Aged Care / Support at Home"
-        heading="Speak With a Perth Elderly Care Registered Nurse"
-        subheading="Ask about private elderly nursing, availability and what your registered provider would need to confirm."
-      />
 
       {/* CTA Section */}
       <CTASection

@@ -2,8 +2,8 @@
 
 import { useRef, useState } from 'react'
 import { Phone, Send } from 'lucide-react'
-import { trackPhoneClick } from '@/lib/analytics'
-import { requireAcceptedEnquiry } from '@/lib/confirmed-enquiry'
+import { trackPhoneClick, trackFormSubmit } from '@/lib/analytics'
+import { submitEnquiry } from '@/lib/confirmed-enquiry'
 
 const PHONE_HREF = 'tel:1300919663'
 const PHONE_NUMBER = '1300 919 663'
@@ -52,12 +52,14 @@ export function ContactForm({
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
+  const [fallbackSummary, setFallbackSummary] = useState('')
   const sending = useRef(false)
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     if (sending.current || !e.currentTarget.reportValidity()) return
     setError('')
+    setFallbackSummary('')
     const formData = new FormData(e.currentTarget)
     const name = (formData.get('name') as string) || ''
     const phone = (formData.get('phone') as string) || ''
@@ -73,30 +75,25 @@ export function ContactForm({
     sending.current = true
     setLoading(true)
     try {
-      const response = await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json',
-        },
-        body: JSON.stringify({
-          _subject: `🚨 New Care Enquiry: ${name || 'Client'} - ${service || 'Home Care'} (${suburb || 'Perth'})`,
-          _template: 'table',
-          _captcha: 'false',
-          _cc: 'hello@carencure.com.au',
-          'Full Name': name,
-          'Phone Number': phone,
-          'Suburb / Location': suburb || 'Perth Metro',
-          'Service Needed': service || 'Aged Care & In-Home Nursing',
-          'Funding Pathway': funding || 'Not specified',
-          'Message / Details': message || 'None provided',
-          'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
-        }),
+      await submitEnquiry({
+        _subject: `🚨 New Care Enquiry: ${name || 'Client'} - ${service || 'Home Care'} (${suburb || 'Perth'})`,
+        _template: 'table',
+        _captcha: 'false',
+        _cc: 'hello@carencure.com.au',
+        'Full Name': name,
+        'Phone Number': phone,
+        'Suburb / Location': suburb || 'Perth Metro',
+        'Service Needed': service || 'Aged Care & In-Home Nursing',
+        'Funding Pathway': funding || 'Not specified',
+        'Message / Details': message || 'None provided',
+        'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
       })
-      await requireAcceptedEnquiry(response)
+      trackFormSubmit('contact_form', service, suburb, funding)
       setSubmitted(true)
     } catch {
-      setError('We couldn’t confirm your enquiry. Please try again or call 1300 919 663.')
+      const summary = `Hi Care N Cure, my name is ${name.trim()} (${phone.trim()}). Suburb: ${suburb || 'Perth Metro'}. Service: ${service || 'In-Home Nursing'}${funding ? ` (${funding})` : ''}.${message ? ` Note: ${message.slice(0, 120)}` : ''}`
+      setFallbackSummary(summary)
+      setError('Online form submission timed out or could not be confirmed.')
     } finally {
       sending.current = false
       setLoading(false)
@@ -260,7 +257,30 @@ export function ContactForm({
         />
       </div>
 
-      {error && <p role="alert" className="text-sm text-red-800">{error}</p>}
+      {error && (
+        <div role="alert" className="rounded-xl border border-red-200 bg-red-50 p-4 text-xs sm:text-sm text-red-900 space-y-2.5">
+          <p className="font-semibold">{error} Reach our Perth Registered Nurse intake team immediately:</p>
+          <div className="flex flex-wrap gap-2">
+            <a href={PHONE_HREF} className="inline-flex items-center gap-1.5 rounded-lg bg-navy px-3 py-2 text-xs font-bold text-white">
+              Call 1300 919 663
+            </a>
+            <a
+              href={`https://wa.me/61481748516?text=${encodeURIComponent(fallbackSummary || 'Hi Care N Cure, I would like to book an in-home nursing assessment.')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-[#25D366] px-3 py-2 text-xs font-bold text-white"
+            >
+              Send via WhatsApp
+            </a>
+            <a
+              href={`mailto:hello@carencure.com.au?subject=${encodeURIComponent('New Nursing Care Enquiry')}&body=${encodeURIComponent(fallbackSummary || '')}`}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-navy/25 bg-white px-3 py-2 text-xs font-bold text-navy"
+            >
+              Email Directly
+            </a>
+          </div>
+        </div>
+      )}
       <button
         type="submit"
         disabled={loading}

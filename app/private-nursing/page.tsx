@@ -5,8 +5,9 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { Activity, ShieldCheck, HeartPulse, UserCheck, CheckCircle2, Stethoscope, Phone, Award, Clock, DollarSign, MapPin, AlertCircle } from 'lucide-react'
 
+import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 
 export const metadata: Metadata = {
   title: {
@@ -111,7 +112,7 @@ export default function PrivateNursing() {
         label="Professional In-Home Clinical Care"
         actions={<>
           <a href="tel:1300919663" className="rounded-xl bg-teal-accent px-5 py-3 font-bold text-navy hover:bg-white">Call a nurse: 1300 919 663</a>
-          <a href="#quick-callback" className="rounded-xl border border-white/60 px-5 py-3 font-semibold text-white hover:bg-white/10">Request a callback</a>
+          <a href="#private-enquiry" className="rounded-xl border border-white/60 px-5 py-3 font-semibold text-white hover:bg-white/10">Request a private nurse</a>
         </>}
       />
 
@@ -394,8 +395,8 @@ export default function PrivateNursing() {
             </div>
 
             {/* Sticky Sidebar Form */}
-            <div className="lg:col-span-5 space-y-6">
-              <div className="bg-surface p-6 rounded-2xl border border-border shadow-sm space-y-6">
+            <div id="private-enquiry" className="lg:col-span-5 space-y-6">
+              <div className="bg-surface p-6 rounded-2xl border border-border shadow-sm space-y-5">
                 <div className="space-y-2">
                   <span className="px-3 py-1 bg-teal-subtle text-teal-text text-xs font-bold rounded-full uppercase tracking-wider">Clinical Intake</span>
                   <h3 className="text-navy text-xl font-bold">Book a Private Nurse Consultation</h3>
@@ -403,7 +404,7 @@ export default function PrivateNursing() {
                     Speak directly with a Registered Nurse about your in-home clinical care requirements across Perth.
                   </p>
                 </div>
-                <a href="#quick-callback" className="inline-flex rounded-xl bg-teal-accent px-4 py-3 font-semibold text-navy">Request a private nursing callback</a>
+                <ContactForm defaultService="Private Nursing at Home" />
                 <p className="text-body text-sm">For care plans and help coordinating visits, see <Link href="/your-dedicated-nurse#private-care-planning" className="font-semibold text-teal-text underline">private care planning and coordination</Link>.</p>
                 <div className="pt-4 border-t border-border space-y-2 text-xs text-slate-500">
                   <div className="flex items-center gap-2">
@@ -425,11 +426,7 @@ export default function PrivateNursing() {
         </div>
       </section>
 
-      <QuickCallbackStrip
-        contactOnly
-        heading="Request a private nursing callback"
-        subheading="Leave your name, phone and suburb so a nurse can call about availability and fees. Please don’t include medical details."
-      />
+      <TrustCredibilityStrip />
 
       <CTASection />
     </>

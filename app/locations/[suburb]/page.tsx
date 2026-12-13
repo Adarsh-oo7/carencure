@@ -4,7 +4,6 @@ import Link from 'next/link'
 import { PageHeader } from '@/components/page-header'
 import { ContactForm } from '@/components/contact-form'
 import { CTASection } from '@/components/sections/cta'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { SuburbPageSchema, FAQPageSchema, BreadcrumbSchema } from '@/components/schema'
 import { CheckCircle2, ShieldCheck, Phone, Stethoscope, HeartPulse, MapPin } from 'lucide-react'
@@ -1368,12 +1367,6 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
           </section>
         )
       })()}
-
-      <QuickCallbackStrip
-        defaultSuburb={data.name}
-        heading={`Request a Free Nurse Callback in ${data.name}`}
-        subheading={`Speak directly with an AHPRA Registered Nurse serving ${data.name} (${data.region}) — no GP referral needed, from $110/hr.`}
-      />
 
       <CTASection
         title={`Need an at-home nurse or aged care support in ${data.name}?`}

@@ -6,7 +6,6 @@ import { CTASection } from '@/components/sections/cta'
 import { LocalBusinessSchema } from '@/components/schema'
 import { Building2, Stethoscope, Landmark, HeartHandshake } from 'lucide-react'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 
 export const metadata: Metadata = {
   title: { absolute: 'Perth Home Nursing Locations | ★5.0 · $0 Travel WA' },
@@ -318,11 +317,6 @@ export default function LocationsPage() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        heading="Request a Registered Nurse in Your Perth Suburb"
-        subheading="Check immediate 24–48h availability in Harrisdale, Gosnells, Canning Vale, Piara Waters, Southern River, Armadale, Byford or any Perth suburb."
-      />
 
       <CTASection
         title="Don't see your suburb listed? We likely still cover it."

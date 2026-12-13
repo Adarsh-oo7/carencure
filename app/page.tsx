@@ -14,7 +14,7 @@ import { DedicatedNurseSection } from '@/components/sections/dedicated-nurse-sec
 import { PatientStorySection } from '@/components/sections/patient-story-section'
 import { GoogleReviewsSection } from '@/components/sections/google-reviews-section'
 import { FundedCareSection } from '@/components/sections/funded-care-section'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 
 import { DecisionBlock } from '@/components/sections/decision-block'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
@@ -144,9 +144,6 @@ export default function HomePage() {
         ctaSecondary={{ text: 'Book Free 24–48h Assessment', href: '/contact' }}
       />
 
-      {/* Instant Conversion Strip: 15-second RN Callback Request */}
-      <QuickCallbackStrip />
-
       {/* Decision Block: What kind of support are you looking for? */}
       <DecisionBlock />
 
@@ -215,21 +212,27 @@ export default function HomePage() {
 
       {/* Direct Care Pathways & Corridor Hubs */}
       <section className="py-12 bg-surface border-t border-border" aria-label="Explore Care Pathways and Regional Hubs">
-        <div className="section-container">
-          <div className="text-center max-w-2xl mx-auto mb-8">
+        <div className="section-container space-y-8">
+          <div className="text-center max-w-2xl mx-auto">
             <p className="section-label mb-2">Fast Care Pathways Across Perth</p>
             <h2 className="text-navy text-2xl sm:text-3xl font-bold">
-              Direct Clinical Pages &amp; Transparent Pricing
+              Support at Home, NDIS &amp; Specialist In-Home Nursing Pages
             </h2>
+            <p className="text-body text-sm mt-2">
+              Dedicated AHPRA Registered Nurse coordinators across Perth Metro ($110–$160/hr private, $0 clinical co-pay under Support at Home via registered providers, or Plan-Managed &amp; Self-Managed NDIS).
+            </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
             {[
-              { title: 'Aged Care Agency Perth', desc: 'In-home nursing for older people and a guide to Support at Home', href: '/aged-care-at-home-perth' },
-              { title: 'Private Nurse at Home Perth', desc: 'From $110/hr · Injections, clinical reviews & 1-on-1 RN visits', href: '/private-nursing' },
-              { title: 'Home Care North of the River', desc: 'Joondalup, Joondanna, Scarborough, Duncraig & Inner North ($0 travel)', href: '/home-care-north-of-the-river' },
-              { title: 'Hospital Discharge Nursing', desc: 'Urgent 24–48h nurse intake from Fiona Stanley, SCGH & Royal Perth', href: '/hospital-discharge-care-perth' },
+              { title: 'Support at Home Nursing Perth', desc: '0% clinical co-pay RN care via partner & self-managed registered providers', href: '/support-at-home' },
+              { title: 'Plan & Partner-Managed Support at Home', desc: 'Keep your existing registered provider & add dedicated Care N Cure nursing', href: '/support-at-home/plan-managed' },
+              { title: 'Plan-Managed & Self-Managed NDIS', desc: 'Direct Plan Manager invoicing within NDIS Price Limits — $0 gap fees', href: '/ndis-nursing/plan-managed' },
+              { title: 'Wound Care at Home Perth', desc: 'Skip the wound clinic · Sterile dressings, ulcers & stitch removal from $110/hr', href: '/wound-care' },
+              { title: 'Medication Management at Home', desc: 'Safe Webster-pak oversight, injections & chronic condition monitoring', href: '/medication-management' },
+              { title: 'Post-Hospital Nursing Care Perth', desc: 'Urgent 24–48h nurse intake from Fiona Stanley, SCGH & Royal Perth', href: '/post-hospital-care' },
+              { title: 'Registered Nurse Home Visits Perth', desc: 'Catheter care, vitals, clinical assessments & GP coordination at home', href: '/registered-nurses-clinical-care-services' },
+              { title: 'Elderly Nursing & Aged Care Agency', desc: 'One dedicated RN coordinator for ageing parents across Perth ($0 travel)', href: '/aged-care-at-home-perth' },
               { title: 'Private Nursing Rates & Comparison', desc: '$110–$160/hr weekday RN vs $140–$195+/hr typical WA providers', href: '/pricing' },
-              { title: 'Wound, Dementia, Palliative & Respite Care', desc: 'Specialist AHPRA nursing & carer relief with One Dedicated RN Coordinator', href: '/respite-care-perth' },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -241,8 +244,37 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
+
+          <div className="max-w-5xl mx-auto pt-2 text-center">
+            <p className="text-xs font-bold uppercase tracking-wider text-muted-brand mb-3">
+              Priority South-East Perth &amp; Gosnells Hub Suburbs ($0 Travel)
+            </p>
+            <div className="flex flex-wrap justify-center gap-2">
+              {[
+                { label: 'Support at Home Gosnells (HQ)', href: '/locations/gosnells' },
+                { label: 'Support at Home Harrisdale', href: '/locations/harrisdale' },
+                { label: 'Home Nursing Canning Vale', href: '/locations/canning-vale' },
+                { label: 'Registered Nurse Piara Waters', href: '/locations/piara-waters' },
+                { label: 'Support at Home Southern River', href: '/locations/southern-river' },
+                { label: 'Aged Care Nursing Armadale', href: '/locations/armadale' },
+                { label: 'Home Nursing Byford', href: '/locations/byford' },
+                { label: 'North of the River Perth', href: '/home-care-north-of-the-river' },
+                { label: 'All 52+ Perth Suburbs', href: '/locations' },
+              ].map((loc) => (
+                <Link
+                  key={loc.href}
+                  href={loc.href}
+                  className="px-3.5 py-2 rounded-full bg-white border border-border text-xs font-semibold text-navy hover:border-teal-accent hover:text-teal-text transition-colors"
+                >
+                  {loc.label}
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
 
       <ServiceAreas />
 

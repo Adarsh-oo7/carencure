@@ -2,7 +2,7 @@
 
 import { useRef, useState } from 'react'
 import { Send, CheckCircle } from 'lucide-react'
-import { requireAcceptedEnquiry } from '@/lib/confirmed-enquiry'
+import { submitEnquiry } from '@/lib/confirmed-enquiry'
 
 const GUIDE_URL = 'https://carencure.com.au/support-at-home-guide'
 
@@ -39,28 +39,23 @@ export function GuideLeadForm() {
     sending.current = true
     setLoading(true)
     try {
-      const response = await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
-          _subject: `📘 Guide Lead: ${name || 'Family'} (${suburb || 'Perth'}) — callback: ${callback}`,
-          _template: 'table',
-          _captcha: 'false',
-          _autoresponse: `Hi ${name || 'there'}, thank you for requesting the Care N Cure Support at Home family guide. You can read and bookmark it any time here: ${GUIDE_URL} — If you would like to talk it through with a Registered Nurse, call 1300 919 663 (Mon–Fri 9am–6pm AWST). Care N Cure Nursing Care Services, 2232B Albany Hwy, Gosnells WA 6110.`,
-          'Full Name': name,
-          email,
-          'Phone Number': phone || 'Not provided',
-          Suburb: suburb || 'Not provided',
-          Situation: situation || 'Not specified',
-          'Wants RN callback': callback,
-          Source: 'Support at Home Guide page',
-          'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
-        }),
+      await submitEnquiry({
+        _subject: `📘 Guide Lead: ${name || 'Family'} (${suburb || 'Perth'}) — callback: ${callback}`,
+        _template: 'table',
+        _captcha: 'false',
+        _autoresponse: `Hi ${name || 'there'}, thank you for requesting the Care N Cure Support at Home family guide. You can read and bookmark it any time here: ${GUIDE_URL} — If you would like to talk it through with a Registered Nurse, call 1300 919 663 (Mon–Fri 9am–6pm AWST). Care N Cure Nursing Care Services, 2232B Albany Hwy, Gosnells WA 6110.`,
+        'Full Name': name,
+        email,
+        'Phone Number': phone || 'Not provided',
+        Suburb: suburb || 'Not provided',
+        Situation: situation || 'Not specified',
+        'Wants RN callback': callback,
+        Source: 'Support at Home Guide page',
+        'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
       })
-      await requireAcceptedEnquiry(response)
       setSubmitted(true)
     } catch {
-      setError('We couldn’t confirm your request. Please try again, or read the guide online.')
+      setError('We couldn’t confirm your request right now. Please call 1300 919 663 or read the guide online.')
     } finally {
       sending.current = false
       setLoading(false)

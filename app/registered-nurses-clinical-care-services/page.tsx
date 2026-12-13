@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { Activity, ShieldCheck, HeartPulse, UserCheck, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -207,12 +206,6 @@ export default function ClinicalCareServices() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        defaultNeed="Clinical Nursing"
-        heading="Book a Registered Nurse Home Visit in Perth"
-        subheading="Speak directly with an AHPRA Registered Nurse about Support at Home (0% clinical co-pay), Plan-Managed NDIS, or private nursing from $110/hr."
-      />
 
       <CTASection
         title="Arrange clinical home care visits with a Registered Nurse."

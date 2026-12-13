@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { ShieldCheck, HeartPulse, CheckCircle2, UserCheck, Stethoscope, FileText, Phone, Award, ArrowRight } from 'lucide-react'
 import { NDIS_STATUS_LINE } from '@/lib/registration'
 import { getFundedPagesByHub } from '@/lib/funded-pages'
@@ -229,12 +228,6 @@ export default function NdisNursingPage() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        defaultNeed="NDIS Clinical Nursing"
-        heading="Request Plan-Managed or Self-Managed NDIS Nursing"
-        subheading="Ask a nurse about home-visit availability, fees and the next step for your funding arrangement."
-      />
 
       <CTASection />
     </>

@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import * as z from 'zod'
+import { submitEnquiry } from '@/lib/confirmed-enquiry'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import {
@@ -35,6 +36,8 @@ type ConsultationFormValues = z.infer<typeof consultationSchema>
 
 export function ConsultationForm() {
   const [submitted, setSubmitted] = useState(false)
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState('')
 
   const form = useForm<ConsultationFormValues>({
     resolver: zodResolver(consultationSchema),
@@ -49,34 +52,30 @@ export function ConsultationForm() {
   })
 
   async function onSubmit(data: ConsultationFormValues) {
+    setError('')
+    setLoading(true)
     try {
-      await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json',
-        },
-        body: JSON.stringify({
-          _subject: `🚨 New Free Consultation Request: ${data.fullName}`,
-          _template: 'table',
-          _captcha: 'false',
-          _cc: 'hello@carencure.com.au',
-          'Form Type': 'Free In-Home Consultation',
-          'Full Name': data.fullName,
-          'Email': data.email,
-          'Phone': data.phone,
-          'Client Age': data.age,
-          'Service Needed': data.serviceType,
-          'Message / Situation': data.message || 'None provided',
-          'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
-        }),
+      await submitEnquiry({
+        _subject: `🚨 New Free Consultation Request: ${data.fullName}`,
+        _template: 'table',
+        _captcha: 'false',
+        _cc: 'hello@carencure.com.au',
+        'Form Type': 'Free In-Home Consultation',
+        'Full Name': data.fullName,
+        'Email': data.email,
+        'Phone': data.phone,
+        'Client Age': data.age,
+        'Service Needed': data.serviceType,
+        'Message / Situation': data.message || 'None provided',
+        'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
       })
-    } catch (error) {
-      console.warn('Consultation submission notice:', error)
+      setSubmitted(true)
+      form.reset()
+    } catch {
+      setError('We could not confirm your booking right now. Please call 1300 919 663 or email hello@carencure.com.au.')
+    } finally {
+      setLoading(false)
     }
-    setSubmitted(true)
-    form.reset()
-    setTimeout(() => setSubmitted(false), 5000)
   }
 
   return (
@@ -189,8 +188,9 @@ export function ConsultationForm() {
         )}
       />
 
-      <Button type="submit" className="w-full">
-        Book Consultation
+      {error && <p role="alert" className="text-sm text-red-700">{error}</p>}
+      <Button type="submit" disabled={loading} className="w-full">
+        {loading ? 'Sending…' : 'Book Consultation'}
       </Button>
     </form>
   )

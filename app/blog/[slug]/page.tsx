@@ -6,7 +6,7 @@ import { getBlogPost, getAllBlogPosts } from '@/lib/blog-data'
 import { Button } from '@/components/ui/button'
 import { Calendar, User, Clock, Tag, ArrowLeft, ArrowRight } from 'lucide-react'
 import { BreadcrumbSchema } from '@/components/schema'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 
 // Pre-build all blog post pages at build time (SSG)
 export function generateStaticParams() {
@@ -322,11 +322,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
       </section>
 
-      <QuickCallbackStrip
-        defaultNeed={post.category === 'Post-Hospital Care' ? 'Post-Hospital Discharge Care' : 'In-Home Nursing / Assessment'}
-        heading="Need a Registered Nurse in Perth Today?"
-        subheading="Skip agency waitlists. Request a free 15-minute RN callback to confirm rates ($110/hr, $0 travel within 50km) and 24–48h start."
-      />
+      <TrustCredibilityStrip />
 
       {/* Back to blog */}
       <section className="py-10 bg-surface border-t border-border">

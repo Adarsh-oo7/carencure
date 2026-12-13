@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { Pill, ShieldCheck, Heart, FileSpreadsheet, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -201,12 +200,6 @@ export default function MedicationManagement() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        defaultNeed="Medication / Catheter Care"
-        heading="Need Medication Management or Injections at Home?"
-        subheading="Speak directly with an AHPRA Registered Nurse about Support at Home (0% clinical co-pay), NDIS or private medication oversight in Perth."
-      />
 
       <CTASection
         title="Concerned about complex new medication schedules?"

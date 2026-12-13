@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import * as z from 'zod'
+import { submitEnquiry } from '@/lib/confirmed-enquiry'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import {
@@ -30,6 +31,8 @@ type ReferralFormValues = z.infer<typeof referralSchema>
 
 export function ReferralForm() {
   const [submitted, setSubmitted] = useState(false)
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState('')
 
   const form = useForm<ReferralFormValues>({
     resolver: zodResolver(referralSchema),
@@ -46,36 +49,32 @@ export function ReferralForm() {
   })
 
   async function onSubmit(data: ReferralFormValues) {
+    setError('')
+    setLoading(true)
     try {
-      await fetch('https://formsubmit.co/ajax/a9d6b96eba2c033545f0f8f196ac6e70', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json',
-        },
-        body: JSON.stringify({
-          _subject: `🚨 New Hospital Referral: ${data.patientName} (${data.referrerName} - ${data.relationship})`,
-          _template: 'table',
-          _captcha: 'false',
-          _cc: 'hello@carencure.com.au',
-          'Form Type': 'Hospital / Healthcare Provider Referral',
-          'Referrer Name': data.referrerName,
-          'Referrer Email': data.referrerEmail,
-          'Referrer Phone': data.referrerPhone,
-          'Referrer Role / Relationship': data.relationship,
-          'Patient Name': data.patientName,
-          'Patient Email': data.patientEmail,
-          'Patient Phone': data.patientPhone,
-          'Clinical Notes / Message': data.message || 'None provided',
-          'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
-        }),
+      await submitEnquiry({
+        _subject: `🚨 New Hospital Referral: ${data.patientName} (${data.referrerName} - ${data.relationship})`,
+        _template: 'table',
+        _captcha: 'false',
+        _cc: 'hello@carencure.com.au',
+        'Form Type': 'Hospital / Healthcare Provider Referral',
+        'Referrer Name': data.referrerName,
+        'Referrer Email': data.referrerEmail,
+        'Referrer Phone': data.referrerPhone,
+        'Referrer Role / Relationship': data.relationship,
+        'Patient Name': data.patientName,
+        'Patient Email': data.patientEmail,
+        'Patient Phone': data.patientPhone,
+        'Clinical Notes / Message': data.message || 'None provided',
+        'Submitted At': new Date().toLocaleString('en-AU', { timeZone: 'Australia/Perth' }),
       })
-    } catch (error) {
-      console.warn('Referral submission notice:', error)
+      setSubmitted(true)
+      form.reset()
+    } catch {
+      setError('We could not confirm your referral right now. Please call 1300 919 663 or email hello@carencure.com.au.')
+    } finally {
+      setLoading(false)
     }
-    setSubmitted(true)
-    form.reset()
-    setTimeout(() => setSubmitted(false), 5000)
   }
 
   return (
@@ -216,8 +215,9 @@ export function ReferralForm() {
           )}
         />
 
-        <Button type="submit" className="w-full">
-          Submit Referral
+        {error && <p role="alert" className="text-sm text-red-700">{error}</p>}
+        <Button type="submit" disabled={loading} className="w-full">
+          {loading ? 'Submitting…' : 'Submit Referral'}
         </Button>
       </form>
     </Form>

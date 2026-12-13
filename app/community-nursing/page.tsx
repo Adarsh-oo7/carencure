@@ -6,7 +6,6 @@ import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import {
   Stethoscope,
   ShieldCheck,
@@ -291,12 +290,6 @@ export default function CommunityNursingPage() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        defaultNeed="Clinical Nursing"
-        heading="Request Clinical Nursing at Home in Perth"
-        subheading="Speak directly with an AHPRA Registered Nurse about Support at Home, Plan-Managed NDIS, or private clinical visits from $110/hr."
-      />
 
       <CTASection
         title="Need community nursing support at home?"

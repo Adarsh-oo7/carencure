@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { ClipboardCheck, Heart, Shield, RefreshCw, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -218,12 +217,6 @@ export default function PostHospitalCare() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        defaultNeed="Post-Hospital Recovery"
-        heading="Plan Post-Hospital Nursing Care Before Discharge"
-        subheading="Speak directly with a Registered Nurse coordinator for 24–48h Perth home recovery via Support at Home, NDIS, or private care."
-      />
 
       <CTASection
         title="Discharged soon? Plan ahead today."

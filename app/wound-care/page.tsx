@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { Bandage, ShieldAlert, Award, Stethoscope, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -271,12 +270,6 @@ export default function WoundCare() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        defaultNeed="Wound Care / Stitch Removal"
-        heading="Book In-Home Wound Care Without the Clinic Queue"
-        subheading="Speak directly with an AHPRA Registered Nurse about surgical dressings, stitch/staple removal, or chronic ulcers — from $110/hr ($0 travel within 50km)."
-      />
 
       <CTASection
         title="Need a wound dressing change? Avoid long hospital queues."

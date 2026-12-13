@@ -5,7 +5,6 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
-import { QuickCallbackStrip } from '@/components/sections/quick-callback-strip'
 import { HeartHandshake, ShieldCheck, Home, Car, CheckCircle, ArrowRight } from 'lucide-react'
 import { getFundedPagesByHub } from '@/lib/funded-pages'
 
@@ -351,12 +350,6 @@ export default function SupportAtHome() {
       </section>
 
       <TrustCredibilityStrip />
-
-      <QuickCallbackStrip
-        defaultNeed="Aged Care / Support at Home"
-        heading="Ask an RN About Support at Home Clinical Nursing"
-        subheading="Ask about private visit availability and what your registered provider would need to confirm for approved nursing."
-      />
 
       <CTASection
         title="Start with a free in-home consultation."
