@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { PageHeader } from '@/components/page-header'
 import { SuburbCard } from '@/components/suburb-card'
 import { CTASection } from '@/components/sections/cta'
-import { LocalBusinessSchema } from '@/components/schema'
+import { LocalBusinessSchema, FAQPageSchema } from '@/components/schema'
 import { Building2, Stethoscope, Landmark, HeartHandshake } from 'lucide-react'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 
@@ -93,10 +93,34 @@ const hospitalPartners = [
   { name: 'Rockingham General Hospital', location: 'Rockingham', icon: HeartHandshake, desc: 'Home visits and wound care for discharged southern corridor patients.' },
 ]
 
+const locationFaqs = [
+  {
+    question: 'Do you charge extra travel fees across Perth suburbs?',
+    answer:
+      'No. From our practice headquarters at 2232B Albany Hwy, Gosnells WA 6110, we provide $0 travel surcharge visits within a 50km metropolitan Perth radius — including Harrisdale, Piara Waters, Canning Vale, Southern River, Armadale, Byford, Fremantle, South Perth, Subiaco, Nedlands, and Joondalup.',
+  },
+  {
+    question: 'How fast can a Registered Nurse visit my Perth home?',
+    answer:
+      'In our priority South-East Gosnells corridor (Gosnells, Thornlie, Harrisdale, Canning Vale, Piara Waters, Southern River, Armadale, and Byford), urgent same-day or next-day assessments are frequently available. Across wider Perth Metro, initial RN assessments and care typically begin within 24 to 48 hours.',
+  },
+  {
+    question: 'Can I use Support at Home or Plan-Managed NDIS in any of these suburbs?',
+    answer:
+      'Yes. For Support at Home, Care N Cure delivers Registered Nurse care as an associated provider through your registered aged care provider (both Partner/Provider-Managed and Self-Managed options like Trilogy Care) with 0% participant co-payment on clinical nursing. Plan-Managed and Self-Managed NDIS participants across Perth receive direct NDIS-compliant Plan Manager invoicing with $0 out-of-pocket gap fees.',
+  },
+  {
+    question: 'Do you service regional WA towns like Bunbury, Busselton, Albany and Geraldton?',
+    answer:
+      'We maintain dedicated regional enquiry pages for Bunbury, Busselton, Albany, and Geraldton to help families plan hospital discharge transitions and check nurse scheduling availability. Call 1300 919 663 to confirm regional coverage dates before booking.',
+  },
+]
+
 export default function LocationsPage() {
   return (
     <>
       <LocalBusinessSchema />
+      <FAQPageSchema faqs={locationFaqs} />
 
       <PageHeader
         title="Aged Care & Home Nursing Across Perth"
@@ -303,7 +327,7 @@ export default function LocationsPage() {
                       </div>
                       <div>
                         <h4 className="text-navy font-bold text-sm">{hospital.name}</h4>
-                        <p className="text-xs font-semibold" style={{ color: 'var(--teal-accent)' }}>{hospital.location}</p>
+                        <p className="text-xs font-semibold text-teal-text">{hospital.location}</p>
                         <p className="text-body text-xs mt-2 leading-relaxed">{hospital.desc}</p>
                       </div>
                     </div>
@@ -312,6 +336,50 @@ export default function LocationsPage() {
               </div>
             </div>
 
+          </div>
+        </div>
+      </section>
+
+      {/* Perth Home Nursing Eligibility, Travel Fees & Local FAQs */}
+      <section className="section-py bg-surface border-t border-border">
+        <div className="section-container max-w-5xl space-y-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-6 space-y-4">
+              <p className="section-label">50km Zero-Travel Zone · Perth WA</p>
+              <h2 className="text-navy text-2xl sm:text-3xl font-bold">
+                How In-Home Nursing &amp; Funded Care Work Across Perth Suburbs
+              </h2>
+              <p className="text-body text-sm leading-relaxed">
+                Every suburb in our metropolitan network receives one named AHPRA Registered Nurse Coordinator rather than rotating agency casuals. Whether your loved one lives 10 minutes from our Gosnells hub in <Link href="/locations/harrisdale" className="text-teal-text font-semibold underline">Harrisdale</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold underline">Canning Vale</Link>, <Link href="/locations/piara-waters" className="text-teal-text font-semibold underline">Piara Waters</Link>, or <Link href="/locations/southern-river" className="text-teal-text font-semibold underline">Southern River</Link>, or coastal in Fremantle, Cottesloe, and Joondalup, clinical quality and hourly rates remain identical with <strong>$0 travel surcharge</strong> within 50km.
+              </p>
+              <div className="flex flex-wrap gap-2 pt-1">
+                {[
+                  { label: 'Support at Home Perth', href: '/support-at-home' },
+                  { label: 'Plan & Partner-Managed SaH', href: '/support-at-home/plan-managed' },
+                  { label: 'Plan-Managed NDIS Nursing', href: '/ndis-nursing/plan-managed' },
+                  { label: 'Wound Care at Home', href: '/wound-care' },
+                  { label: 'Medication Management', href: '/medication-management' },
+                  { label: 'Post-Hospital Care', href: '/post-hospital-care' },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="px-3 py-1.5 rounded-lg bg-white border border-border text-xs font-semibold text-navy hover:border-teal-accent hover:text-teal-text transition-colors"
+                  >
+                    {item.label} →
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            <div className="lg:col-span-6 space-y-3">
+              {locationFaqs.map((faq) => (
+                <div key={faq.question} className="bg-white p-5 rounded-2xl border border-border">
+                  <h3 className="text-navy font-bold text-sm sm:text-base mb-1.5">{faq.question}</h3>
+                  <p className="text-body text-xs sm:text-sm leading-relaxed">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

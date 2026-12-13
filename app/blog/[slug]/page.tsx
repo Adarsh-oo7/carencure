@@ -173,14 +173,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       </section>
 
       {/* Featured image */}
-      <div className="relative h-64 sm:h-80 max-w-4xl mx-auto">
-        <Image
-          src={post.image}
-          alt={post.title}
-          fill
-          className="object-cover"
-          priority
-        />
+      <div className="section-container max-w-4xl -mt-6 mb-2">
+        <div className="relative h-56 sm:h-80 rounded-2xl overflow-hidden shadow-lg border border-border">
+          <Image
+            src={post.image}
+            alt={post.title}
+            fill
+            className="object-cover"
+            priority
+          />
+        </div>
       </div>
 
       {/* Article Body */}
@@ -298,11 +300,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <h4 className="text-navy font-bold mb-4">Our Services</h4>
                   <ul className="space-y-2">
                     {[
+                      { label: 'Support at Home Nursing', href: '/support-at-home' },
+                      { label: 'Plan & Partner-Managed SaH', href: '/support-at-home/plan-managed' },
+                      { label: 'Plan-Managed NDIS Nursing', href: '/ndis-nursing/plan-managed' },
                       { label: 'Post-Hospital Care', href: '/post-hospital-care' },
                       { label: 'Wound Care & Dressing', href: '/wound-care' },
                       { label: 'Medication Management', href: '/medication-management' },
                       { label: 'Private Nursing', href: '/private-nursing' },
-                      { label: 'Home Care Packages', href: '/homecare-packages' },
+                      { label: 'Aged Care at Home Perth', href: '/aged-care-at-home-perth' },
+                      { label: 'All Perth Suburbs', href: '/locations' },
                     ].map(({ label, href }) => (
                       <li key={href}>
                         <Link

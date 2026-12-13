@@ -32,7 +32,7 @@ export function SuburbCard({ name, href, description, distance }: SuburbCardProp
           {description || `Professional registered nursing services delivered in the comfort of your home in ${name}, WA.`}
         </p>
       </div>
-      <div className="flex items-center gap-1 text-xs font-bold text-teal-accent mt-4 group-hover:gap-2 transition-all">
+      <div className="flex items-center gap-1 text-xs font-bold text-teal-text mt-4 group-hover:gap-2 transition-all">
         View Suburb Care <ArrowRight className="w-3.5 h-3.5" />
       </div>
     </Link>

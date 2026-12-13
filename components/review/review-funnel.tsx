@@ -40,7 +40,7 @@ export function ReviewFunnel({ googleReviewUrl }: ReviewFunnelProps) {
     <div className="space-y-8">
       {/* Primary Card */}
       <div className="card-base p-8 md:p-10 text-center bg-white border border-border shadow-md">
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-teal-accent/10 text-teal-accent border border-teal-accent/20 mb-4">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-teal-subtle text-teal-text border border-teal-border mb-4">
           <Sparkles className="w-3.5 h-3.5" /> Quick Google Review (Takes 30 Seconds)
         </span>
         <h2 className="text-navy text-2xl md:text-3xl font-black mb-3">
@@ -59,7 +59,7 @@ export function ReviewFunnel({ googleReviewUrl }: ReviewFunnelProps) {
               onClick={() => setRating(star)}
               onMouseEnter={() => setHoverRating(star)}
               onMouseLeave={() => setHoverRating(0)}
-              className="p-1 transition-transform hover:scale-110 focus:outline-none"
+              className="min-h-0 p-1 transition-transform hover:scale-110 focus:outline-none"
               aria-label={`Rate ${star} stars`}
             >
               <Star
@@ -134,7 +134,7 @@ export function ReviewFunnel({ googleReviewUrl }: ReviewFunnelProps) {
               <button
                 type="button"
                 onClick={() => handleCopyTip(tip)}
-                className="shrink-0 text-slate-400 hover:text-teal-accent p-1 transition-colors"
+                className="min-h-0 shrink-0 text-slate-500 hover:text-teal-text p-1 transition-colors"
                 title="Copy text to clipboard"
               >
                 {copiedTip === tip ? (

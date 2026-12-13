@@ -23,7 +23,7 @@ export function HeroSection({
 }: HeroProps) {
   return (
     <section
-      className="relative overflow-hidden min-h-0 lg:min-h-[min(620px,calc(100svh-92px))] flex items-center"
+      className="relative overflow-hidden min-h-0 lg:min-h-[min(640px,calc(100svh-96px))] flex items-start lg:items-center"
       style={{ background: '#091E30' }}
       aria-labelledby="hero-heading"
       itemScope
@@ -79,7 +79,7 @@ export function HeroSection({
       />
 
       {/* ── Content Container ── */}
-      <div className="relative section-container w-full pt-6 pb-14 sm:pt-9 sm:pb-16 lg:pt-8 lg:pb-16 z-10">
+      <div className="relative section-container w-full pt-8 pb-14 sm:pt-11 sm:pb-16 lg:pt-12 lg:pb-16 z-10">
         <div className="max-w-[650px] animate-fade-in">
 
           {/* Credential Badge */}
