@@ -259,6 +259,8 @@ export default function HomePage() {
                 { label: 'Support at Home Southern River', href: '/locations/southern-river' },
                 { label: 'Aged Care Nursing Armadale', href: '/locations/armadale' },
                 { label: 'Home Nursing Byford', href: '/locations/byford' },
+                { label: 'Aged Care Fremantle WA', href: '/locations/fremantle' },
+                { label: 'Aged Care at Home Melville', href: '/locations/melville' },
                 { label: 'North of the River Perth', href: '/home-care-north-of-the-river' },
                 { label: 'All 52+ Perth Suburbs', href: '/locations' },
               ].map((loc) => (

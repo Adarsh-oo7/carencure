@@ -5,6 +5,7 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema, BreadcrumbSchema } from '@/components/schema'
 import { FundedCareSection } from '@/components/sections/funded-care-section'
 import { ServiceAreas } from '@/components/sections/service-areas'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import {
   HeartPulse,
   Bandage,
@@ -24,10 +25,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Our Nursing & Aged Care Services | Home Care Perth | Care N Cure',
+    absolute: 'Perth Home Nursing & Aged Care Services | Care N Cure',
   },
   description:
-    'Comprehensive nurse-led home care & aged care in Perth. Private nursing, aged care at home, NDIS nursing, wound care, physiotherapy, dietitian & HCP management. Call 1300 919 663.',
+    'Nurse-led home care & clinical nursing services in Perth ($110–$160/hr, $0 travel within 50km). Support at Home (0% clinical co-pay), Plan-Managed NDIS, wound care, physio & dietitian. Call 1300 919 663.',
   alternates: { canonical: 'https://carencure.com.au/services' },
   openGraph: {
     title: 'Our Nursing & Aged Care Services | Home Care Perth | Care N Cure',
@@ -354,6 +355,8 @@ export default function ServicesPage() {
       <FundedCareSection />
 
       <ServiceAreas />
+
+      <TrustCredibilityStrip />
 
       <CTASection
         title="Not sure which service you need?"
