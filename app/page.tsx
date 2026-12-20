@@ -15,6 +15,7 @@ import { PatientStorySection } from '@/components/sections/patient-story-section
 import { GoogleReviewsSection } from '@/components/sections/google-reviews-section'
 import { FundedCareSection } from '@/components/sections/funded-care-section'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { ContactForm } from '@/components/contact-form'
 
 import { DecisionBlock } from '@/components/sections/decision-block'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
@@ -277,6 +278,59 @@ export default function HomePage() {
       <TrustCredibilityStrip />
 
       <ServiceAreas />
+
+      {/* Direct Homepage Nurse Intake Form (Zero-Friction Conversion) */}
+      <section id="book-nurse" className="section-py bg-white border-t border-border" aria-labelledby="home-intake-heading">
+        <div className="section-container">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start max-w-6xl mx-auto">
+            <div className="lg:col-span-5 space-y-5">
+              <p className="section-label">24–48h Perth Nurse Intake</p>
+              <h2 id="home-intake-heading" className="text-navy text-2xl sm:text-3xl font-extrabold leading-tight">
+                Book a Free Assessment With a Perth Registered Nurse
+              </h2>
+              <p className="text-body text-sm sm:text-base leading-relaxed">
+                Leave your details or call <a href="tel:1300919663" className="text-navy font-bold underline">1300 919 663</a> to speak directly with an AHPRA Registered Nurse Coordinator — no call centres, no GP referral required, and no lock-in contracts.
+              </p>
+              <ul className="space-y-3 text-sm text-navy font-medium pt-1">
+                <li className="flex items-start gap-2.5">
+                  <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                  <span><strong>Transparent Private Rates:</strong> $110–$160/hr weekday RN visits · $0 travel within 50km of Gosnells</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                  <span><strong>Support at Home (0% Co-Pay):</strong> Clinical nursing delivered via registered partner &amp; self-managed providers</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                  <span><strong>Plan-Managed &amp; Self-Managed NDIS:</strong> Direct Plan Manager billing within NDIS Price Limits</span>
+                </li>
+              </ul>
+              <div className="flex flex-wrap gap-2.5 pt-2">
+                <a
+                  href="tel:1300919663"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-sm px-5 py-3 transition-colors"
+                >
+                  Call RN: 1300 919 663
+                </a>
+                <a
+                  href="https://wa.me/61481748516?text=Hi%20Care%20N%20Cure%2C%20I%20would%20like%20to%20book%20a%20free%20in-home%20nursing%20assessment%20in%20Perth."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-sm px-5 py-3 transition-colors"
+                >
+                  WhatsApp an RN
+                </a>
+              </div>
+            </div>
+            <div className="lg:col-span-7">
+              <ContactForm
+                title="Request Your In-Home Nursing Assessment"
+                subtitle="We respond within 2 hours during business hours (Mon–Fri 9am–6pm AWST)."
+              />
+            </div>
+          </div>
+        </div>
+      </section>
 
       <FAQSection
         faqs={homeFaqs}

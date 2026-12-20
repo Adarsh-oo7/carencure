@@ -70,17 +70,31 @@ function sanitizeFunding(funding?: string): string {
 }
 
 export function trackPhoneClick(location: string = 'header') {
+  const loc = sanitizeLocation(location)
   trackEvent('phone_click', {
     event_category: 'conversion',
     event_label: '1300919663',
-    click_location: sanitizeLocation(location),
+    click_location: loc,
+  })
+  trackEvent('generate_lead', {
+    lead_source: 'phone_call',
+    click_location: loc,
+    currency: 'AUD',
+    value: 110,
   })
 }
 
 export function trackWhatsAppClick(location: string = 'unknown') {
+  const loc = sanitizeLocation(location)
   trackEvent('whatsapp_click', {
     event_category: 'conversion',
-    click_location: sanitizeLocation(location),
+    click_location: loc,
+  })
+  trackEvent('generate_lead', {
+    lead_source: 'whatsapp',
+    click_location: loc,
+    currency: 'AUD',
+    value: 110,
   })
 }
 
@@ -104,12 +118,23 @@ export function trackFormSubmit(
   rawFunding?: string
 ) {
   // Only send high-level broad categories, NEVER free-text messages, medical notes, or personal identifiers
+  const cleanService = sanitizeService(rawService)
+  const cleanLocation = sanitizeLocation(rawSuburb)
+  const cleanFunding = sanitizeFunding(rawFunding)
   trackEvent('form_submit', {
     form_name: formName,
-    service_category: sanitizeService(rawService),
-    location: sanitizeLocation(rawSuburb),
-    funding_pathway: sanitizeFunding(rawFunding),
+    service_category: cleanService,
+    location: cleanLocation,
+    funding_pathway: cleanFunding,
     lead_type: rawService?.toLowerCase().includes('aged care') ? 'aged-care-lead' : 'nursing-care-lead',
+  })
+  trackEvent('generate_lead', {
+    lead_source: formName,
+    service_category: cleanService,
+    location: cleanLocation,
+    funding_pathway: cleanFunding,
+    currency: 'AUD',
+    value: 110,
   })
 }
 

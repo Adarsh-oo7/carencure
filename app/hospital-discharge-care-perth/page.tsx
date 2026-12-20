@@ -224,9 +224,33 @@ export default function HospitalDischargeCarePage() {
               <Link href="/referrals/print" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Printable hospital referral slip (PDF) <ArrowRight className="w-3.5 h-3.5" /></Link>
             </div>
           </div>
-          <div className="card-base p-6 md:p-8 bg-white">
-            <h2 className="text-navy font-bold text-xl mb-1">Send a Discharge Referral</h2>
-            <p className="text-body text-sm mb-6">For families and health professionals. Acknowledged within 24 hours.</p>
+          <div className="card-base p-6 md:p-8 bg-white space-y-5">
+            <div className="p-4 rounded-2xl bg-navy text-white space-y-2.5">
+              <p className="text-xs font-bold uppercase tracking-wider text-teal-accent">Families Discharging Today? Skip the Long Form</p>
+              <p className="text-xs text-white/85 leading-relaxed">
+                Hospital planners &amp; GPs can use the clinical referral form below. Families returning home can call or WhatsApp an RN directly for 24–48h intake:
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <a href="tel:1300919663" className="inline-flex items-center gap-1.5 rounded-xl bg-teal-accent px-4 py-2 text-xs font-extrabold text-navy">
+                  Call 1300 919 663
+                </a>
+                <a
+                  href="https://wa.me/61481748516?text=Hi%20Care%20N%20Cure%2C%20my%20loved%20one%20is%20discharging%20from%20hospital%20in%20Perth%20and%20needs%20home%20nursing."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#25D366] px-4 py-2 text-xs font-bold text-white"
+                >
+                  WhatsApp RN
+                </a>
+                <Link href="/contact" className="inline-flex items-center gap-1.5 rounded-xl border border-white/25 px-3.5 py-2 text-xs font-semibold text-white">
+                  Quick Family Enquiry →
+                </Link>
+              </div>
+            </div>
+            <div>
+              <h2 className="text-navy font-bold text-xl mb-1">Send a Discharge Referral</h2>
+              <p className="text-body text-sm">For families and health professionals. Acknowledged within 24 hours.</p>
+            </div>
             <ReferralForm />
           </div>
         </div>

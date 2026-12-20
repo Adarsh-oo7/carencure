@@ -4,14 +4,15 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { Smile, ShieldCheck, Heart, Sparkles, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Companion Care Perth | Nurse-Led In-Home Companionship | Care N Cure',
+    absolute: 'Companion Care & Elderly Support Perth | ★5.0 · RN Team',
   },
   description:
-    'Perth\'s nurse-supervised companion care service. Social engagement, wellbeing checks & meal support for seniors at home. Registered Nurse oversight on every visit. Serving Perth metro. Call 1300 919 663.',
+    'Nurse-supervised companion care in Perth ($0 travel within 50km). Social support, wellbeing checks, medication reminders & family updates under Support at Home or private care. Call 1300 919 663.',
   keywords: [
     'companion care perth',
     'elderly companion care perth',
@@ -150,7 +151,7 @@ export default function CompanionCare() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-teal-accent font-bold">•</span>
-                    <span><strong>Clinical clinical support:</strong> We notice early signs of urinary tract infections, cognitive changes, or medication slips.</span>
+                    <span><strong>Clinical oversight:</strong> We notice early signs of urinary tract infections, cognitive changes, or medication slips.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-teal-accent font-bold">•</span>
@@ -199,6 +200,8 @@ export default function CompanionCare() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               { label: 'Support at Home', href: '/support-at-home' },
+              { label: 'Plan & Partner-Managed SaH', href: '/support-at-home/plan-managed' },
+              { label: 'Aged Care Agency Perth', href: '/aged-care-at-home-perth' },
               { label: 'Mobility Support', href: '/mobility-support' },
               { label: 'Private Nursing', href: '/private-nursing' },
               { label: 'Home Care Packages', href: '/homecare-packages' },
@@ -215,6 +218,8 @@ export default function CompanionCare() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
 
       <CTASection
         title="Looking for reliable, nurse-led companionship for a parent?"

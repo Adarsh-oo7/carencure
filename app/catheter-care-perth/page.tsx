@@ -5,6 +5,7 @@ import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { NDIS_STATUS_LINE } from '@/lib/registration'
 import { ShieldCheck, CheckCircle2, Stethoscope, Activity, ClipboardCheck } from 'lucide-react'
 
@@ -194,6 +195,8 @@ export default function CatheterCarePerthPage() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
 
       <CTASection
         title="Discreet catheter care in the comfort of home"

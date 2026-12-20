@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button'
 import { Calendar, User, Clock, Tag, ArrowLeft, ArrowRight } from 'lucide-react'
 import { BreadcrumbSchema } from '@/components/schema'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { ContactForm } from '@/components/contact-form'
 
 // Pre-build all blog post pages at build time (SSG)
 export function generateStaticParams() {
@@ -273,26 +274,34 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {/* Sidebar */}
             <aside className="lg:col-span-4">
               <div className="lg:sticky lg:top-28 space-y-6">
-                {/* CTA Card */}
-                <div className="card-base p-6 border-2 border-teal-accent/30">
-                  <h3 className="text-navy font-bold text-lg mb-2">Need nursing care at home?</h3>
-                  <p className="text-body text-sm mb-4 leading-relaxed">
-                    Care N Cure provides in-home nursing services across Perth. Speak directly with a
-                    registered nurse today.
-                  </p>
-                  <Link
-                    href="/contact"
-                    className="w-full text-center flex items-center justify-center gap-2 bg-navy hover:bg-navy-light text-white font-bold text-sm py-3 px-4 rounded-xl shadow-sm transition-colors"
-                  >
-                    Book a free consultation
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
-                  <a
-                    href="tel:1300919663"
-                    className="mt-2.5 w-full flex items-center justify-center gap-2 bg-teal-accent hover:bg-teal-dark text-navy font-extrabold text-sm py-3 px-4 rounded-xl transition-colors"
-                  >
-                    Call RN: 1300 919 663
-                  </a>
+                {/* CTA Card + Direct Enquiry Form */}
+                <div className="card-base p-6 border-2 border-teal-accent/30 space-y-4">
+                  <div>
+                    <h3 className="text-navy font-bold text-lg mb-1">Need a Perth Nurse at Home?</h3>
+                    <p className="text-body text-xs leading-relaxed">
+                      $110–$160/hr ($0 travel within 50km) · Support at Home 0% clinical co-pay · 24–48h start.
+                    </p>
+                  </div>
+                  <div className="grid grid-cols-2 gap-2">
+                    <a
+                      href="tel:1300919663"
+                      className="flex items-center justify-center gap-1.5 bg-teal-accent hover:bg-teal-dark text-navy font-extrabold text-xs py-2.5 px-3 rounded-xl transition-colors"
+                    >
+                      Call 1300 919 663
+                    </a>
+                    <a
+                      href="https://wa.me/61481748516?text=Hi%20Care%20N%20Cure%2C%20I%20was%20reading%20your%20nursing%20guide%20and%20would%20like%20to%20enquire."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs py-2.5 px-3 rounded-xl transition-colors"
+                    >
+                      WhatsApp RN
+                    </a>
+                  </div>
+                  <ContactForm
+                    title="Request an RN Assessment"
+                    subtitle="Leave your phone number for a 2-hour nurse callback."
+                  />
                 </div>
 
                 {/* Related services */}
