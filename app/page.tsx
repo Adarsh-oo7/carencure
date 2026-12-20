@@ -327,7 +327,7 @@ export default function HomePage() {
             <div className="lg:col-span-7">
               <ContactForm
                 title="Request Your In-Home Nursing Assessment"
-                subtitle="We respond within 2 hours during business hours (Mon–Fri 9am–6pm AWST)."
+                subtitle="Call any time, 24/7, for phone enquiries and nursing support. In-home visits are by arrangement."
               />
             </div>
           </div>

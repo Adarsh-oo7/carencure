@@ -200,12 +200,12 @@ export default function ContactPage() {
                 <div className="p-4 bg-surface rounded-xl border border-border flex items-start gap-3">
                   <Clock className="w-5 h-5 text-teal-accent shrink-0 mt-0.5" />
                   <div className="text-xs text-body space-y-1">
-                    <p className="font-bold text-navy text-sm">Operating & Care Availability Hours</p>
+                    <p className="font-bold text-navy text-sm">Phone and visit availability</p>
                     <p>
-                      <strong>Phone Intake & Family Enquiries:</strong> Monday – Friday: 9:00 am – 6:00 pm (WST)
+                      <strong>Phone enquiries and nursing support:</strong> Available 24/7.
                     </p>
                     <p>
-                      <strong>In-Home Clinical Nursing Visits:</strong> Scheduled 7 Days a week, including weekends and urgent post-hospital discharge support.
+                      <strong>In-home nursing visits:</strong> By arrangement, including weekends. Please call ahead; the Gosnells office does not accept walk-ins.
                     </p>
                   </div>
                 </div>

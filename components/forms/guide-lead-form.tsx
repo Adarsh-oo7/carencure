@@ -43,7 +43,7 @@ export function GuideLeadForm() {
         _subject: `📘 Guide Lead: ${name || 'Family'} (${suburb || 'Perth'}) — callback: ${callback}`,
         _template: 'table',
         _captcha: 'false',
-        _autoresponse: `Hi ${name || 'there'}, thank you for requesting the Care N Cure Support at Home family guide. You can read and bookmark it any time here: ${GUIDE_URL} — If you would like to talk it through with a Registered Nurse, call 1300 919 663 (Mon–Fri 9am–6pm AWST). Care N Cure Nursing Care Services, 2232B Albany Hwy, Gosnells WA 6110.`,
+        _autoresponse: `Hi ${name || 'there'}, thank you for requesting the Care N Cure Support at Home family guide. You can read and bookmark it any time here: ${GUIDE_URL} — If you would like to talk it through with a Registered Nurse, call 1300 919 663 (24/7 phone enquiries and nursing support; visits by arrangement). Care N Cure Nursing Care Services, 2232B Albany Hwy, Gosnells WA 6110.`,
         'Full Name': name,
         email,
         'Phone Number': phone || 'Not provided',

@@ -120,7 +120,7 @@ export function ContactForm({
         </div>
         <h3 className="text-navy font-bold text-xl">Thank you — we&apos;ll be in touch soon</h3>
         <p className="text-body text-sm max-w-md">
-          Your enquiry has been logged directly with our Perth Registered Nurse intake team. We aim to respond within 2 hours during business hours.
+          Thank you for your enquiry. For phone enquiries and nursing support, call 1300 919 663 any time. In-home visits are by arrangement.
         </p>
 
         <div className="w-full flex flex-col sm:flex-row gap-3 mt-3">

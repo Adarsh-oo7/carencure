@@ -402,7 +402,7 @@ export default function ElderlyPrivateNursing() {
 
                 {/* Direct Help Callout */}
                 <div className="card-base p-6 border border-border bg-surface text-center space-y-3">
-                  <p className="text-navy font-bold text-sm">Need immediate clinical guidance?</p>
+                  <p className="text-navy font-bold text-sm">Need to discuss nursing support?</p>
                   <a
                     href="tel:1300919663"
                     className="inline-flex items-center justify-center gap-2 w-full py-3 px-4 bg-navy text-white rounded-xl font-bold hover:bg-navy/90 transition-colors text-sm"
@@ -411,7 +411,7 @@ export default function ElderlyPrivateNursing() {
                     <span>Call Nurse Jinu: 1300 919 663</span>
                   </a>
                   <p className="text-slate-500 text-xs">
-                    Monday to Friday 9:00am – 6:00pm · Urgent inquiries prioritized
+                    24/7 phone enquiries and nursing support. In-home visits are by arrangement.
                   </p>
                 </div>
               </div>

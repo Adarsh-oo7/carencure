@@ -213,7 +213,7 @@ export default function NdisNursingPage() {
                   <span className="px-3 py-1 bg-teal-subtle text-teal-text text-xs font-bold rounded-full uppercase tracking-wider">Plan & Self-Managed</span>
                   <h3 className="text-navy text-xl font-bold">Request NDIS Nursing Care</h3>
                   <p className="text-body text-sm">
-                    Speak with an AHPRA Registered Nurse about your NDIS care requirements. We respond within 2 hours during business hours.
+                    Call 24/7 to discuss nursing support and in-home visits by arrangement.
                   </p>
                 </div>
                 <ContactForm defaultService="NDIS Nursing Care" />

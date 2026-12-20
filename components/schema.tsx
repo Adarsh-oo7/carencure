@@ -16,6 +16,20 @@ const ADDRESS = {
   addressCountry: 'AU',
 }
 
+const PHONE_SUPPORT_CONTACT = {
+  '@type': 'ContactPoint',
+  '@id': `${SITE_URL}/#phone-support`,
+  contactType: 'Phone enquiries and nursing support',
+  telephone: PHONE_SCHEMA,
+  description: 'Available 24/7. In-home nursing visits are by arrangement. The Gosnells office does not accept walk-ins.',
+  hoursAvailable: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+    opens: '00:00',
+    closes: '23:59',
+  },
+}
+
 const AREA_SERVED = [
   'Perth', 'Nedlands', 'Subiaco', 'Cottesloe', 'Claremont',
   'Mount Lawley', 'Inglewood', 'Gosnells', 'Armadale',
@@ -70,22 +84,7 @@ export function MedicalBusinessSchema() {
         priceRange: '$$',
         currenciesAccepted: 'AUD',
         paymentAccepted: 'Cash, Credit Card, Home Care Package, NDIS, DVA',
-        openingHoursSpecification: [
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-            opens: '09:00',
-            closes: '18:00',
-            description: 'Intake and Phone Support Hours: Mon-Fri 9:00am - 6:00pm. In-home nursing visits scheduled 7 days.',
-          },
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Saturday', 'Sunday'],
-            opens: '09:00',
-            closes: '17:00',
-            description: 'Scheduled clinical shifts & urgent post-hospital nursing visits.',
-          },
-        ],
+        contactPoint: PHONE_SUPPORT_CONTACT,
         areaServed: {
           '@type': 'GeoCircle',
           geoMidpoint: {
@@ -398,22 +397,7 @@ export function LocalBusinessSchema() {
       name: area,
       containedInPlace: { '@type': 'State', name: 'Western Australia' },
     })),
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-        opens: '09:00',
-        closes: '18:00',
-        description: 'Office & Intake Hours',
-      },
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Saturday', 'Sunday'],
-        opens: '09:00',
-        closes: '17:00',
-        description: 'Scheduled Clinical Care',
-      },
-    ],
+    contactPoint: PHONE_SUPPORT_CONTACT,
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '5.0',

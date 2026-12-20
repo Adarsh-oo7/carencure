@@ -182,8 +182,8 @@ export function Footer() {
               <div className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: 'var(--teal-accent)' }} />
                 <div className="text-white/70 text-xs">
-                  <div className="font-semibold text-white/90">Phone & Intake: Mon–Fri 9am–6pm</div>
-                  <div className="text-white/50 mt-0.5">Nursing Visits: 7 Days / Scheduled Shifts</div>
+                  <div className="font-semibold text-white/90">24/7 phone enquiries and nursing support</div>
+                  <div className="text-white/50 mt-0.5">In-home visits by arrangement. No walk-ins.</div>
                 </div>
               </div>
               <div className="flex flex-col gap-3 mt-4 pt-4 border-t border-white/10">
