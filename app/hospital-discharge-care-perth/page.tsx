@@ -4,11 +4,12 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ReferralForm } from '@/components/forms/referral-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { Phone, Hospital, ClipboardCheck, Pill, Bandage, Activity, ArrowRight, CheckCircle, MapPin } from 'lucide-react'
 
-const PAGE_TITLE = 'Hospital Discharge Nursing Perth | Nurse at Home After Hospital | Care N Cure'
+const PAGE_TITLE = 'Hospital Discharge Nurse Perth | ★5.0 · 24–48h Care'
 const PAGE_DESC =
-  'Leaving Fiona Stanley, Armadale, Royal Perth, Bentley or SJOG? A Registered Nurse at home within 24–48 hours: wound care, medication checks & IV support. Call 1300 919 663.'
+  'Discharged from Fiona Stanley, Armadale, Royal Perth or SCGH? Dedicated Registered Nurse at home within 24–48h ($0 travel): wound care, medication checks & post-op support. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -216,6 +217,8 @@ export default function HospitalDischargeCarePage() {
               <Link href="/post-hospital-care" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Post-hospital recovery care <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/wound-care" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Wound care at home <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/medication-management" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Medication management <ArrowRight className="w-3.5 h-3.5" /></Link>
+              <Link href="/support-at-home/plan-managed" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Support at Home nursing <ArrowRight className="w-3.5 h-3.5" /></Link>
+              <Link href="/ndis-nursing/plan-managed" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Plan-Managed NDIS <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/your-dedicated-nurse#private-care-planning" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Private care planning and coordination <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/referrals" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Clinician referral info <ArrowRight className="w-3.5 h-3.5" /></Link>
               <Link href="/referrals/print" className="inline-flex items-center gap-1 text-teal-text font-semibold hover:underline">Printable hospital referral slip (PDF) <ArrowRight className="w-3.5 h-3.5" /></Link>
@@ -247,6 +250,8 @@ export default function HospitalDischargeCarePage() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
 
       <CTASection />
     </>

@@ -21,10 +21,10 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Nursing & Aged Care Perth | Care N Cure',
+    absolute: 'Home Nursing & Aged Care Perth | ★5.0 · From $110/hr',
   },
   description:
-    'Talk to a Perth nurse about care at home, aged care nursing and disability-related nursing. Explore NDIS and Support at Home pathways before booking.',
+    'Nurse-led aged care & home nursing in Perth from $110/hr ($0 travel within 50km). Support at Home (0% clinical co-pay via approved providers) & NDIS RNs. Call 1300 919 663.',
   keywords: [
     'home care services wa',
     'home care providers perth',

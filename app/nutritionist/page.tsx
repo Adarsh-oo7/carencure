@@ -4,14 +4,15 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema, FAQPageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { Salad, CheckCircle, HeartPulse, ShieldCheck, ArrowRight, Scale, Apple } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Nutritionist Perth | In-Home Dietitian & Nutrition Support | Care N Cure',
+    absolute: 'Accredited Dietitian & Nutritionist Perth | Care N Cure',
   },
   description:
-    'Accredited nutritionists and dietitians visiting your home across Perth. NDIS, Home Care Package & aged care nutrition support. Meal planning, weight management & chronic disease. Call 1300 919 663.',
+    'Accredited Practising Dietitians & aged care nutritionists visiting your Perth home ($0 travel). Support at Home, NDIS & private malnutrition/diabetes nutrition plans. Call 1300 919 663.',
   keywords: [
     'home nutritionist perth',
     'dietitian home visit perth',
@@ -173,6 +174,8 @@ export default function Nutritionist() {
                 <div className="flex flex-wrap gap-3">
                   {[
                     { label: 'Aged Care In-Home Support', href: '/aged-care-at-home-perth' },
+                    { label: 'Support at Home Clinical Care', href: '/support-at-home/clinical-nursing' },
+                    { label: 'Plan-Managed NDIS Nursing', href: '/ndis-nursing/plan-managed' },
                     { label: 'Home Physiotherapy', href: '/physiotherapy' },
                     { label: 'NDIS Nursing Care', href: '/ndis-nursing' },
                     { label: 'Companion Care', href: '/companion-care' },
@@ -220,6 +223,8 @@ export default function Nutritionist() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
 
       <CTASection
         title="Book a Home Nutritionist or Dietitian in Perth"

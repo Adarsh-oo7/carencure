@@ -266,9 +266,9 @@ If you or a family member is managing a complex chronic condition in Perth and f
   {
     id: '4',
     slug: 'wound-care-best-practices',
-    title: 'Wound Care Best Practices: What Perth Patients Need to Know',
+    title: 'Wound Care at Home Perth: 5 Rules & RN Dressing Guide',
     excerpt:
-      'Registered nurse advice on proper wound care at home in Perth — from surgical dressings to chronic ulcers. Learn what best practice looks like and when to seek professional help.',
+      'AHPRA Registered Nurse wound care guide for Perth: 5 aseptic dressing rules, chronic ulcer care & stitch removal at home from $110/hr ($0 travel).',
     content: `Wound care is one of the most technically demanding aspects of nursing care, and one of the most commonly performed incorrectly at home. Improper wound management is a leading cause of surgical site infection, hospital readmission, and — in the case of chronic wounds — unnecessary progression to serious complications including limb amputation.
 
 This guide explains what best-practice wound care looks like, the difference between a wound you can manage at home and one that requires professional nursing assessment, and when to call Care N Cure.
@@ -344,7 +344,7 @@ Our nurses inspect diabetic feet at every visit — regardless of whether wound 
 
 Many Perth residents attempt to manage post-surgical wounds, chronic ulcers, or skin tears at home without professional support. In straightforward cases, this may be adequate. In complex cases — or where the patient is elderly, diabetic, immunocompromised, or has poor circulation — attempting home wound management without nursing support is risky.
 
-Care N Cure provides professional wound care across all Perth suburbs. Our registered nurses bring clinical-grade products, sterile technique, and the assessment skills to identify problems early. If you or a family member has a wound that needs professional attention, call us to arrange an assessment.`,
+Care N Cure provides professional [In-Home Wound Care in Perth](/wound-care) and [Post-Hospital Nursing Care](/post-hospital-care) across all metropolitan suburbs ($0 travel within 50km of our Gosnells hub, from $110/hr private or $0 clinical co-pay under Support at Home via approved providers). Our registered nurses bring clinical-grade products, sterile technique, and the assessment skills to identify problems early. Call 1300 919 663 or [Book an RN Assessment](/contact) within 24–48 hours.`,
     author: 'Jinu Maecheril Sukumaran, RN',
     date: '2026-05-30',
     category: 'Wound Care',

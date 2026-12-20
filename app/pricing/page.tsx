@@ -4,13 +4,14 @@ import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { ContactForm } from '@/components/contact-form'
+import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { CheckCircle2, ShieldCheck, Phone, HelpCircle, DollarSign, Award, Clock } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Private Nursing Rates & Care Pricing Perth | Care N Cure',
+    absolute: 'Perth Home Nursing Rates ($110/hr) & SaH Co-Pay Guide',
   },
-  description: 'Transparent private nursing rates in Perth. Clear fee structure for registered nurse home visits ($110–$160/hr), NDIS price guide alignment, Home Care Packages, and private health rebates. Call 1300 919 663.',
+  description: 'Transparent private nursing rates in Perth ($110–$160/hr, $0 travel within 50km), Support at Home 0% clinical co-pay via approved providers, and Plan-Managed NDIS billing. Call 1300 919 663.',
   keywords: [
     'private nursing rates perth',
     'private nurse cost perth',
@@ -241,12 +242,16 @@ export default function PricingPage() {
                     <p className="text-body text-sm mt-1">Direct fee-for-service with itemized invoices. No government queue required; visits scheduled subject to clinician availability.</p>
                   </div>
                   <div className="p-4 bg-surface rounded-xl border border-border">
-                    <h3 className="text-navy font-bold text-base">2. NDIS Participant Funding</h3>
-                    <p className="text-body text-sm mt-1">Direct billing under NDIS Community Nursing price guide line items. Compatible with self-managed and plan-managed participants. Explore our <Link href="/ndis-nursing" className="text-teal-text font-semibold hover:underline">NDIS Nursing Care</Link>.</p>
+                    <h3 className="text-navy font-bold text-base">2. Plan-Managed &amp; Self-Managed NDIS</h3>
+                    <p className="text-body text-sm mt-1">Direct invoicing to your NDIS Plan Manager within NDIS Price Limits ($0 gap fee). Explore <Link href="/ndis-nursing/plan-managed" className="text-teal-text font-semibold hover:underline">Plan-Managed NDIS Nursing</Link>.</p>
                   </div>
                   <div className="p-4 bg-surface rounded-xl border border-border">
-                    <h3 className="text-navy font-bold text-base">3. Home Care Packages (Level 1–4)</h3>
-                    <p className="text-body text-sm mt-1">We sub-contract with your HCP provider to supply clinical nursing visits directly under your allocated government package.</p>
+                    <h3 className="text-navy font-bold text-base">3. Support at Home &amp; Home Care Packages (0% Clinical Co-Pay)</h3>
+                    <p className="text-body text-sm mt-1">Care N Cure partners as an associated clinical nursing provider alongside registered aged care providers (partner-managed or self-managed) so approved clinical nursing attracts 0% co-payment. See <Link href="/support-at-home/plan-managed" className="text-teal-text font-semibold hover:underline">Support at Home nursing options</Link>.</p>
+                  </div>
+                  <div className="p-4 bg-surface rounded-xl border border-border">
+                    <h3 className="text-navy font-bold text-base">4. Scheduled 7-Day Visits &amp; Extended Care Blocks</h3>
+                    <p className="text-body text-sm mt-1">Single clinical visits, multi-hour daytime blocks, and pre-scheduled weekend or evening shifts across Perth — with a dedicated written quote prior to commencement.</p>
                   </div>
                 </div>
               </div>
@@ -280,6 +285,8 @@ export default function PricingPage() {
           </div>
         </div>
       </section>
+
+      <TrustCredibilityStrip />
 
       <CTASection />
     </>
