@@ -133,8 +133,6 @@ const suburbsMap: Record<string, SuburbData> = {
     id: 'fremantle',
     name: 'Fremantle',
     region: 'Fremantle Area',
-    pageTitle: 'Aged Care Agency Fremantle WA | ★5.0 · RN Care $110/hr',
-    pageDesc: 'Nurse-led aged care agency & home nursing in Fremantle WA. Dedicated AHPRA Registered Nurses for Support at Home (0% clinical co-pay), wound care & hospital recovery. $0 travel. Call 1300 919 663.',
     nearestHospital: 'Fiona Stanley Hospital & Fremantle Hospital',
     description: 'Post-hospital recovery care, wound management, and nursing-led Support at Home care in Fremantle, East Fremantle, Beaconsfield, and White Gum Valley.',
     surroundingSuburbs: 'East Fremantle, South Fremantle, and Beaconsfield',
@@ -326,8 +324,6 @@ const suburbsMap: Record<string, SuburbData> = {
     id: 'east-fremantle',
     name: 'East Fremantle',
     region: 'Fremantle Area',
-    pageTitle: 'Aged Care East Fremantle | ★5.0 · Home Nurse $110/hr',
-    pageDesc: 'In-home aged care & private Registered Nurse visits in East Fremantle, Bicton & Palmyra. Support at Home clinical care (0% co-pay), sterile wounds & hospital recovery. Call 1300 919 663.',
     nearestHospital: 'Fiona Stanley Hospital & Fremantle Hospital',
     description: 'Private nursing, Support at Home clinical care, and post-hospital recovery in East Fremantle, Bicton, and Palmyra with a dedicated RN.',
     surroundingSuburbs: 'Fremantle, Bicton, and Palmyra',
@@ -478,8 +474,6 @@ const suburbsMap: Record<string, SuburbData> = {
     id: 'melville',
     name: 'Melville',
     region: 'Perth South',
-    pageTitle: 'Aged Care at Home Melville | ★5.0 · Support at Home RN',
-    pageDesc: 'Aged care at home & Support at Home nursing in Melville WA (0% clinical co-pay via approved providers) or $110/hr private RNs. Serving Alfred Cove, Myaree & Palmyra. Call 1300 919 663.',
     nearestHospital: 'Fiona Stanley Hospital & Fremantle Hospital',
     description: 'Aged care at home, Support at Home clinical nursing ($0 client co-pay), and registered nurse visits across Melville, Alfred Cove, Palmyra, and Myaree.',
     surroundingSuburbs: 'Alfred Cove, Palmyra, Myaree, and Bicton',
@@ -664,8 +658,8 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     pageTitle = 'Home Nursing & Aged Care Bull Creek | From $110/hr'
     pageDesc = 'In-home nursing care & aged care support in Bull Creek, Leeming & Bateman ($0 travel fees). Clinical wound care & medication management near Fiona Stanley. Call 1300 919 663.'
   } else if (suburb === 'melville') {
-    pageTitle = 'Aged Care & Nurse Melville | 0% SaH Co-Pay · ★5.0'
-    pageDesc = 'In-home aged care & Support at Home clinical nursing ($0 client co-pay) across Melville, Alfred Cove & Myaree. Private care from $110/hr, $0 travel fees, 24–48h start. Call 1300 919 663.'
+    pageTitle = 'Aged Care at Home Melville | ★5.0 · Support at Home RN'
+    pageDesc = 'Aged care at home, Home Care Package & Support at Home nursing in Melville WA (0% clinical co-pay via approved providers) or $110/hr private RNs. Serving Alfred Cove, Myaree & Palmyra. Call 1300 919 663.'
   } else if (suburb === 'baldivis') {
     pageTitle = 'Community Nursing & Home Nurse Baldivis | $110/hr'
     pageDesc = 'Dedicated community nursing care & aged care at home in Baldivis, Wellard & Warnbro from $110/hr with $0 travel fees. Sterile wound dressings, NDIS & Support at Home. Call 1300 919 663.'
@@ -706,11 +700,11 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     pageTitle = 'Home Care & Private Nurse Applecross | From $110/hr'
     pageDesc = 'Private nursing visits, home care & surgical wound dressings in Applecross, Mount Pleasant & Ardross from $110/hr ($0 travel fees). Dedicated AHPRA RN within 24–48h. Call 1300 919 663.'
   } else if (suburb === 'fremantle') {
-    pageTitle = 'Aged Care & Home Nurse Fremantle | From $110/hr'
-    pageDesc = 'Nurse-led aged care at home & clinical nursing across Fremantle, Beaconsfield & South Fremantle from $110/hr ($0 travel fees, 0% SaH co-pay). 24–48h start. Call 1300 919 663.'
+    pageTitle = 'Aged Care Agency Fremantle WA | ★5.0 · RN Care $110/hr'
+    pageDesc = 'Nurse-led aged care agency & home nursing in Fremantle WA. Dedicated AHPRA Registered Nurses for Support at Home (0% clinical co-pay), wound care & hospital recovery. $0 travel. Call 1300 919 663.'
   } else if (suburb === 'east-fremantle') {
-    pageTitle = 'Private Nurse & Aged Care East Fremantle | $110/hr'
-    pageDesc = 'Discreet 1-on-1 private nursing, surgical wound care & Support at Home nursing in East Fremantle & Bicton ($0 travel fees, 24–48h start). Call 1300 919 663.'
+    pageTitle = 'Aged Care East Fremantle | ★5.0 · Home Nurse $110/hr'
+    pageDesc = 'In-home aged care & private Registered Nurse visits in East Fremantle, Bicton & Palmyra. Support at Home clinical care (0% co-pay), sterile wounds & hospital recovery. Call 1300 919 663.'
   } else if (suburb === 'nedlands') {
     pageTitle = 'Private Nurse Nedlands | Post-Op & SCGH Discharge'
     pageDesc = 'Clinical nursing care near Sir Charles Gairdner Hospital & Hollywood Private in Nedlands, Dalkeith & Crawley from $110/hr ($0 travel). Fast 24-48h start. Call 1300 919 663.'
