@@ -138,7 +138,7 @@ export function Navigation() {
             <div className="hidden md:flex items-center gap-3 lg:gap-4 text-[11px] text-white/90 font-medium whitespace-nowrap min-w-0">
               <span className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-teal-accent shrink-0" />
-                ★ 5.0 Google Rated · AHPRA RNs
+                Perth Home Nursing · Gosnells
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-teal-accent shrink-0" />

@@ -141,7 +141,7 @@ const services = [
     id: 'service-support-at-home',
     icon: HeartHandshake,
     title: 'Support at Home Program',
-    description: 'Navigating the Australian Government new Support at Home system with 0% clinical co-pay and zero travel surcharges.',
+    description: 'Understand how to ask your registered Support at Home provider about approved external nursing.',
     href: '/support-at-home',
     image: '/images/services/dedicated-nurse.webp',
     imageAlt: 'Support at Home nurse coordinator reviewing schedule with older Perth client',

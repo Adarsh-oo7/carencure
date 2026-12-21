@@ -4,11 +4,11 @@ import { Star, HeartHandshake, ShieldCheck, Handshake, Heart, Clock } from 'luci
 const trustItems = [
   {
     icon: Star,
-    label: '★ 5.0 Google Rating',
-    sub: '12 Verified Perth Family Reviews',
+    label: 'Google Business Profile',
+    sub: 'Gosnells location and contact details',
     id: 'trust-rating',
     iconColor: '#CA8A04',
-    href: '/review',
+    href: 'https://share.google/TWCuyt9lv2XjOgTxH',
   },
   {
     icon: Heart,

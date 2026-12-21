@@ -22,10 +22,10 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Nursing & Aged Care Perth | ★5.0 · From $110/hr',
+    absolute: 'Home Nursing & Aged Care in Perth | CARE N CURE',
   },
   description:
-    'Nurse-led aged care & home nursing in Perth from $110/hr ($0 travel within 50km). Support at Home (0% clinical co-pay via approved providers) & NDIS RNs. Call 1300 919 663.',
+    'Perth home nursing, aged care, wound care and post-hospital support from our Gosnells practice. Visits by arrangement. Phone enquiries 24/7.',
   keywords: [
     'home care services wa',
     'home care providers perth',
@@ -129,7 +129,7 @@ export default function HomePage() {
       <FAQPageSchema faqs={homeFaqs.map(faq => ({ question: faq.question, answer: faq.answer }))} />
 
       <HeroSection
-        badge="★ 5.0 Google Rated · From $110/hr · $0 Travel (50km)"
+        badge="Nurse-Led Home Care · Perth Metro"
         headline="Home Care & Nursing Care in Perth by a Dedicated Registered Nurse"
         subheadline={
           <div className="space-y-1.5 sm:space-y-2">
@@ -178,7 +178,7 @@ export default function HomePage() {
               className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white font-bold text-xs px-3.5 py-2.5 rounded-xl border border-white/20 transition-colors"
               id="home-gbp-verify-link"
             >
-              ★ 5.0 Verified Google Profile
+              Google Business Profile
             </a>
             <a
               href="tel:1300919663"
@@ -225,7 +225,7 @@ export default function HomePage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
             {[
-              { title: 'Support at Home Nursing Perth', desc: '0% clinical co-pay RN care via partner & self-managed registered providers', href: '/support-at-home' },
+              { title: 'Support at Home Nursing Perth', desc: 'Ask your registered provider about approved clinical nursing at home.', href: '/support-at-home' },
               { title: 'Plan & Partner-Managed Support at Home', desc: 'Keep your existing registered provider & add dedicated Care N Cure nursing', href: '/support-at-home/plan-managed' },
               { title: 'Plan-Managed & Self-Managed NDIS', desc: 'Direct Plan Manager invoicing within NDIS Price Limits — $0 gap fees', href: '/ndis-nursing/plan-managed' },
               { title: 'Wound Care at Home Perth', desc: 'Skip the wound clinic · Sterile dressings, ulcers & stitch removal from $110/hr', href: '/wound-care' },

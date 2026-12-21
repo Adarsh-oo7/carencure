@@ -20,7 +20,7 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Clinical Nursing at Home Perth | ★5.0 · AHPRA RN',
+    absolute: 'Community Nursing at Home in Perth',
   },
   description:
     'Clinical nursing & community nursing at home in Perth from AHPRA Registered Nurses. Wound care, medication management, catheter care & chronic disease monitoring under Support at Home ($0 clinical co-pay), Plan-Managed NDIS, or $110/hr private.',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://carencure.com.au/community-nursing' },
   openGraph: {
-    title: 'Clinical Nursing at Home Perth | ★5.0 · AHPRA RN | Care N Cure',
+    title: 'Community Nursing at Home in Perth | Care N Cure',
     description:
       'Clinical and community nursing at home in Perth: wound care, medication support, chronic monitoring & post-hospital recovery. Ask about 24–48h availability.',
     url: 'https://carencure.com.au/community-nursing',

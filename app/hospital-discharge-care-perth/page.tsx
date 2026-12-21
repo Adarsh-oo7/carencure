@@ -7,7 +7,7 @@ import { ReferralForm } from '@/components/forms/referral-form'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { Phone, Hospital, ClipboardCheck, Pill, Bandage, Activity, ArrowRight, CheckCircle, MapPin } from 'lucide-react'
 
-const PAGE_TITLE = 'Hospital Discharge Nurse Perth | ★5.0 · 24–48h Care'
+const PAGE_TITLE = 'Hospital Discharge Nursing & Referrals | Perth'
 const PAGE_DESC =
   'Discharged from Fiona Stanley, Armadale, Royal Perth or SCGH? Dedicated Registered Nurse at home within 24–48h ($0 travel): wound care, medication checks & post-op support. Call 1300 919 663.'
 

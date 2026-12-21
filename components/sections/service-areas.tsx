@@ -73,7 +73,7 @@ export function ServiceAreas() {
           <h2 id="areas-heading" className="text-white text-3xl font-bold mb-4">Perth Metropolitan Suburbs & Regional WA Hubs We Cover</h2>
           <div className="w-12 h-1 rounded-full mx-auto mb-5" style={{ background: 'var(--teal-accent)' }} />
           <p style={{ color: 'rgba(255,255,255,0.85)' }} className="max-w-2xl mx-auto text-lg leading-relaxed">
-            Care N Cure provides registered nurse home visits across <strong>North of the River</strong> (Joondalup, Joondanna, Scarborough), <strong>Western Suburbs</strong>, and <strong>South-East &amp; Coastal Perth</strong> within a <strong>50km radius</strong> of our Gosnells headquarters (<strong>2232B Albany Hwy</strong>) with <strong>ZERO travel surcharges</strong>, plus regional WA hubs.
+            Care N Cure provides registered nurse home visits across <strong>North of the River</strong> (Joondalup, Joondanna, Scarborough), <strong>Western Suburbs</strong>, and <strong>South-East &amp; Coastal Perth</strong> within a <strong>50km radius</strong> of our Gosnells headquarters (<strong>2232B Albany Hwy</strong>) with <strong>zero travel surcharges within that radius</strong>.
           </p>
         </div>
 
@@ -106,8 +106,8 @@ export function ServiceAreas() {
               href: '/locations/rockingham',
             },
             {
-              title: 'Regional Western Australia',
-              suburbs: 'Bunbury · Busselton · Albany · Geraldton',
+              title: 'Regional availability enquiries',
+              suburbs: 'Availability must be confirmed before booking',
               href: '/locations',
             },
           ].map((corridor) => (
@@ -199,7 +199,7 @@ export function ServiceAreas() {
               style={{ minHeight: 48 }}
               id="service-areas-gbp-link"
             >
-              <span>★ 5.0 Google Business Profile</span>
+              <span>Google Business Profile</span>
               <ArrowRight className="w-4 h-4 shrink-0" />
             </a>
           </div>

@@ -127,7 +127,7 @@ export function CTASection({
 
           <div className="flex flex-wrap justify-center gap-2 sm:gap-3 text-xs font-semibold text-white/90 mb-7 sm:mb-8">
             <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">From $110/hr · $0 Travel (50km)</span>
-            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">0% SaH Clinical Co-Payment</span>
+            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">Ask about funded care</span>
             <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">24–48h Home Start · No Referral Needed</span>
           </div>
 
@@ -167,7 +167,7 @@ export function CTASection({
           </div>
 
           <p className="mt-8 text-xs text-white/50">
-            AHPRA Registered Nurse Coordinators · 5.0★ Google Rated · Customised In-Home Care Across Perth &amp; WA
+            Registered Nurse Coordinators · In-Home Care Across Perth Metro
           </p>
         </div>
 

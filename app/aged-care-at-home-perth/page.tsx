@@ -19,7 +19,7 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Aged Care Agency & Nursing Perth | ★5.0 · Care N Cure',
+    absolute: 'Aged Care at Home in Perth | Care N Cure',
   },
   description:
     'Nurse-led aged care agency & in-home nursing in Perth from $110/hr ($0 travel within 50km). Support at Home (0% clinical co-pay via approved providers) & elderly care. Call 1300 919 663.',

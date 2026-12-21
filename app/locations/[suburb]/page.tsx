@@ -623,27 +623,27 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
   // Build a concise surrounding-suburbs string (max 2 suburbs)
   const nearbyShort = data.surroundingSuburbs.split(',').slice(0, 2).join(' &')
 
-  // Mirrors how Perth families actually search (GSC): concise <=58 char titles with price/rating CTR hook
+  // Mirrors how Perth families actually search (GSC): service and location first; verified practice information below
   let pageTitle = `Home Nurse & Aged Care ${data.name} | From $110/hr`
   let pageDesc = `Local aged care at home & community nursing in ${data.name}, Perth from $110/hr ($0 travel fees). Dedicated AHPRA RN coordinator. No GP referral needed. Call 1300 919 663.`
 
   if (suburb === 'gosnells') {
-    pageTitle = 'Support at Home & Nurse Gosnells | ★5.0 · From $110/hr'
-    pageDesc = 'Support at Home Gosnells & clinical nursing HQ at 2232B Albany Hwy. Rapid in-home RN visits from $110/hr ($0 travel), sterile wound care, NDIS & aged care at home. Call 1300 919 663.'
+    pageTitle = 'Home Nursing & Aged Care in Gosnells | Care N Cure'
+    pageDesc = 'Arrange home nursing in Gosnells for wound care, medication support, aged care and post-hospital recovery. Phone enquiries and nursing support 24/7.'
   } else if (suburb === 'armadale') {
-    pageTitle = 'Aged Care Nursing Armadale WA | ★5.0 · From $110/hr'
-    pageDesc = 'AHPRA registered nurses providing aged care nursing in Armadale & south-east Perth from $110/hr ($0 travel). Support at Home ($0 co-pay), wound care & recovery. Call 1300 919 663.'
+    pageTitle = 'Aged Care & Home Nursing in Armadale | Care N Cure'
+    pageDesc = 'Ask about registered nurse home visits in Armadale for aged care, wound care or recovery after discharge. Check any funded care with your provider.'
   } else if (suburb === 'canning-vale') {
-    pageTitle = 'Home Nursing Canning Vale | Support at Home · $110/hr'
-    pageDesc = 'Home nursing Canning Vale & Support at Home clinical care from $110/hr ($0 travel). Sterile wound dressings, medication & aged care by AHPRA RNs. Call 1300 919 663.'
+    pageTitle = 'Home Nursing & Wound Care in Canning Vale | Care N Cure'
+    pageDesc = 'Arrange home nursing in Canning Vale for wound dressings, medication support and aged care. Ask your registered provider before booking funded nursing.'
   } else if (suburb === 'harrisdale') {
-    pageTitle = 'Support at Home Harrisdale | ★5.0 · RN From $110/hr'
-    pageDesc = 'Support at Home Harrisdale & in-home registered nurse visits from $110/hr ($0 travel fees). 24–48h intake, wound care & dedicated RN coordinator via partner providers. Call 1300 919 663.'
+    pageTitle = 'Home Nursing & Aged Care in Harrisdale | Care N Cure'
+    pageDesc = 'Discuss in-home nursing in Harrisdale for aged care, wound care and clinical support. Visits by arrangement; ask your provider about funded options.'
   } else if (suburb === 'southern-river') {
-    pageTitle = 'Support at Home Southern River | ★5.0 · From $110/hr'
+    pageTitle = 'Support at Home Southern River | From $110/hr'
     pageDesc = 'Support at Home Southern River & clinical home nursing ($0 travel from Gosnells HQ). Sterile wound dressings, post-hospital recovery & senior support. Call 1300 919 663.'
   } else if (suburb === 'piara-waters') {
-    pageTitle = 'Registered Nurse Piara Waters | ★5.0 · From $110/hr'
+    pageTitle = 'Registered Nurse Piara Waters | From $110/hr'
     pageDesc = 'Registered nurse Piara Waters WA ($0 travel from Gosnells HQ). In-home chronic illness monitoring, Support at Home clinical nursing, wound care & aged care. Call 1300 919 663.'
   } else if (suburb === 'thornlie') {
     pageTitle = 'Home Care & Nursing Thornlie | $110/hr · $0 Travel'
@@ -652,13 +652,13 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     pageTitle = 'Aged Care & Nurse Willetton | From $110/hr ($0 Travel)'
     pageDesc = 'Aged care at home & clinical nursing for Willetton, Riverton & Rossmoyne seniors from $110/hr with $0 travel fees. Dedicated Registered Nurse coordinator. Call 1300 919 663.'
   } else if (suburb === 'cockburn-central') {
-    pageTitle = 'Home Nurse Cockburn Central | ★5.0 · From $110/hr'
+    pageTitle = 'Home Nurse Cockburn Central | From $110/hr'
     pageDesc = 'AHPRA Registered Nurses serving Cockburn Central, Success & Atwell ($0 travel fees). Post-hospital discharge nursing near Fiona Stanley Hospital. Call 1300 919 663.'
   } else if (suburb === 'bull-creek') {
     pageTitle = 'Home Nursing & Aged Care Bull Creek | From $110/hr'
     pageDesc = 'In-home nursing care & aged care support in Bull Creek, Leeming & Bateman ($0 travel fees). Clinical wound care & medication management near Fiona Stanley. Call 1300 919 663.'
   } else if (suburb === 'melville') {
-    pageTitle = 'Aged Care at Home Melville | ★5.0 · Support at Home RN'
+    pageTitle = 'Aged Care at Home Melville | Support at Home RN'
     pageDesc = 'Aged care at home, Home Care Package & Support at Home nursing in Melville WA (0% clinical co-pay via approved providers) or $110/hr private RNs. Serving Alfred Cove, Myaree & Palmyra. Call 1300 919 663.'
   } else if (suburb === 'baldivis') {
     pageTitle = 'Community Nursing & Home Nurse Baldivis | $110/hr'
@@ -670,10 +670,10 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     pageTitle = 'Home Nurse Rockingham & Baldivis | From $110/hr'
     pageDesc = 'Need a home nurse in Rockingham or Baldivis? AHPRA Registered Nurses for wound care, medication & post-hospital recovery from $110/hr ($0 travel fees). No referral needed. Call 1300 919 663.'
   } else if (suburb === 'south-perth') {
-    pageTitle = 'Home Nurse South Perth & Como | ★5.0 · From $110/hr'
+    pageTitle = 'Home Nurse South Perth & Como | From $110/hr'
     pageDesc = 'Experienced home nurse services in South Perth, Como, Manning & Kensington. From $110/hr with $0 travel fees within 50km. Medication safety & aged care at home. Call 1300 919 663.'
   } else if (suburb === 'joondalup') {
-    pageTitle = 'Home Care & Nurse Joondalup | ★5.0 · $0 Travel'
+    pageTitle = 'Home Care & Nurse Joondalup | $0 Travel'
     pageDesc = 'AHPRA Registered Nurses across Joondalup & North of the River Perth from $110/hr with $0 travel fees within 50km. Wound care, aged care & 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'claremont') {
     pageTitle = 'Home Nurse Claremont | Wound Care · From $110/hr'
@@ -682,7 +682,7 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     pageTitle = 'Home Care & Nurse Beckenham | $110/hr · $0 Travel'
     pageDesc = 'Dedicated AHPRA Registered Nurse home visits in Beckenham & Cannington (10 mins from Gosnells HQ). From $110/hr, $0 travel, 0% SaH co-pay & 24–48h start. Call 1300 919 663.'
   } else if (suburb === 'mount-pleasant') {
-    pageTitle = 'Home Care Mount Pleasant WA | ★5.0 · From $110/hr'
+    pageTitle = 'Home Care Mount Pleasant WA | From $110/hr'
     pageDesc = 'Private in-home nursing & aged care across Mount Pleasant & Brentwood from $110/hr ($0 travel fees). Medication safety, wound care & Support at Home. Call 1300 919 663.'
   } else if (suburb === 'floreat') {
     pageTitle = 'Home Care Floreat & Wembley Downs | From $110/hr'
@@ -694,16 +694,16 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     pageTitle = 'Aged Care & Nursing Forrestdale | 24h Start · $110/hr'
     pageDesc = 'In-home aged care & registered nurse visits in Forrestdale, Hilbert & Piara Waters (10 mins from Gosnells HQ) with $0 travel fees. Call 1300 919 663.'
   } else if (suburb === 'byford') {
-    pageTitle = 'Home Nursing Byford WA | ★5.0 · $110/hr · $0 Travel'
+    pageTitle = 'Home Nursing Byford WA | $110/hr · $0 Travel'
     pageDesc = 'Home nursing Byford & Serpentine-Jarrahdale from $110/hr with $0 travel surcharges. In-home aged care, Support at Home nursing & dedicated RN coordinator. Call 1300 919 663.'
   } else if (suburb === 'applecross') {
     pageTitle = 'Home Care & Private Nurse Applecross | From $110/hr'
     pageDesc = 'Private nursing visits, home care & surgical wound dressings in Applecross, Mount Pleasant & Ardross from $110/hr ($0 travel fees). Dedicated AHPRA RN within 24–48h. Call 1300 919 663.'
   } else if (suburb === 'fremantle') {
-    pageTitle = 'Aged Care Agency Fremantle WA | ★5.0 · RN Care $110/hr'
+    pageTitle = 'Aged Care Agency Fremantle WA | RN Care $110/hr'
     pageDesc = 'Nurse-led aged care agency & home nursing in Fremantle WA. Dedicated AHPRA Registered Nurses for Support at Home (0% clinical co-pay), wound care & hospital recovery. $0 travel. Call 1300 919 663.'
   } else if (suburb === 'east-fremantle') {
-    pageTitle = 'Aged Care East Fremantle | ★5.0 · Home Nurse $110/hr'
+    pageTitle = 'Aged Care East Fremantle | Home Nurse $110/hr'
     pageDesc = 'In-home aged care & private Registered Nurse visits in East Fremantle, Bicton & Palmyra. Support at Home clinical care (0% co-pay), sterile wounds & hospital recovery. Call 1300 919 663.'
   } else if (suburb === 'nedlands') {
     pageTitle = 'Private Nurse Nedlands | Post-Op & SCGH Discharge'
@@ -1024,7 +1024,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                   </div>
                   <div>
                     <h3 className="text-navy font-bold text-base">&ldquo;We&apos;re stuck waiting for My Aged Care — can someone help now?&rdquo;</h3>
-                    <p className="mt-1">Yes. Private nurse visits can start within 24–48 hours in {data.name}, with no referral. When funding comes through, your parent keeps the same nurse.</p>
+                    <p className="mt-1">Ask about private visits while you wait. Any start date and care arrangements depend on assessment and availability. If funding is approved, check with your registered provider before changing the arrangement.</p>
                   </div>
                   <div>
                     <h3 className="text-navy font-bold text-base">&ldquo;Will it be a different stranger every week?&rdquo;</h3>
@@ -1033,16 +1033,15 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                   <div>
                     <h3 className="text-navy font-bold text-base">&ldquo;Are you actually local?&rdquo;</h3>
                     <p className="mt-1">
-                      Yes. We are a verified Perth nursing practice headquartered at 2232B Albany Hwy, Gosnells WA 6110, rated{' '}
+                      Our Perth nursing practice is based at 2232B Albany Hwy, Gosnells WA 6110. See our{' '}
                       <a
                         href="https://share.google/TWCuyt9lv2XjOgTxH"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-teal-text font-semibold hover:underline"
                       >
-                        ★ 5.0 on Google
-                      </a>{' '}
-                      by local families. {data.id === 'gosnells' ? 'Gosnells is our clinical headquarters and primary dispatch base.' : (data.fromBase ? `${data.name} is ${data.fromBase} from our Gosnells headquarters.` : `We visit ${data.name} and nearby ${data.surroundingSuburbs} regularly.`)}
+                        Google Business Profile
+                      </a>. {data.id === 'gosnells' ? 'Gosnells is our clinical headquarters and primary dispatch base.' : (data.fromBase ? `${data.name} is ${data.fromBase} from our Gosnells headquarters.` : `We visit ${data.name} and nearby ${data.surroundingSuburbs} regularly.`)}
                       {isNorthOfRiver && (
                         <>
                           {' '}See our{' '}
@@ -1055,6 +1054,22 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                   </div>
                 </div>
               </div>
+
+              {['gosnells', 'canning-vale', 'armadale', 'harrisdale'].includes(suburb) && (
+                <section className="space-y-3 border-t border-border pt-6" aria-label="Explore nursing services">
+                  <h2 className="text-navy text-2xl font-bold">Explore home nursing services in {data.name}</h2>
+                  <p className="text-body text-sm leading-relaxed">Find the service you need, then ask about assessment and visits by arrangement.</p>
+                  <ul className="grid gap-2 text-sm sm:grid-cols-2">
+                    {[
+                      ['Private nursing at home', '/private-nursing'], ['Community nursing', '/community-nursing'],
+                      ['Aged care at home', '/aged-care-at-home-perth'], ['NDIS nursing enquiries', '/ndis-nursing'],
+                      ['Wound care', '/wound-care'], ['Medication management', '/medication-management'],
+                      ['Hospital discharge nursing', '/hospital-discharge-care-perth'], ['Personal and daily living support', '/personal-care'],
+                    ].map(([label, href]) => <li key={href}><Link href={href} className="text-teal-text font-semibold hover:underline">{label}</Link></li>)}
+                  </ul>
+                  <Link href="/services" className="text-teal-text font-semibold hover:underline">View all nursing and allied health services</Link>
+                </section>
+              )}
 
               {/* Government-Funded Care Section: Support at Home & NDIS */}
               <div className="space-y-6 pt-4 border-t border-border">
@@ -1106,7 +1121,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                     </span>
                     <h3 className="text-navy font-bold text-lg">NDIS Nursing Care in {data.name}</h3>
                     <p className="text-body text-xs leading-relaxed">
-                      For <strong>Plan-Managed and Self-Managed</strong> NDIS participants living in {data.name}, our AHPRA Registered Nurses deliver complex disability clinical supports in the comfort of your home. We invoice your Plan Manager directly under standard NDIS price limits with zero out-of-pocket costs.
+                      If you are <strong>plan-managed or self-managed</strong> in {data.name}, ask about suitable clinical nursing at home. Check that your plan covers the service, then confirm billing with your plan manager or directly with us before booking.
                     </p>
                     <ul className="text-xs text-body space-y-1.5 pt-1">
                       <li className="flex items-center gap-1.5 font-medium text-navy">

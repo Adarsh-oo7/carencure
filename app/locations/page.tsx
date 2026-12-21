@@ -8,8 +8,8 @@ import { Building2, Stethoscope, Landmark, HeartHandshake } from 'lucide-react'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Perth Home Nursing Locations | ★5.0 · $0 Travel WA' },
-  description: 'Explore Perth home nursing & Support at Home locations across 52+ WA suburbs including Gosnells, Harrisdale, Canning Vale, Piara Waters, Armadale, Byford & Southern River. $0 travel within 50km. Call 1300 919 663.',
+  title: { absolute: 'Perth Home Nursing Service Areas | Care N Cure' },
+  description: 'Find in-home nursing and aged care across Perth, including Gosnells, Canning Vale, Armadale and Harrisdale. Contact us to confirm availability.',
   keywords: [
     'care n cure service areas',
     'aged care service areas perth',
@@ -19,8 +19,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://carencure.com.au/locations' },
   openGraph: {
-    title: 'Perth Service Areas & Regional WA Hubs | Care N Cure Locations',
-    description: 'AHPRA Registered Nurses delivering in-home clinical care across 52+ Perth suburbs & regional WA. $0 travel surcharge within 50km of Gosnells HQ. Call 1300 919 663.',
+    title: 'Perth Home Nursing Service Areas | Care N Cure',
+    description: 'Check Perth metropolitan nursing service areas and ask about visits by arrangement. Our practice is based in Gosnells.',
     url: 'https://carencure.com.au/locations',
     type: 'website',
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 // Home-base corridor — closest to 2232B Albany Hwy, Gosnells (strongest local relevance & fastest intake)
 const homeBaseSuburbs = [
-  { name: 'City of Gosnells', href: '/locations/gosnells', description: 'Our practice headquarters at 2232B Albany Hwy. Immediate same-day response for aged care, wound care and clinical nurse visits.', distance: 'Home Base / HQ' },
+  { name: 'City of Gosnells', href: '/locations/gosnells', description: 'Our practice is based at 2232B Albany Hwy. Ask about home nursing, wound care and aged care visits by arrangement.', distance: 'Home Base / HQ' },
   { name: 'Thornlie', href: '/locations/thornlie', description: 'Community nursing care and elderly home care in Thornlie, Langford and Crestwood.', distance: '5 mins from base' },
   { name: 'Maddington', href: '/locations/maddington', description: 'Aged care at home, wound care and medication checks along Albany Hwy in Maddington, Orange Grove and Martin.', distance: '5 mins from base' },
   { name: 'Huntingdale', href: '/locations/huntingdale', description: 'Registered nurse visits and aged care at home for Huntingdale families, bordering Gosnells.', distance: '5–8 mins from base' },
@@ -52,7 +52,7 @@ const homeBaseSuburbs = [
 const priorityMetroHubs = [
   { name: 'Rockingham', href: '/locations/rockingham', description: 'Dedicated home nursing, sterile wound dressings, and medication management across Rockingham & Safety Bay.', distance: 'South Coastal Hub' },
   { name: 'Baldivis', href: '/locations/baldivis', description: 'Community nursing care and aged care at home across Baldivis, Wellard and Warnbro.', distance: 'South Metro Hub' },
-  { name: 'Melville', href: '/locations/melville', description: 'Support at Home nursing, HCP management and aged care in Melville, Alfred Cove and Myaree.', distance: 'Melville Area' },
+  { name: 'Melville', href: '/locations/melville', description: 'Ask about home nursing and aged care in Melville, Alfred Cove and Myaree.', distance: 'Melville Area' },
   { name: 'Applecross', href: '/locations/applecross', description: 'In-home private nursing visits and post-surgical recovery around Melville, Mount Pleasant and Applecross.', distance: 'Inner South' },
   { name: 'Booragoon', href: '/locations/booragoon', description: 'Post-surgical recovery and wound care near Garden City, Booragoon and Brentwood.', distance: 'Melville Area' },
   { name: 'Fremantle', href: '/locations/fremantle', description: 'Post-hospital transitions and chronic condition management for the Fremantle harbour region.', distance: 'Fremantle Area' },
@@ -78,12 +78,12 @@ const northernAndWesternSuburbs = [
   { name: 'Midland', href: '/locations/midland', description: 'Registered nurse home visits in Midland, Middle Swan, and Guildford.', distance: 'Eastern Corridor' },
 ]
 
-// Regional Western Australia Hubs — High client demand and hospital catchment coverage
+// Regional Western Australia Enquiries — High client demand and hospital catchment coverage
 const regionalWAHubs = [
-  { name: 'Bunbury', href: '/locations/bunbury', description: 'Comprehensive in-home nursing, aged care support & Bunbury Hospital discharge care across Bunbury, Eaton, Australind and Dalyellup.', distance: 'South West Hub' },
-  { name: 'Busselton', href: '/locations/busselton', description: 'In-home clinical care, wound dressings & Support at Home nursing across Busselton, Dunsborough and Geographe Bay.', distance: 'South West Hub' },
-  { name: 'Albany', href: '/locations/albany', description: 'AHPRA registered nurse home care, chronic disease management & Albany Health Campus discharge care in the Great Southern.', distance: 'Great Southern Hub' },
-  { name: 'Geraldton', href: '/locations/geraldton', description: 'Clinical nursing care, sterile wound care & aged care at home across Geraldton, Bluff Point and Wandina.', distance: 'Mid West Hub' },
+  { name: 'Bunbury', href: '/locations/bunbury', description: 'Enquire about nursing visit availability in the Bunbury area before booking.', distance: 'Regional enquiries' },
+  { name: 'Busselton', href: '/locations/busselton', description: 'Enquire about nursing visit availability in the Busselton area before booking.', distance: 'Regional enquiries' },
+  { name: 'Albany', href: '/locations/albany', description: 'Enquire about nursing visit availability in the Albany area before booking.', distance: 'Regional enquiries' },
+  { name: 'Geraldton', href: '/locations/geraldton', description: 'Enquire about nursing visit availability in the Geraldton area before booking.', distance: 'Regional enquiries' },
 ]
 
 const hospitalPartners = [
@@ -124,7 +124,7 @@ export default function LocationsPage() {
 
       <PageHeader
         title="Aged Care & Home Nursing Across Perth"
-        subtitle="A local Gosnells & Perth nursing practice providing aged care at home and registered nurse visits across 52+ WA suburbs and regional hubs."
+        subtitle="A Gosnells-based practice providing home nursing and aged care across metropolitan Perth by arrangement."
         breadcrumbItems={[{ name: 'Locations', href: '/locations' }]}
         label="Perth Metropolitan & WA Coverage"
       />
@@ -194,7 +194,7 @@ export default function LocationsPage() {
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Immediate Care Corridor: Perth&apos;s South-East</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Based at <strong>2232B Albany Hwy, Gosnells</strong>, our Registered Nurses live and operate right in this corridor. Families in these suburbs receive <strong>same-day / 24-hour intake</strong>, maximum schedule flexibility, and zero travel surcharges.
+              Based at <strong>2232B Albany Hwy, Gosnells</strong>, our Registered Nurses live and operate right in this corridor. Phone enquiries and nursing support are available <strong>24/7</strong>. Visit timing depends on assessment and availability.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -271,17 +271,17 @@ export default function LocationsPage() {
         </div>
       </section>
 
-      {/* Regional Western Australia Hubs */}
+      {/* Regional Western Australia Enquiries */}
       <section className="section-py bg-surface border-t border-border">
         <div className="section-container">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-teal-accent/15 border border-teal-accent/30 text-teal-dark text-xs font-bold uppercase tracking-wider mb-3">
-              <span>🌏 Regional Western Australia Care Network</span>
+              <span>🌏 Check Regional Availability</span>
             </div>
-            <h2 className="text-navy font-bold text-2xl md:text-3xl">Regional Western Australia Hubs</h2>
+            <h2 className="text-navy font-bold text-2xl md:text-3xl">Regional Western Australia Enquiries</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Extending professional in-home clinical nursing, Support at Home coordination, and post-hospital recovery care to Western Australia&apos;s primary regional health centres.
+              Our service area is metropolitan Perth. These regional enquiry pages help you check whether a visit can be arranged. They do not represent staffed local offices or confirmed service availability.
             </p>
           </div>
 

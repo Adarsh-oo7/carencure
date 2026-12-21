@@ -28,12 +28,12 @@ export const metadata: Metadata = {
     absolute: 'Perth Home Nursing & Aged Care Services | Care N Cure',
   },
   description:
-    'Nurse-led home care & clinical nursing services in Perth ($110–$160/hr, $0 travel within 50km). Support at Home (0% clinical co-pay), Plan-Managed NDIS, wound care, physio & dietitian. Call 1300 919 663.',
+    'Browse Perth home nursing, aged care, NDIS nursing, wound care, post-hospital care, physiotherapy and dietitian services. Ask about care at home.',
   alternates: { canonical: 'https://carencure.com.au/services' },
   openGraph: {
     title: 'Our Nursing & Aged Care Services | Home Care Perth | Care N Cure',
     description:
-      'Comprehensive nurse-led home care & aged care in Perth. Private nursing, aged care at home, NDIS nursing, wound care, physiotherapy, dietitian & HCP management.',
+      'Explore private nursing, home aged care, NDIS nursing, wound care and allied health across Perth. Check what can be arranged in your suburb.',
     url: 'https://carencure.com.au/services',
   },
 }
@@ -82,7 +82,7 @@ const services = [
     id: 'service-private-nursing',
     title: 'Private Nursing at Home',
     description:
-      'On-demand registered nurse visits for clinical assessments, health monitoring, injections, catheter care, and acute nursing needs.',
+      'Registered nurse visits by arrangement for assessment, health monitoring, injections, and catheter care. This is not an emergency service.',
     href: '/private-nursing',
     image: '/images/services/private-nursing.webp',
     icon: Activity,
@@ -107,9 +107,9 @@ const services = [
   },
   {
     id: 'service-support-at-home',
-    title: 'Support at Home Program',
+    title: 'Support at Home Nursing Guidance',
     description:
-      'Daily living assistance including personal care, domestic support, shopping, and clinical coordination under the Australian Support at Home framework.',
+      'Ask your registered Support at Home provider whether nursing support can be arranged. Private visits can be discussed separately.',
     href: '/support-at-home',
     image: '/images/services/aged-care.webp',
     icon: Home,
@@ -223,6 +223,22 @@ const services = [
     icon: HeartPulse,
   },
   {
+    id: 'service-mobility-support',
+    title: 'Mobility Support at Home',
+    description: 'Explore help with mobility and day-to-day movement at home, with care tailored after assessment.',
+    href: '/mobility-support',
+    image: '/images/services/physiotherapy.webp',
+    icon: PersonStanding,
+  },
+  {
+    id: 'service-hospital-referrals',
+    title: 'Hospital Discharge Nursing & Referrals',
+    description: 'Find the referral route for families, discharge planners, GPs and allied health teams arranging nursing at home.',
+    href: '/hospital-discharge-care-perth',
+    image: '/images/services/post-hospital.webp',
+    icon: HeartPulse,
+  },
+  {
     id: 'service-complex-care',
     title: 'Ongoing Complex Clinical Nursing Support',
     description:
@@ -260,7 +276,7 @@ export default function ServicesPage() {
           <div className="max-w-3xl mx-auto text-center mb-14">
             <p className="section-label mb-2">What We Offer</p>
             <h2 className="text-navy font-bold mb-4">
-              One practice. Every nursing need covered.
+              Find the right home care or nursing service
             </h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed mt-4">
@@ -270,6 +286,16 @@ export default function ServicesPage() {
               workers acting as nurses.
             </p>
           </div>
+
+          <p className="max-w-3xl mx-auto mb-9 text-center text-body text-sm">
+            Check local coverage in{' '}
+            <Link className="text-teal-text font-semibold hover:underline" href="/locations/gosnells">Gosnells</Link>,{' '}
+            <Link className="text-teal-text font-semibold hover:underline" href="/locations/canning-vale">Canning Vale</Link>,{' '}
+            <Link className="text-teal-text font-semibold hover:underline" href="/locations/armadale">Armadale</Link> or{' '}
+            <Link className="text-teal-text font-semibold hover:underline" href="/locations/harrisdale">Harrisdale</Link>. For other areas, see{' '}
+            <Link className="text-teal-text font-semibold hover:underline" href="/locations">Perth service locations</Link> or{' '}
+            <Link className="text-teal-text font-semibold hover:underline" href="/funded-care">check funding pathways</Link> before booking.
+          </p>
 
           {/* Services Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">

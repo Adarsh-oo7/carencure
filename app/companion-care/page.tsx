@@ -9,7 +9,7 @@ import { Smile, ShieldCheck, Heart, Sparkles, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Companion Care & Elderly Support Perth | ★5.0 · RN Team',
+    absolute: 'Companion Care for Older Adults in Perth | Care N Cure',
   },
   description:
     'Nurse-supervised companion care in Perth ($0 travel within 50km). Social support, wellbeing checks, medication reminders & family updates under Support at Home or private care. Call 1300 919 663.',

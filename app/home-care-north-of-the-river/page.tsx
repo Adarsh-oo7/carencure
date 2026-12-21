@@ -43,7 +43,7 @@ const northSuburbs = [
   { name: 'Sorrento & Hillarys (6020)', href: '/locations/sorrento', note: 'Private & Support at Home RNs' },
   { name: 'Inglewood & Maylands (6052)', href: '/locations/inglewood', note: 'Beaufort St Medical Corridor' },
   { name: 'Mount Lawley & Highgate (6050)', href: '/locations/mount-lawley', note: 'Inner North · 24–48h Start' },
-  { name: 'Leederville & North Perth (6007)', href: '/locations/leederville', note: 'Clinical Nursing Visits' },
+  { name: 'Leederville (6007) & North Perth (6006)', href: '/locations/leederville', note: 'Clinical Nursing Visits' },
   { name: 'Wembley & Floreat (6014)', href: '/locations/floreat', note: 'SCGH & Hollywood Recovery' },
 ]
 

@@ -192,6 +192,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-6xl mx-auto">
             {/* Content */}
             <article className="lg:col-span-8 prose max-w-none">
+              {post.slug === 'wound-care-best-practices' && (
+                <aside className="not-prose mb-6 rounded-xl border border-border bg-surface p-4 text-sm">
+                  <p className="text-body">Need a nurse to help with a dressing in Perth? Read about <Link href="/wound-care" className="text-teal-text font-semibold hover:underline">in-home wound care and dressing visits</Link> or <Link href="/contact" className="text-teal-text font-semibold hover:underline">ask about availability</Link>.</p>
+                </aside>
+              )}
               <div className="space-y-5">
                 {contentParagraphs.map((paragraph, index) => {
                   const renderMarkdown = (text: string) => {

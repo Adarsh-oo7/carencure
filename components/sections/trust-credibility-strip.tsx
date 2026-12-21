@@ -29,7 +29,7 @@ export function TrustCredibilityStrip({ compact = false }: TrustCredibilityStrip
               className="inline-flex items-center gap-1.5 bg-white hover:bg-teal-50 text-navy font-bold text-xs px-3.5 py-2.5 rounded-xl border border-border shadow-xs transition-colors whitespace-nowrap"
             >
               <Star className="w-4 h-4 fill-amber-400 text-amber-500 shrink-0" />
-              <span>5.0★ Verified on Google (12 Reviews)</span>
+              <span>Google Business Profile</span>
               <ExternalLink className="w-3.5 h-3.5 text-teal-text shrink-0" />
             </a>
             <a
@@ -70,14 +70,14 @@ export function TrustCredibilityStrip({ compact = false }: TrustCredibilityStrip
           <div className="bg-white p-4 rounded-xl border border-border flex items-start gap-3">
             <Star className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
             <div>
-              <p className="font-bold text-navy text-xs sm:text-sm m-0">AHPRA-Compliant Transparency</p>
+              <p className="font-bold text-navy text-xs sm:text-sm m-0">Clinical Governance</p>
               <p className="text-body text-xs mt-0.5 mb-0">
                 <Link href="/testimonials" className="text-teal-text font-semibold hover:underline">
                   Read clinical governance
                 </Link>{' '}
                 or{' '}
                 <a href={GBP_URL} target="_blank" rel="noopener noreferrer" className="text-teal-text font-semibold hover:underline">
-                  view Google reviews
+                  view our business listing
                 </a>
                 .
               </p>

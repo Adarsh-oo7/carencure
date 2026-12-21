@@ -9,7 +9,7 @@ import { Activity, ShieldCheck, HeartPulse, UserCheck, CheckCircle } from 'lucid
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Registered Nurse Home Visit Perth | ★5.0 · RN Care',
+    absolute: 'Registered Nurse Home Visits in Perth | Care N Cure',
   },
   description:
     'Registered nurse home visits & clinical nursing at home in Perth from $110/hr ($0 travel within 50km) or $0 clinical co-pay via Support at Home & Plan-Managed NDIS. Sterile wounds, catheters & injections. Call 1300 919 663.',

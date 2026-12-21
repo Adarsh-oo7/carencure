@@ -179,7 +179,7 @@ export function HeroSection({
             </div>
             <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <MapPin className="w-4 h-4 text-teal-accent shrink-0" />
-              <span>0% SaH Clinical Co-Pay</span>
+              <span>Funding guidance</span>
             </div>
           </div>
 

@@ -43,10 +43,7 @@ export function Footer() {
                 <Shield className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: 'var(--teal-accent)' }} />
                 <span className="text-white/70">ABN: 87 152 479 362 (ASIC Registered)</span>
               </div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/10 rounded-full text-xs text-teal-accent font-bold mt-1">
-                <span>★ 5.0 Google Rating</span>
-                <span className="text-white/60">(12 Reviews)</span>
-              </div>
+              <a href="https://share.google/TWCuyt9lv2XjOgTxH" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/10 rounded-full text-xs text-teal-accent font-bold mt-1">Google Business Profile</a>
             </div>
           </div>
 
@@ -193,11 +190,11 @@ export function Footer() {
                     href="https://share.google/TWCuyt9lv2XjOgTxH"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Care N Cure Google 5-Star Profile and Reviews"
+                    aria-label="Care N Cure Google Business Profile"
                     className="flex items-center gap-2 text-white/80 hover:text-white transition-colors text-xs font-semibold"
                   >
                     <Star className="w-4 h-4 flex-shrink-0 text-amber-400 fill-amber-400" />
-                    <span>Google 5.0★</span>
+                    <span>Google Business Profile</span>
                   </a>
                   
                   <a

@@ -44,7 +44,6 @@ const AREA_SERVED = [
   'Cockburn Central', 'Success', 'Atwell', 'Bull Creek', 'Leeming',
   'Melville', 'Baldivis', 'Riverton', 'Huntingdale', 'Maddington',
   'Kenwick', 'Beckenham', 'Langford',
-  'Bunbury', 'Busselton', 'Albany', 'Geraldton',
 ]
 
 // ── MedicalOrganization (Homepage primary schema) ──────────────────────────
@@ -83,7 +82,7 @@ export function MedicalBusinessSchema() {
         },
         priceRange: '$$',
         currenciesAccepted: 'AUD',
-        paymentAccepted: 'Cash, Credit Card, Home Care Package, NDIS, DVA',
+        paymentAccepted: 'Cash, Credit Card',
         contactPoint: PHONE_SUPPORT_CONTACT,
         areaServed: {
           '@type': 'GeoCircle',
@@ -93,13 +92,6 @@ export function MedicalBusinessSchema() {
             longitude: 116.0021,
           },
           geoRadius: '50000',
-        },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '5.0',
-          reviewCount: '12',
-          bestRating: '5',
-          worstRating: '1',
         },
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
@@ -398,13 +390,6 @@ export function LocalBusinessSchema() {
       containedInPlace: { '@type': 'State', name: 'Western Australia' },
     })),
     contactPoint: PHONE_SUPPORT_CONTACT,
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '5.0',
-      reviewCount: '12',
-      bestRating: '5',
-      worstRating: '1',
-    },
   }
 
   return (

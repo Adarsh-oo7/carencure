@@ -177,8 +177,8 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <span className="text-xs font-extrabold uppercase tracking-wider text-amber-700">Google Verified</span>
-                      <h4 className="text-navy text-lg font-bold leading-tight">5.0★ Google Profile</h4>
-                      <p className="text-body text-xs mt-0.5">12 Verified Client Reviews</p>
+                      <h4 className="text-navy text-lg font-bold leading-tight">Google Business Profile</h4>
+                      <p className="text-body text-xs mt-0.5">View our business listing and location</p>
                     </div>
                   </a>
 

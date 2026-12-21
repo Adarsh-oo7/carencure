@@ -9,10 +9,10 @@ import { Pill, ShieldCheck, Heart, FileSpreadsheet, CheckCircle } from 'lucide-r
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Medication Management at Home Perth | ★5.0 · RN Care',
+    absolute: 'Medication Management at Home in Perth | Care N Cure',
   },
   description:
-    'Medication management at home in Perth by AHPRA Registered Nurses from $110/hr ($0 travel within 50km) or 0% co-pay under Support at Home clinical care & NDIS. Call 1300 919 663.',
+    'Ask about medication administration and registered nurse visits at home in Perth. Confirm suitability, availability and any funded arrangement before booking.',
   keywords: [
     'medication management at home perth',
     'medication nurse perth',
