@@ -1,25 +1,22 @@
-name: Daily Search Engine Indexing (Google & Bing)
-
+name: Notify IndexNow of changed public pages
 on:
-  schedule:
-    # 18:00 UTC = 2:00 AM Australian Western Standard Time (Perth AWST, UTC+8)
-    - cron: '0 18 * * *'
   workflow_dispatch:
-
+    inputs:
+      changed_urls:
+        description: Exact changed public sitemap URLs, separated by whitespace
+        required: true
+        type: string
+permissions:
+  contents: read
 jobs:
-  index:
-    name: Submit URLs to Google Indexing API & Bing Webmaster
+  notify:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '20'
-
-      - name: Execute automated indexing submission
+      - name: Submit verified changed URLs only
         env:
-          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          CHANGED_URLS: ${{ inputs.changed_urls }}
         run: node scripts/submit-indexing.mjs
