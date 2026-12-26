@@ -9,7 +9,7 @@ import { Phone, Hospital, ClipboardCheck, Pill, Bandage, Activity, ArrowRight, C
 
 const PAGE_TITLE = 'Hospital Discharge Nursing & Referrals | Perth'
 const PAGE_DESC =
-  'Discharged from Fiona Stanley, Armadale, Royal Perth or SCGH? Dedicated Registered Nurse at home within 24–48h ($0 travel): wound care, medication checks & post-op support. Call 1300 919 663.'
+  'Plan nursing care at home after a Perth hospital discharge. Discuss wound dressings, medication checks, discharge instructions and the next available visit.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -59,7 +59,7 @@ const faqs = [
   {
     question: 'How quickly can a nurse visit after my parent leaves hospital?',
     answer:
-      'Referrals are acknowledged within 24 hours, and an in-home Registered Nurse assessment is usually arranged within 24–48 hours. If discharge is happening today or tomorrow, call 1300 919 663 directly so we can prioritise scheduling.',
+      'Contact us before discharge to discuss the proposed return date, nursing needs and appointment availability. Phone enquiries and nursing support are available 24/7; this is not an emergency service.',
   },
   {
     question: 'Do we need a GP or hospital referral?',
@@ -101,7 +101,7 @@ export default function HospitalDischargeCarePage() {
 
       <PageHeader
         title="Hospital Discharge Nursing in Perth"
-        subtitle="A Registered Nurse at home in the critical first days after hospital — so recovery continues safely and readmission is less likely."
+        subtitle="Discuss registered nurse visits, wound care and medication checks after hospital. Confirm availability and care requirements before discharge."
         breadcrumbItems={[
           { name: 'Services', href: '/services' },
           { name: 'Hospital Discharge Nursing', href: '/hospital-discharge-care-perth' },
@@ -191,7 +191,7 @@ export default function HospitalDischargeCarePage() {
               {[
                 'Family, discharge planner, social worker or GP sends the referral (form or phone).',
                 'We acknowledge within 24 hours and confirm consent, address and funding pathway.',
-                'A Registered Nurse visits for a full assessment — usually within 24–48 hours.',
+                'A Registered Nurse assessment may be arranged according to clinical needs and availability.',
                 'A written care plan is agreed, and the same dedicated nurse continues the visits.',
                 'With consent, updates are shared with the GP, surgeon or hospital team.',
               ].map((step, i) => (
@@ -228,7 +228,7 @@ export default function HospitalDischargeCarePage() {
             <div className="p-4 rounded-2xl bg-navy text-white space-y-2.5">
               <p className="text-xs font-bold uppercase tracking-wider text-teal-accent">Families Discharging Today? Skip the Long Form</p>
               <p className="text-xs text-white/85 leading-relaxed">
-                Hospital planners &amp; GPs can use the clinical referral form below. Families returning home can call or WhatsApp an RN directly for 24–48h intake:
+                Hospital planners &amp; GPs can use the clinical referral form below. Families returning home can call or WhatsApp an RN directly to discuss availability:
               </p>
               <div className="flex flex-wrap gap-2">
                 <a href="tel:1300919663" className="inline-flex items-center gap-1.5 rounded-xl bg-teal-accent px-4 py-2 text-xs font-extrabold text-navy">

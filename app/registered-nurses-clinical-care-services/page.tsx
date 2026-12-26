@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: 'Registered Nurse Home Visits in Perth | Care N Cure',
   },
   description:
-    'Registered nurse home visits & clinical nursing at home in Perth from $110/hr ($0 travel within 50km) or $0 clinical co-pay via Support at Home & Plan-Managed NDIS. Sterile wounds, catheters & injections. Call 1300 919 663.',
+    'Registered nurse home visits in Perth for wound dressing, medication, injections and catheter care. Ask about clinical suitability, availability and fees.',
   keywords: [
     'registered nurse home visit perth',
     'clinical nursing at home perth',
@@ -58,7 +58,7 @@ export default function ClinicalCareServices() {
 
 
       <PageHeader
-        title="Registered Nurse Clinical Care Services"
+        title="Registered Nurse Home Visits in Perth"
         subtitle="AHPRA-registered clinical nursing care delivered in the hygiene and comfort of your home."
         breadcrumbItems={[
           { name: 'Services', href: '/services' },

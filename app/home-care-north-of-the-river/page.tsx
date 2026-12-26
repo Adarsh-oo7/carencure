@@ -7,9 +7,9 @@ import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
 import { CheckCircle2, HeartPulse, ShieldCheck, Phone, MapPin, Stethoscope, Clock, MessageCircle } from 'lucide-react'
 
-const PAGE_TITLE = 'Home Care North of the River Perth | In-Home Nursing & Aged Care | Care N Cure'
+const PAGE_TITLE = 'Home Nursing North of the River Perth | Care N Cure'
 const PAGE_DESC =
-  'In-home nursing & aged care north of the river Perth — Joondalup, Joondanna, Scarborough, Duncraig, Karrinyup, Inglewood & Mt Lawley. From $110/hr with $0 travel fees within 50km, 0% SaH co-pay & 24–48h start. Call 1300 919 663.'
+  'Ask about home nursing and aged care in northern Perth, including Joondalup, Joondanna, Scarborough, Duncraig and North Perth. Visits by arrangement.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -66,7 +66,7 @@ const faqs = [
   {
     question: 'Is this residential aged care or in-home support?',
     answer:
-      'Care N Cure delivers 100% in-home nursing and aged care support (we are not a residential aged care facility). One Dedicated Registered Nurse visits your parent at home so they stay safe, independent, and out of nursing homes for as long as possible.',
+      'Care N Cure provides home nursing and may visit clients in residential aged-care facilities by arrangement. We do not operate a residential care home. Ask about clinical suitability and availability.',
   },
 ]
 

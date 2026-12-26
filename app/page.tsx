@@ -22,10 +22,10 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Nursing & Aged Care in Perth | CARE N CURE',
+    absolute: 'Home Nursing Perth | In-Home Aged Care | CARE N CURE',
   },
   description:
-    'Perth home nursing, aged care, wound care and post-hospital support from our Gosnells practice. Visits by arrangement. Phone enquiries 24/7.',
+    'Arrange registered nurse home visits in Perth for aged care, wound dressings and hospital recovery. Based in Gosnells. Call 1300 919 663; enquiries 24/7.',
   keywords: [
     'home care services wa',
     'home care providers perth',
@@ -67,7 +67,7 @@ const homeFaqs = [
     id: 'faq-at-home-nurse',
     question: 'Is there an at-home nurse near me in Perth?',
     answer:
-      'Yes. Care N Cure is a Perth-based in-home nursing practice with AHPRA Registered Nurses visiting clients across the entire metropolitan area — from Joondalup and Rockingham to Armadale, Claremont, and South Perth. No GP referral is needed. Simply call 1300 919 663 and we arrange a clinical intake assessment within 24–48 hours.',
+      'Yes. Care N Cure is a Perth-based in-home nursing practice with AHPRA Registered Nurses visiting clients across the entire metropolitan area — from Joondalup and Rockingham to Armadale, Claremont, and South Perth. You can enquire directly about private nursing without a GP referral. Call 1300 919 663 to discuss appointment availability; some procedures require treating clinician instructions.',
   },
   {
     id: 'faq-aged-care-support',
@@ -97,7 +97,7 @@ const homeFaqs = [
     id: 'faq-how-quickly',
     question: 'How quickly can a nurse visit?',
     answer:
-      'We arrange an initial clinical assessment within 24–48 hours of your enquiry. Depending on your location and scheduling, nursing visits can often begin shortly thereafter. For urgent post-discharge situations, please call us directly on 1300 919 663 and we will prioritise your intake.',
+      'Call 1300 919 663 to discuss the care needed, suburb and visit availability. For planned discharge, contact us in advance with your proposed discharge date. For a medical emergency, call 000.',
   },
   {
     id: 'faq-suburb',
@@ -130,19 +130,19 @@ export default function HomePage() {
 
       <HeroSection
         badge="Nurse-Led Home Care · Perth Metro"
-        headline="Home Care & Nursing Care in Perth by a Dedicated Registered Nurse"
+        headline="Home Nursing & Aged Care at Home in Perth"
         subheadline={
           <div className="space-y-1.5 sm:space-y-2">
             <p className="text-teal-accent text-sm sm:text-lg font-bold tracking-tight">
-              One Client. One Dedicated Nurse Coordinator. 24–48h Home Start.
+              One Dedicated Nurse Coordinator. Home visits by arrangement.
             </p>
             <p className="text-white/90 text-xs sm:text-base leading-relaxed">
-              Nurse-led aged care, wound dressings and support after hospital in Perth. Speak with a registered nurse about your care needs and see our guide to NDIS and Support at Home.
+              Nurse-led aged care, wound dressings, medication support and recovery after hospital. Based in Gosnells, we visit across Perth. Phone enquiries and nursing support are available 24/7; this is not an emergency service.
             </p>
           </div>
         }
         ctaPrimary={{ text: 'Call Nurse Desk: 1300 919 663', href: 'tel:1300919663', isPhone: true }}
-        ctaSecondary={{ text: 'Book Free 24–48h Assessment', href: '/contact' }}
+        ctaSecondary={{ text: 'Request a Nursing Assessment', href: '/contact' }}
       />
 
       {/* Decision Block: What kind of support are you looking for? */}
@@ -152,7 +152,7 @@ export default function HomePage() {
       <section className="bg-teal-50 py-10 border-b border-teal-100" aria-label="Positioning statement">
         <div className="section-container text-center max-w-4xl">
           <p className="text-navy font-semibold text-lg sm:text-xl leading-relaxed">
-            &ldquo;Unlike traditional agencies that rotate casual carers, every Care N Cure client is supported by a dedicated Nurse Coordinator providing regular home visits, clinical oversight, and a single trusted point of contact for both clients and families.&rdquo;
+            A dedicated nurse coordinator is your point of contact for planned visits, clinical oversight and communication with your family and treating team, with consent. Ask about the next available visit.
           </p>
         </div>
       </section>
@@ -160,14 +160,14 @@ export default function HomePage() {
       <TrustBar />
 
       {/* Verified GMB + Transparent Perth Rate Strip */}
-      <section className="py-5 bg-navy text-white border-y border-navy-light/40" aria-label="Verified Perth practice rates and Google rating">
+      <section className="py-5 bg-navy text-white border-y border-navy-light/40" aria-label="Perth practice contact and private nursing rates">
         <div className="section-container flex flex-col lg:flex-row items-center justify-between gap-4 text-center lg:text-left">
           <div className="space-y-1">
             <p className="text-xs font-bold uppercase tracking-wider text-teal-accent">
               Verified Google Business Profile · 2232B Albany Hwy, Gosnells WA
             </p>
             <p className="text-sm sm:text-base font-semibold text-white">
-              Registered Nurse Visits <span className="text-teal-accent">$110–$160/hr</span> (vs $140–$195+/hr WA providers) · <span className="text-teal-accent">$0 Travel</span> (North &amp; South Perth, 50km)
+              Registered Nurse Visits <span className="text-teal-accent">$110–$160/hr</span> · <span className="text-teal-accent">$0 Travel</span> (North &amp; South Perth, 50km)
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
@@ -220,20 +220,20 @@ export default function HomePage() {
               Support at Home, NDIS &amp; Specialist In-Home Nursing Pages
             </h2>
             <p className="text-body text-sm mt-2">
-              Dedicated AHPRA Registered Nurse coordinators across Perth Metro ($110–$160/hr private, $0 clinical co-pay under Support at Home via registered providers, or Plan-Managed &amp; Self-Managed NDIS).
+              Discuss private nursing rates and planned visits. Care N Cure is not a registered Support at Home provider or NDIS plan manager; ask the relevant provider to confirm any funded service and written arrangement first.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
             {[
               { title: 'Support at Home Nursing Perth', desc: 'Ask your registered provider about approved clinical nursing at home.', href: '/support-at-home' },
               { title: 'Plan & Partner-Managed Support at Home', desc: 'Keep your existing registered provider & add dedicated Care N Cure nursing', href: '/support-at-home/plan-managed' },
-              { title: 'Plan-Managed & Self-Managed NDIS', desc: 'Direct Plan Manager invoicing within NDIS Price Limits — $0 gap fees', href: '/ndis-nursing/plan-managed' },
-              { title: 'Wound Care at Home Perth', desc: 'Skip the wound clinic · Sterile dressings, ulcers & stitch removal from $110/hr', href: '/wound-care' },
+              { title: 'Plan-Managed & Self-Managed NDIS', desc: 'Check whether your NDIS plan can cover the requested clinical support', href: '/ndis-nursing/plan-managed' },
+              { title: 'Wound Care at Home Perth', desc: 'Discuss wound dressings, ulcer care and stitch removal at home', href: '/wound-care' },
               { title: 'Medication Management at Home', desc: 'Safe Webster-pak oversight, injections & chronic condition monitoring', href: '/medication-management' },
-              { title: 'Post-Hospital Nursing Care Perth', desc: 'Urgent 24–48h nurse intake from Fiona Stanley, SCGH & Royal Perth', href: '/post-hospital-care' },
+              { title: 'Post-Hospital Nursing Care Perth', desc: 'Discuss discharge instructions and availability before returning home', href: '/post-hospital-care' },
               { title: 'Registered Nurse Home Visits Perth', desc: 'Catheter care, vitals, clinical assessments & GP coordination at home', href: '/registered-nurses-clinical-care-services' },
               { title: 'Elderly Nursing & Aged Care Agency', desc: 'One dedicated RN coordinator for ageing parents across Perth ($0 travel)', href: '/aged-care-at-home-perth' },
-              { title: 'Private Nursing Rates & Comparison', desc: '$110–$160/hr weekday RN vs $140–$195+/hr typical WA providers', href: '/pricing' },
+              { title: 'Private Nursing Rates', desc: 'Weekday RN rates and fees; ask for a written quote', href: '/pricing' },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -286,9 +286,9 @@ export default function HomePage() {
         <div className="section-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start max-w-6xl mx-auto">
             <div className="lg:col-span-5 space-y-5">
-              <p className="section-label">24–48h Perth Nurse Intake</p>
+              <p className="section-label">Perth Nurse Intake</p>
               <h2 id="home-intake-heading" className="text-navy text-2xl sm:text-3xl font-extrabold leading-tight">
-                Book a Free Assessment With a Perth Registered Nurse
+                Request an Assessment With a Perth Registered Nurse
               </h2>
               <p className="text-body text-sm sm:text-base leading-relaxed">
                 Leave your details or call <a href="tel:1300919663" className="text-navy font-bold underline">1300 919 663</a> to speak directly with an AHPRA Registered Nurse Coordinator — no call centres, no GP referral required, and no lock-in contracts.
@@ -300,11 +300,11 @@ export default function HomePage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-                  <span><strong>Support at Home (0% Co-Pay):</strong> Clinical nursing delivered via registered partner &amp; self-managed providers</span>
+                  <span><strong>Support at Home:</strong> Ask your registered provider to approve a clinical service and confirm a written arrangement before booking</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-                  <span><strong>Plan-Managed &amp; Self-Managed NDIS:</strong> Direct Plan Manager billing within NDIS Price Limits</span>
+                  <span><strong>Plan-Managed &amp; Self-Managed NDIS:</strong> Ask your plan manager to confirm whether the requested nursing service can be funded</span>
                 </li>
               </ul>
               <div className="flex flex-wrap gap-2.5 pt-2">
@@ -348,7 +348,7 @@ export default function HomePage() {
 
       <CTASection
         title="Ready to discuss in-home nursing for your family?"
-        description="Call 1300 919 663 to speak directly with our nursing intake team. We arrange comprehensive in-home clinical assessments within 24–48 hours across metropolitan Perth."
+        description="Call 1300 919 663 to speak directly with our nursing intake team. Ask about an in-home clinical assessment and the next available appointment in your suburb."
         secondaryLink={{ text: 'Book a free nurse consultation', href: '/contact' }}
       />
     </>

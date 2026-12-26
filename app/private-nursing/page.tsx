@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     absolute: 'Private Nurse at Home Perth | Care N Cure',
   },
   description:
-    'Private home nursing in Perth for wound care, medication support and recovery after hospital. Speak to a nurse about your suburb, fees and availability. Call 1300 919 663.',
+    'Book a private nursing enquiry in Perth for wound dressings, medication and post-hospital care. Ask a registered nurse about visit availability and fees.',
   keywords: [
     'private nurse perth',
     'private nurse at home perth',
@@ -228,10 +228,10 @@ export default function PrivateNursing() {
                   <h2 className="text-navy text-2xl font-bold">The Dedicated Nurse Advantage: Why Roster Continuity Matters</h2>
                 </div>
                 <p className="text-body leading-relaxed">
-                  Standard nursing agencies in Perth often rely on rotating rosters, sending different temporary or casual nurses on every visit. This constant turnover forces clients to repeat their medical history repeatedly, increases the risk of missed clinical nuances, and disrupts personal comfort.
+                  Standard nursing agencies in Perth often rely on rotating rosters, sending different temporary or casual nurses on every visit. When comparing options, ask who coordinates the care plan, how clinical records are maintained, and who covers planned leave.
                 </p>
                 <p className="text-body leading-relaxed">
-                  Care N Cure operates under a strict <strong>One Dedicated Nurse Coordinator model</strong>. You are assigned a single primary Registered Nurse who conducts your baseline clinical assessment and returns for every scheduled visit. This creates trust, enables early detection of subtle health changes, and provides a direct point of contact for your GP and family. Read more about how our <Link href="/your-dedicated-nurse" className="text-teal-text font-semibold hover:underline">dedicated Nurse Coordinator model</Link> sets us apart.
+                  Care N Cure operates under a strict <strong>One Dedicated Nurse Coordinator model</strong>. A primary Registered Nurse coordinates the initial assessment and planned visits, with suitable backup arrangements when required. This creates trust, enables early detection of subtle health changes, and provides a direct point of contact for your GP and family. Read more about how our <Link href="/your-dedicated-nurse" className="text-teal-text font-semibold hover:underline">dedicated Nurse Coordinator model</Link> sets us apart.
                 </p>
               </div>
 

@@ -152,7 +152,7 @@ export function HeroSection({
           </div>
 
           <p className="text-[11.5px] sm:text-xs text-teal-100/90 font-medium mb-3.5 sm:mb-4 leading-snug">
-            No GP referral required · Speak directly with a Registered Nurse ·{' '}
+            Private enquiries accepted · Speak with a Registered Nurse ·{' '}
             <a
               href="https://wa.me/61481748516?text=Hi%20Care%20N%20Cure%2C%20I%20would%20like%20to%20enquire%20about%20in-home%20nursing%20care%20in%20Perth."
               target="_blank"
@@ -175,7 +175,7 @@ export function HeroSection({
             </div>
             <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <Clock className="w-4 h-4 text-teal-accent shrink-0" />
-              <span>24–48h Home Start</span>
+              <span>Visits by Arrangement</span>
             </div>
             <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <MapPin className="w-4 h-4 text-teal-accent shrink-0" />

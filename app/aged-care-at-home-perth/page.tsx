@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     absolute: 'Aged Care at Home in Perth | Care N Cure',
   },
   description:
-    'Nurse-led aged care agency & in-home nursing in Perth from $110/hr ($0 travel within 50km). Support at Home (0% clinical co-pay via approved providers) & elderly care. Call 1300 919 663.',
+    'Arrange aged care at home in Perth: nurse visits, medication support and personal care for older people. Based in Gosnells. Ask about fees and availability.',
   keywords: [
     'aged care agency perth',
     'elderly nursing care perth',
@@ -54,12 +54,12 @@ const faqs = [
   {
     question: 'Is Care N Cure an aged care agency in Perth?',
     answer:
-      'Yes, Care N Cure is a nurse-led aged care agency and in-home care provider headquartered in Gosnells (2232B Albany Hwy) serving families within 50km across metropolitan Perth. Unlike typical aged care agencies that send rotating carers with varying skill levels, our agency matches your elderly parent with one dedicated Registered Nurse coordinator who personally manages their clinical care, talks with their GP, and visits on a predictable schedule.',
+      'Yes, Care N Cure is a nurse-led aged care agency and in-home care provider headquartered in Gosnells (2232B Albany Hwy) serving families within 50km across metropolitan Perth. Our dedicated Registered Nurse coordinator helps plan visits and, with consent, communicate with your parent’s GP. Care N Cure does not operate residential accommodation or manage Support at Home funding.',
   },
   {
     question: 'Why choose a nurse-led aged care agency over a standard care provider?',
     answer:
-      'Standard agencies typically send rotating support workers with varying experience. At Care N Cure, every family is assigned One Dedicated Registered Nurse Coordinator. Your coordinator oversees clinical health, coordinates with your parent’s GP and specialists, monitors chronic conditions, administers medications, dresses complex wounds, and provides a continuous trusted relationship for your family.',
+      'Ask any provider who will oversee nursing and how they handle changes in staffing. At Care N Cure, the dedicated nurse coordinator is your contact for clinical oversight. Your coordinator oversees clinical health, coordinates with your parent’s GP and specialists, monitors chronic conditions, administers medications, dresses complex wounds, and provides a continuous trusted relationship for your family.',
   },
   {
     question: 'Home Care Packages changed to Support at Home — what does that mean for us?',
@@ -74,7 +74,7 @@ const faqs = [
   {
     question: 'Can private nursing care start immediately while we wait for My Aged Care approval?',
     answer:
-      'Absolutely. Assessments and funding can take months. Many Perth families engage Care N Cure for private in-home nursing or personal care on an interim basis, then continue with the same nurse once their Support at Home budget is assigned.',
+      'Private nursing may be arranged while you wait for a funded care assessment. Ask about your suburb, clinical needs, next available visit and a written quote. A later funded arrangement must be agreed with your registered provider.',
   },
 ]
 
@@ -95,13 +95,13 @@ export default function AgedCareAtHomePerthPage() {
 
       {/* Page Header */}
       <PageHeader
-        title="Aged Care Agency in Perth — Nurse-Led In-Home Care"
+        title="Aged Care at Home in Perth — Nurse-Led Support"
         subtitle="Nurse-led aged care and private nursing for families in Perth. Ask about your suburb, visit availability and fees before booking."
         breadcrumbItems={[
           { name: 'Services', href: '/services' },
           { name: 'Aged Care Agency Perth', href: '/aged-care-at-home-perth' },
         ]}
-        label="Nurse-Led Aged Care Agency"
+        label="Nurse-Led Aged Care at Home"
       />
 
       {/* Hero Family Intent Section */}
@@ -123,7 +123,7 @@ export default function AgedCareAtHomePerthPage() {
               </p>
 
               <p className="text-body text-base leading-relaxed">
-                <strong>Care N Cure Nursing Care Services</strong> brings high-level, clinical-grade care into your family’s home across Perth from our Gosnells headquarters. <strong>We provide in-home care only (we are not a residential nursing home or accommodation facility)</strong> — keeping your loved one in their own home under our <em>Your Dedicated Nurse™</em> model with one qualified Registered Nurse coordinator.
+                <strong>Care N Cure Nursing Care Services</strong> brings high-level, clinical-grade care into your family’s home across Perth from our Gosnells headquarters. <strong>We visit clients in their homes and, by arrangement, in residential aged-care facilities; we do not operate a residential facility or accommodation</strong> — supporting your loved one under our <em>Your Dedicated Nurse™</em> model with one qualified Registered Nurse coordinator.
               </p>
 
               {/* High-Converting Direct RN Intake Callout */}
@@ -160,7 +160,7 @@ export default function AgedCareAtHomePerthPage() {
                     <h3 className="font-bold text-navy text-sm">One Dedicated Nurse</h3>
                   </div>
                   <p className="text-xs text-body">
-                    The same AHPRA Registered Nurse visits each time, knowing your parent’s history, routines, and preferences intimately.
+                    A dedicated Registered Nurse coordinator helps organise visits and becomes familiar with your parent’s care needs and preferences.
                   </p>
                 </div>
 
@@ -170,7 +170,7 @@ export default function AgedCareAtHomePerthPage() {
                     <h3 className="font-bold text-navy text-sm">Support at Home &amp; Private</h3>
                   </div>
                   <p className="text-xs text-body">
-                    Works with Support at Home budgets (formerly Home Care Packages), private pay, NDIS and DVA. No participant contribution for clinical nursing under Support at Home.
+                    Ask your registered Support at Home provider or NDIS plan manager to confirm funding eligibility and agree an arrangement before booking. Private visits have separate fees.
                   </p>
                 </div>
 
@@ -358,10 +358,10 @@ export default function AgedCareAtHomePerthPage() {
           <div className="text-center max-w-2xl mx-auto mb-10">
             <p className="section-label">Choosing an Aged Care Provider in Perth</p>
             <h2 className="text-navy text-2xl sm:text-3xl font-extrabold mt-1">
-              Large Aged Care Agency or Local Nurse-Led Team?
+              What to Ask When Choosing Aged Care at Home
             </h2>
             <p className="text-body text-sm mt-3">
-              Perth families searching for aged care usually compare a few big providers with smaller local teams. Here is an honest comparison to help you decide.
+              Compare the care you need, who will coordinate it, appointment availability and a clear written fee quote before making a decision.
             </p>
           </div>
           <div className="overflow-x-auto max-w-4xl mx-auto rounded-xl border border-border">
@@ -369,35 +369,35 @@ export default function AgedCareAtHomePerthPage() {
               <thead className="bg-surface text-navy">
                 <tr>
                   <th scope="col" className="text-left p-3 sm:p-4 font-bold">What families ask</th>
-                  <th scope="col" className="text-left p-3 sm:p-4 font-bold">Typical large agency</th>
+                  <th scope="col" className="text-left p-3 sm:p-4 font-bold">What to confirm with a provider</th>
                   <th scope="col" className="text-left p-3 sm:p-4 font-bold text-teal-text">Care N Cure (Perth)</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-border text-body">
                 <tr>
                   <td className="p-4 font-semibold text-navy">Who visits Mum?</td>
-                  <td className="p-4">Whoever is rostered that week</td>
-                  <td className="p-4">The same dedicated Registered Nurse</td>
+                  <td className="p-4">Who is responsible for your care plan?</td>
+                  <td className="p-4">A dedicated Registered Nurse coordinator</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-navy">Who do I call?</td>
-                  <td className="p-4">A central call centre</td>
+                  <td className="p-4">Who is the family contact?</td>
                   <td className="p-4">Your nurse coordinator, directly</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-navy">How fast can care start?</td>
-                  <td className="p-4">Often a waitlist for new clients</td>
+                  <td className="p-4">When is an assessment available?</td>
                   <td className="p-4">Ask about the next assessment</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-navy">Clinical skills</td>
-                  <td className="p-4">Mostly support workers, nurses on request</td>
+                  <td className="p-4">Which tasks need a Registered Nurse?</td>
                   <td className="p-4">AHPRA Registered Nurses for clinical care</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-navy">Waiting for My Aged Care?</td>
-                  <td className="p-4">Usually need funding first</td>
-                  <td className="p-4">Start privately now, keep the same nurse later</td>
+                  <td className="p-4">Understand funding eligibility and private fees</td>
+                  <td className="p-4">Ask about private visits and check future funding with your registered provider</td>
                 </tr>
               </tbody>
             </table>
@@ -409,7 +409,7 @@ export default function AgedCareAtHomePerthPage() {
               <li>Funding is now one of <strong>eight classifications</strong>, managed as <strong>quarterly budgets</strong>.</li>
               <li><strong>Clinical care</strong> (such as registered nursing) has <strong>no participant contribution</strong>.</li>
               <li>CHSP is separate from Support at Home. Ask My Aged Care which programme applies to you.</li>
-              <li>Start with <strong>My Aged Care: 1800 200 422</strong>. Waiting? We can start private visits now.</li>
+              <li>Start with <strong>My Aged Care: 1800 200 422</strong>. Ask us about private nursing while you wait.</li>
             </ul>
             <Link href="/support-at-home" className="inline-flex items-center gap-1 mt-3 text-teal-text font-bold hover:underline">
               Full Support at Home guide <ArrowRight className="w-3.5 h-3.5" />

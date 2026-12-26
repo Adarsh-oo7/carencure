@@ -9,10 +9,10 @@ import { Bandage, ShieldAlert, Award, Stethoscope, CheckCircle } from 'lucide-re
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'In-Home Wound Care Perth | Skip the Wound Clinic',
+    absolute: 'Wound Care at Home Perth | Wound Dressing Nurse',
   },
   description:
-    'Benefits of private wound care at home vs Perth wound clinics: zero painful travel, lower infection risk & same AHPRA RN every visit. Stitches removal & ulcers from $110/hr ($0 travel). Call 1300 919 663.',
+    'Arrange wound dressing and stitch or staple removal at home in Perth with a registered nurse, subject to clinical instructions. Call 1300 919 663.',
   keywords: [
     'wound care nurse perth',
     'wound dressing near me',
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     question: 'What are the benefits of in-home wound care vs an outpatient wound clinic?',
-    answer: 'In-home wound care minimizes painful travel, avoids crowded hospital waiting rooms where infection risks are elevated, and allows assessment in your own clean home environment. Furthermore, having a dedicated Registered Nurse evaluate your wound sequentially ensures subtle healing changes or early infections are caught promptly.',
+    answer: 'A suitable home visit can reduce travel to a clinic and allow a registered nurse to assess your wound and review the dressing plan. Your nurse will discuss concerns with your treating team as appropriate. Home care is not suitable for every wound.',
   },
   {
     question: 'How often does a wound dressing need changing?',
@@ -89,7 +89,7 @@ export default function WoundCare() {
 
 
       <PageHeader
-        title="Wound Care & Dressing at Home"
+        title="Wound Care & Wound Dressing at Home in Perth"
         subtitle="Sterile, professional wound management, staple removal, and ulcer therapy in the comfort of your home."
         breadcrumbItems={[
           { name: 'Services', href: '/#services' },
@@ -272,7 +272,7 @@ export default function WoundCare() {
       <TrustCredibilityStrip />
 
       <CTASection
-        title="Need a wound dressing change? Avoid long hospital queues."
+        title="Need to arrange wound dressing care at home?"
         description="Our registered nurses carry out home visits across all Perth suburbs, saving you painful trips and hours of waiting in medical clinics."
         secondaryLink={{ text: 'Call Us Now', href: '/contact' }}
       />

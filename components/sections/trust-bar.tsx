@@ -27,8 +27,8 @@ const trustItems = [
   },
   {
     icon: Clock,
-    label: 'Rapid 24–48h Assessment',
-    sub: 'Fast clinical intake across Perth',
+    label: 'Phone Enquiries 24/7',
+    sub: 'Ask about the next available assessment',
     id: 'trust-intake',
     iconColor: '#0D9488',
   },
