@@ -143,6 +143,15 @@ export default function HomePage() {
         }
         ctaPrimary={{ text: 'Call Nurse Desk: 1300 919 663', href: 'tel:1300919663', isPhone: true }}
         ctaSecondary={{ text: 'Request a Nursing Assessment', href: '/contact' }}
+        locationAddress={{
+          street: '2232B Albany Hwy',
+          locality: 'Gosnells',
+          region: 'WA',
+          postalCode: '6110',
+          areaNote: 'Perth Metro (50km)',
+          href: '/locations/gosnells',
+        }}
+        abn="87 152 479 362"
       />
 
       {/* Decision Block: What kind of support are you looking for? */}

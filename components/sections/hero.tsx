@@ -12,6 +12,15 @@ interface HeroProps {
   ctaPrimary?: { text: string; href: string; isPhone?: boolean };
   ctaSecondary?: { text: string; href: string; isPhone?: boolean };
   badge?: string;
+  locationAddress?: {
+    street: string;
+    locality: string;
+    region: string;
+    postalCode: string;
+    areaNote?: string;
+    href?: string;
+  };
+  abn?: string;
 }
 
 export function HeroSection({
@@ -20,6 +29,8 @@ export function HeroSection({
   ctaPrimary,
   ctaSecondary,
   badge,
+  locationAddress,
+  abn,
 }: HeroProps) {
   return (
     <section
@@ -118,6 +129,7 @@ export function HeroSection({
             {ctaPrimary && (
               <a
                 href={PHONE_HREF}
+                itemProp="telephone"
                 onClick={() => trackPhoneClick('hero_primary')}
                 className="inline-flex btn-phone cursor-pointer items-center justify-center gap-2 h-[46px] sm:h-[48px] text-[14px] sm:text-[15px] font-extrabold px-4 sm:px-5 rounded-xl shadow-xl transition-all duration-200 hover:scale-[1.02] active:scale-95 whitespace-nowrap"
                 id="hero-call-cta"
@@ -182,6 +194,43 @@ export function HeroSection({
               <span>Funding guidance</span>
             </div>
           </div>
+
+          {/* Verified Practice HQ Address & ABN (Credibility + Local SEO Microdata) */}
+          {(locationAddress || abn) && (
+            <div className="mt-2.5 flex flex-wrap items-center gap-x-3.5 gap-y-1.5 px-3 py-2 rounded-xl bg-navy-dark/80 border border-white/15 backdrop-blur-md text-[11px] sm:text-xs text-white/95 max-w-[540px] shadow-xs">
+              {locationAddress && (
+                <Link
+                  href={locationAddress.href || '/locations'}
+                  className="inline-flex items-center gap-1.5 hover:text-teal-accent transition-colors font-medium min-w-0"
+                  itemProp="address"
+                  itemScope
+                  itemType="https://schema.org/PostalAddress"
+                >
+                  <MapPin className="w-3.5 h-3.5 text-teal-accent shrink-0" />
+                  <span>
+                    <span itemProp="streetAddress">{locationAddress.street}</span>,{' '}
+                    <span itemProp="addressLocality">{locationAddress.locality}</span>{' '}
+                    <span itemProp="addressRegion">{locationAddress.region}</span>{' '}
+                    <span itemProp="postalCode">{locationAddress.postalCode}</span>
+                    {locationAddress.areaNote && (
+                      <span className="text-white/75"> · {locationAddress.areaNote}</span>
+                    )}
+                  </span>
+                </Link>
+              )}
+              {locationAddress && abn && (
+                <span className="hidden sm:inline text-white/30" aria-hidden="true">|</span>
+              )}
+              {abn && (
+                <span className="inline-flex items-center gap-1.5 font-semibold text-teal-accent whitespace-nowrap">
+                  <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
+                  <span>
+                    ABN: <span itemProp="taxID">{abn}</span>
+                  </span>
+                </span>
+              )}
+            </div>
+          )}
 
         </div>
       </div>
