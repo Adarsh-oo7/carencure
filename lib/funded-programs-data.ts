@@ -77,5 +77,107 @@ export const NURSING_HOME_CARE_CAPABILITIES: { label: string; href?: string }[] 
   { label: 'Nursing education and support for families and carers', href: '/respite-care-perth' },
 ]
 
+export interface FundedLevelSlide {
+  id: string
+  category: 'sah' | 'ndis' | 'other'
+  badge: string
+  title: string
+  summary: string
+  highlights: string[]
+  href: string
+  ctaLabel: string
+}
+
+export const FUNDED_LEVEL_SLIDES: FundedLevelSlide[] = [
+  {
+    id: 'slide-sah-1-2',
+    category: 'sah',
+    badge: 'Support at Home · Levels 1–2',
+    title: 'Classifications 1 & 2 — Entry Clinical Support',
+    summary:
+      'Periodic Registered Nurse assessments, vitals tracking, medication checks, and preventive home care oversight.',
+    highlights: ['Baseline RN wellness & skin checks', 'GP handover updates', 'Check arrangement with your registered provider'],
+    href: '/support-at-home/clinical-nursing',
+    ctaLabel: 'Levels 1–2 Guide',
+  },
+  {
+    id: 'slide-sah-3-4',
+    category: 'sah',
+    badge: 'Support at Home · Levels 3–4',
+    title: 'Classifications 3 & 4 — Ongoing Home Nursing',
+    summary:
+      'Regular RN visits for chronic disease monitoring, Webster-pak safety, injections, and mobility support.',
+    highlights: ['Chronic diabetes, cardiac & respiratory checks', 'Dressing & medication supervision', 'Consistent Dedicated RN Coordinator'],
+    href: '/support-at-home',
+    ctaLabel: 'Levels 3–4 Details',
+  },
+  {
+    id: 'slide-sah-5-6',
+    category: 'sah',
+    badge: 'Support at Home · Levels 5–6',
+    title: 'Classifications 5 & 6 — Complex Clinical Care',
+    summary:
+      'Higher-frequency sterile wound care, catheter & continence nursing, and post-hospital recovery coordination.',
+    highlights: ['Complex surgical & ulcer dressings', 'IDC / SPC catheter & stoma oversight', 'Post-discharge GP liaison'],
+    href: '/support-at-home/clinical-nursing',
+    ctaLabel: 'Levels 5–6 Nursing',
+  },
+  {
+    id: 'slide-sah-7-8',
+    category: 'sah',
+    badge: 'Support at Home · Levels 7–8',
+    title: 'Classifications 7 & 8 — High-Acuity Coordination',
+    summary:
+      'Dedicated Registered Nurse oversight for intensive daily health needs, restorative care, and end-of-life comfort.',
+    highlights: ['End-of-life & dementia clinical support', 'Restorative & falls-prevention nursing', 'Self-managed & partner provider checks'],
+    href: '/support-at-home/self-managed',
+    ctaLabel: 'Levels 7–8 Pathways',
+  },
+  {
+    id: 'slide-ndis-plan',
+    category: 'ndis',
+    badge: 'NDIS · Plan & Self-Managed',
+    title: 'NDIS Plan-Managed & Self-Managed Nursing',
+    summary:
+      'Disability-Related Health Supports from Core or Capacity Building budgets where unregistered providers are permitted.',
+    highlights: ['Itemised invoices for your Plan Manager', 'Consistent nurse for sensory needs', 'Confirm plan rules before booking'],
+    href: '/ndis-nursing/plan-managed',
+    ctaLabel: 'Plan-Managed NDIS',
+  },
+  {
+    id: 'slide-ndis-complex',
+    category: 'ndis',
+    badge: 'NDIS · High-Intensity',
+    title: 'NDIS Catheter, PEG, Bowel, Insulin & Wounds',
+    summary:
+      'AHPRA Registered Nurses trained in complex clinical procedures and support-worker training at home in Perth.',
+    highlights: ['SPC/IDC catheter, PEG/PEJ & complex bowel care', 'Diabetes insulin & pressure injury plans', 'Written care plans & coordinator updates'],
+    href: '/ndis-nursing',
+    ctaLabel: 'NDIS Clinical Care',
+  },
+  {
+    id: 'slide-ndis-sc',
+    category: 'ndis',
+    badge: 'NDIS · Coordinators',
+    title: 'For Support Coordinators & Discharge Teams',
+    summary:
+      'Fast clinical assessments, clear quotes aligned with NDIS Price Limits, and dependable follow-through across Perth.',
+    highlights: ['Core & Capacity Building nursing quotes', 'Clear clinical reports for plan reviews', 'Serving North & South of the River'],
+    href: '/ndis-nursing/support-coordinators',
+    ctaLabel: 'Coordinator Referrals',
+  },
+  {
+    id: 'slide-other-programs',
+    category: 'other',
+    badge: 'CHSP · DVA · Insurers · Private',
+    title: 'CHSP, DVA, Workers Comp, MVA & Private Nursing',
+    summary:
+      'Ask your GP, insurer, or registered CHSP provider about funded approvals, or arrange private RN visits from $110/hr.',
+    highlights: ['CHSP entry-level & DVA pathway info', 'Workers Compensation & Motor Injury claims', 'Private RN visits with $0 travel (50km)'],
+    href: '/funded-care',
+    ctaLabel: 'Compare All Pathways',
+  },
+]
+
 export const FUNDED_CARE_DISCLAIMER =
   'Services are subject to individual eligibility, funding approval, referral requirements and applicable provider registration, accreditation or contracting arrangements.'

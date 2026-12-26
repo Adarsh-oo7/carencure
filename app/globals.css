@@ -495,11 +495,25 @@
 
   /* Marquee/Sliding Text Animation */
   .animate-marquee {
-    animation: marquee-scroll 35s linear infinite;
+    animation: marquee-scroll 38s linear infinite;
   }
   
   .group-marquee:hover .animate-marquee {
     animation-play-state: paused;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-marquee {
+      animation: none;
+    }
   }
 
   @keyframes marquee-scroll {

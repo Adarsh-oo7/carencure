@@ -16,6 +16,7 @@ import {
   NURSING_HOME_CARE_CAPABILITIES,
   FUNDED_CARE_DISCLAIMER,
 } from '@/lib/funded-programs-data'
+import { FundedLevelsSlider } from '@/components/sections/funded-levels-slider'
 
 const PROGRAM_ICONS = [
   ShieldCheck,
@@ -85,6 +86,41 @@ export function FundedCareSection() {
                 </Link>
               )
             })}
+          </div>
+        </div>
+
+        {/* Interactive Horizontal Slider: Support at Home Levels (1–8), NDIS & Approved Pathways */}
+        <div>
+          <div className="text-center max-w-2xl mx-auto mb-5">
+            <p className="section-label mb-1">Slide Across Classifications &amp; Funding Tiers</p>
+            <h3 className="text-navy font-bold text-xl sm:text-2xl">
+              Support at Home Levels (1–8) &amp; NDIS Care Pathways
+            </h3>
+          </div>
+          <FundedLevelsSlider />
+        </div>
+
+        {/* Continuous Clinical Services Marquee Slider */}
+        <div className="mb-10 bg-white rounded-2xl border border-border p-4 sm:p-5 overflow-hidden group-marquee shadow-xs" aria-label="Sliding overview of all nursing and home care services">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-teal-text text-center mb-3">
+            Everything Our Perth Registered Nurses Deliver at Home (Hover to Pause · Click Any Service)
+          </p>
+          <div className="flex overflow-hidden">
+            {[0, 1].map((dup) => (
+              <div key={dup} className="flex shrink-0 items-center gap-3 pr-3 animate-marquee" aria-hidden={dup === 1}>
+                {NURSING_HOME_CARE_CAPABILITIES.map((item) => (
+                  <Link
+                    key={`${dup}-${item.label}`}
+                    href={item.href || '/services'}
+                    tabIndex={dup === 1 ? -1 : undefined}
+                    className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface border border-border hover:border-teal-accent hover:bg-teal-subtle/40 text-xs font-semibold text-navy whitespace-nowrap transition-colors shrink-0"
+                  >
+                    <CheckCircle2 className="w-3.5 h-3.5 text-teal-text shrink-0" />
+                    <span>{item.label}</span>
+                  </Link>
+                ))}
+              </div>
+            ))}
           </div>
         </div>
 
