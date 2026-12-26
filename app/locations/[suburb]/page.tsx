@@ -697,6 +697,18 @@ const priorityLocalIntent: Record<string, { title: string; description: string; 
     text: 'Melville residents can enquire about private home nursing and support for an ageing parent. If you have a Support at Home budget, your registered provider must confirm an approved clinical service and written arrangement before any funded visit.',
     service: '/support-at-home', label: 'How Support at Home nursing is arranged',
   },
+  como: {
+    title: 'Aged Care & Home Nursing Como WA | Care N Cure',
+    description: 'In-home aged care & registered nurse visits across Como, Manning & Salter Point. Wound care, medication support & hospital recovery. Call 1300 919 663.',
+    text: 'Como, Manning, and Salter Point residents can enquire about one-on-one Registered Nurse home visits for medication safety, wound dressings, and aged care support by arrangement.',
+    service: '/aged-care-at-home-perth', label: 'Aged care nursing in Perth',
+  },
+  applecross: {
+    title: 'Aged Care & Private Nurse Applecross WA | Care N Cure',
+    description: 'Private Registered Nurse visits & in-home aged care across Applecross, Mount Pleasant & Ardross. Wound care, medication checks & recovery. Call 1300 919 663.',
+    text: 'Applecross families can arrange private home nursing visits, post-hospital recovery checks, and ongoing clinical support for older parents alongside local GPs.',
+    service: '/private-nursing', label: 'Private nursing at home',
+  },
 }
 
 // Resolve metadata dynamically

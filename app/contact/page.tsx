@@ -7,10 +7,10 @@ import { MedicalBusinessSchema } from '@/components/schema'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Contact Care N Cure Perth | 1300 919 663 | Nurse Intake & Enquiries',
+    absolute: 'Contact Care N Cure Perth | 1300 919 663 · Gosnells HQ',
   },
   description:
-    'Contact Care N Cure Nursing Care Services on 1300 919 663, WhatsApp or online enquiry. Headquartered at 2232B Albany Hwy, Gosnells WA. Nurse acknowledgment within 24h; 24–48h assessments across Perth.',
+    'Contact Care N Cure Nursing Care Services (ABN 87 152 479 362) on 1300 919 663, WhatsApp or online form. Based at 2232B Albany Hwy, Gosnells WA 6110 serving Perth Metro.',
   keywords: [
     'care n cure contact',
     'care n cure nursing phone number',

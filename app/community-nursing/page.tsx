@@ -20,10 +20,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Community Nursing at Home in Perth',
+    absolute: 'Community Nursing & Home RNs Perth | Care N Cure',
   },
   description:
-    'Clinical nursing & community nursing at home in Perth from AHPRA Registered Nurses. Wound care, medication management, catheter care & chronic disease monitoring under Support at Home ($0 clinical co-pay), Plan-Managed NDIS, or $110/hr private.',
+    'Community nursing & clinical nursing at home in Perth by AHPRA Registered Nurses. Wound care, medication support, catheter care & chronic monitoring ($110/hr private or check funded eligibility). Call 1300 919 663.',
   keywords: [
     'clinical nursing at home perth',
     'community nursing perth',
