@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Wound Care Nurse Perth | In-Home Wound Dressing & Stitch Removal | Care N Cure',
     description:
-      'AHPRA Registered Nurses for sterile wound dressing changes, removal of stitches & staples, diabetic ulcer care & pressure injury management at home across Perth. $0 travel within 50km.',
+      'AHPRA Registered Nurses for sterile wound dressing changes, removal of stitches & staples, diabetic ulcer care & pressure injury management at home across Perth. RN visits starting $80*.',
     url: 'https://carencure.com.au/wound-care',
     type: 'website',
     siteName: 'Care N Cure Nursing Care Services',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Wound Care Nurse Perth | In-Home Wound Dressing | Care N Cure',
-    description: 'AHPRA Registered Nurses for sterile wound dressing, stitch removal & wound management at home across Perth from $110/hr.',
+    description: 'AHPRA Registered Nurses for sterile wound dressing, stitch removal & wound management at home across Perth starting $80*.',
   },
 }
 

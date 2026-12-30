@@ -95,9 +95,9 @@ const hospitalPartners = [
 
 const locationFaqs = [
   {
-    question: 'Do you charge extra travel fees across Perth suburbs?',
+    question: 'Which Perth suburbs do you visit and how are visit fees quoted?',
     answer:
-      'No. From our practice headquarters at 2232B Albany Hwy, Gosnells WA 6110, we provide $0 travel surcharge visits within a 50km metropolitan Perth radius — including Harrisdale, Piara Waters, Canning Vale, Southern River, Armadale, Byford, Fremantle, South Perth, Subiaco, Nedlands, and Joondalup.',
+      'From our practice headquarters at 2232B Albany Hwy, Gosnells WA 6110, we visit suburbs within a 50km metropolitan Perth radius — including Harrisdale, Piara Waters, Canning Vale, Southern River, Armadale, Byford, Fremantle, South Perth, Subiaco, Nedlands, and Joondalup. Registered Nursing visits start from $80*, and any applicable visit, duration, and travel terms are confirmed in a written quote before care starts.',
   },
   {
     question: 'How fast can a Registered Nurse visit my Perth home?',
@@ -139,7 +139,7 @@ export default function LocationsPage() {
               </span>
               <h3 className="text-lg md:text-xl font-bold text-white">Need an At-Home Nurse or Aged Care in Your Suburb?</h3>
               <p className="text-xs md:text-sm text-slate-300">
-                AHPRA Registered Nurses visit your home directly. No GP referral needed · Zero travel fees within 50km · 24–48h assessment.
+                AHPRA Registered Nurses visit your home directly. No GP referral needed · RN visits starting $80* · 24–48h assessment.
               </p>
             </div>
             <div className="flex items-center gap-3 shrink-0">
@@ -345,12 +345,12 @@ export default function LocationsPage() {
         <div className="section-container max-w-5xl space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-6 space-y-4">
-              <p className="section-label">50km Zero-Travel Zone · Perth WA</p>
+              <p className="section-label">50km Perth Metro Service Area · Perth WA</p>
               <h2 className="text-navy text-2xl sm:text-3xl font-bold">
                 How In-Home Nursing &amp; Funded Care Work Across Perth Suburbs
               </h2>
               <p className="text-body text-sm leading-relaxed">
-                Every suburb in our metropolitan network receives one named AHPRA Registered Nurse Coordinator rather than rotating agency casuals. Whether your loved one lives 10 minutes from our Gosnells hub in <Link href="/locations/harrisdale" className="text-teal-text font-semibold underline">Harrisdale</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold underline">Canning Vale</Link>, <Link href="/locations/piara-waters" className="text-teal-text font-semibold underline">Piara Waters</Link>, or <Link href="/locations/southern-river" className="text-teal-text font-semibold underline">Southern River</Link>, or coastal in Fremantle, Cottesloe, and Joondalup, clinical quality and hourly rates remain identical with <strong>$0 travel surcharge</strong> within 50km.
+                Every suburb in our metropolitan network receives one named AHPRA Registered Nurse Coordinator rather than rotating agency casuals. Whether your loved one lives 10 minutes from our Gosnells hub in <Link href="/locations/harrisdale" className="text-teal-text font-semibold underline">Harrisdale</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold underline">Canning Vale</Link>, <Link href="/locations/piara-waters" className="text-teal-text font-semibold underline">Piara Waters</Link>, or <Link href="/locations/southern-river" className="text-teal-text font-semibold underline">Southern River</Link>, or coastal in Fremantle, Cottesloe, and Joondalup, you receive the same nurse-led clinical standard with transparent upfront written quotes across our 50km metro radius.
               </p>
               <div className="flex flex-wrap gap-2 pt-1">
                 {[

@@ -45,7 +45,7 @@ export function CtaUncertaintyReducer() {
           <div>
             <p className="text-navy font-bold text-sm">How much does it cost?</p>
             <p className="text-body text-xs leading-relaxed mt-1">
-              Standard weekday clinical visits typically range from $110 to $160/hr. Final quotes depend on care complexity.{' '}
+              Registered Nursing visits start from $80*. Final quotes depend on visit duration, clinical complexity, timing, and suburb.{' '}
               <Link href="/pricing" className="text-teal-text underline font-semibold hover:text-navy">
                 View pricing schedule
               </Link>.
@@ -60,7 +60,7 @@ export function CtaUncertaintyReducer() {
           <div>
             <p className="text-navy font-bold text-sm">Where do you visit?</p>
             <p className="text-body text-xs leading-relaxed mt-1">
-              We visit throughout metropolitan Perth and Armadale within our 50km service radius, with no travel surcharges.
+              We visit throughout metropolitan Perth and Armadale within our 50km service radius, with visit and travel terms confirmed upfront.
             </p>
           </div>
         </div>

@@ -187,10 +187,10 @@ export default function AgedCareAtHomePerthPage() {
                 <div className="p-4 rounded-xl border border-border bg-surface flex flex-col gap-2">
                   <div className="flex items-center gap-2.5">
                     <MapPin className="w-5 h-5 text-teal-accent shrink-0" />
-                    <h3 className="font-bold text-navy text-sm">50km Zero Travel Fee</h3>
+                    <h3 className="font-bold text-navy text-sm">50km Perth Metro Radius</h3>
                   </div>
                   <p className="text-xs text-body">
-                    Based at 2232B Albany Hwy, Gosnells. We service all Perth metro suburbs within 50km with zero travel surcharges.
+                    Based at 2232B Albany Hwy, Gosnells. We service Perth metro suburbs within 50km with upfront written quotes.
                   </p>
                 </div>
               </div>

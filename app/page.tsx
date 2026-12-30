@@ -109,7 +109,7 @@ const homeFaqs = [
     id: 'faq-cost',
     question: 'What does it cost?',
     answer:
-      'Standard weekday clinical nurse visits typically range from $110 to $160 per hour, depending on care complexity. We provide clear, itemised pricing during your initial assessment with zero hidden administrative fees. Services can be privately funded or supported through Home Care Packages and NDIS plans.',
+      'Registered Nursing visits start from $80* depending on visit duration, clinical complexity, timing, and suburb. We provide clear, itemised pricing during your initial assessment with zero hidden administrative fees. Services can be privately funded or supported through Home Care Packages and NDIS plans.',
   },
   {
     id: 'faq-aged-care',
@@ -176,7 +176,7 @@ export default function HomePage() {
               Verified Google Business Profile · 2232B Albany Hwy, Gosnells WA
             </p>
             <p className="text-sm sm:text-base font-semibold text-white">
-              Registered Nurse Visits <span className="text-teal-accent">$110–$160/hr</span> · <span className="text-teal-accent">$0 Travel</span> (North &amp; South Perth, 50km)
+              Registered Nursing Visits Starting <span className="text-teal-accent">$80*</span> · <span className="text-white">North &amp; South Perth (50km)</span>
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
@@ -241,8 +241,8 @@ export default function HomePage() {
               { title: 'Medication Management at Home', desc: 'Safe Webster-pak oversight, injections & chronic condition monitoring', href: '/medication-management' },
               { title: 'Post-Hospital Nursing Care Perth', desc: 'Discuss discharge instructions and availability before returning home', href: '/post-hospital-care' },
               { title: 'Registered Nurse Home Visits Perth', desc: 'Catheter care, vitals, clinical assessments & GP coordination at home', href: '/registered-nurses-clinical-care-services' },
-              { title: 'Elderly Nursing & Aged Care Agency', desc: 'One dedicated RN coordinator for ageing parents across Perth ($0 travel)', href: '/aged-care-at-home-perth' },
-              { title: 'Private Nursing Rates', desc: 'Weekday RN rates and fees; ask for a written quote', href: '/pricing' },
+              { title: 'Elderly Nursing & Aged Care Agency', desc: 'One dedicated RN coordinator for ageing parents across Perth', href: '/aged-care-at-home-perth' },
+              { title: 'Private Nursing Rates', desc: 'Registered Nursing visits starting $80*; ask for a written quote', href: '/pricing' },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -257,7 +257,7 @@ export default function HomePage() {
 
           <div className="max-w-5xl mx-auto pt-2 text-center">
             <p className="text-xs font-bold uppercase tracking-wider text-muted-brand mb-3">
-              Priority South-East Perth &amp; Gosnells Hub Suburbs ($0 Travel)
+              Priority South-East Perth &amp; Gosnells Hub Suburbs
             </p>
             <div className="flex flex-wrap justify-center gap-2">
               {[
@@ -305,7 +305,7 @@ export default function HomePage() {
               <ul className="space-y-3 text-sm text-navy font-medium pt-1">
                 <li className="flex items-start gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-                  <span><strong>Transparent Private Rates:</strong> $110–$160/hr weekday RN visits · $0 travel within 50km of Gosnells</span>
+                  <span><strong>Transparent Private Rates:</strong> Registered Nursing visits starting $80* · Perth metro (50km)</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>

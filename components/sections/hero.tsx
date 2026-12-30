@@ -179,7 +179,7 @@ export function HeroSection({
           <div className="grid grid-cols-2 gap-2 pt-3 border-t border-white/20 max-w-[540px]">
             <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <ShieldCheck className="w-4 h-4 text-teal-accent shrink-0" />
-              <span>From $110/hr · $0 Travel</span>
+              <span>RN Visits Starting $80*</span>
             </div>
             <div className="flex items-center gap-2 min-w-0 bg-white/12 backdrop-blur-md px-2.5 sm:px-3.5 py-2 rounded-xl border border-white/20 text-white text-[11px] sm:text-xs font-semibold shadow-xs leading-tight">
               <UserCheck className="w-4 h-4 text-teal-accent shrink-0" />

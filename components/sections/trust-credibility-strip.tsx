@@ -63,7 +63,7 @@ export function TrustCredibilityStrip({ compact = false }: TrustCredibilityStrip
             <MapPin className="w-5 h-5 text-teal-text shrink-0 mt-0.5" />
             <div>
               <p className="font-bold text-navy text-xs sm:text-sm m-0">Gosnells HQ · Perth Metro</p>
-              <p className="text-body text-xs mt-0.5 mb-0">2232B Albany Hwy, Gosnells WA 6110 · $0 travel within 50km.</p>
+              <p className="text-body text-xs mt-0.5 mb-0">2232B Albany Hwy, Gosnells WA 6110 · 50km service radius.</p>
             </div>
           </div>
 

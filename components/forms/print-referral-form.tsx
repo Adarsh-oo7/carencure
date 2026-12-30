@@ -189,7 +189,7 @@ export function PrintReferralForm() {
           <div className="text-xs font-bold text-navy uppercase tracking-wider bg-slate-100 px-3 py-1.5 rounded mb-3 flex items-center justify-between">
             <span>1. Patient Demographics</span>
             <span className="text-[10px] text-slate-500 normal-case font-normal">
-              Zero travel surcharges within 50km of Gosnells HQ
+              Serving Perth Metro within 50km of Gosnells HQ
             </span>
           </div>
 

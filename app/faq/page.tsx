@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: {
     absolute: 'Care N Cure FAQ | Rates, Support at Home & Nursing Questions Perth',
   },
-  description: 'Answers about Care N Cure private nursing rates ($110–$160/hr), Support at Home 0% clinical co-payment, NDIS billing & 24–48h in-home nurse visits in Perth. Call 1300 919 663.',
+  description: 'Answers about Care N Cure private nursing rates (RN visits starting $80*), Support at Home 0% clinical co-payment, NDIS billing & 24–48h in-home nurse visits in Perth. Call 1300 919 663.',
   alternates: { canonical: 'https://carencure.com.au/faq' },
 }
 
@@ -26,7 +26,7 @@ const allFaqs = [
   {
     id: 'faq-nurse-cost',
     question: 'How much does it cost to hire a private nurse for home care in Perth?',
-    answer: 'In Perth, standard weekday private Registered Nurse visits range between $110 and $160 per hour depending on clinical complexity. Evening, weekend, and public holiday rates range from $160 to $240 per hour. Care N Cure provides clear, upfront pricing with zero hidden travel surcharges for metro Perth.',
+    answer: 'In Perth, standard weekday private Registered Nursing visits start from $80* (ranging up to $160 per hour depending on visit duration and clinical complexity). Evening, weekend, and public holiday rates range from $160 to $240 per hour. Care N Cure provides clear, upfront written quotes before care begins.',
   },
   {
     id: 'faq-1',

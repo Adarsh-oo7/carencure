@@ -9,9 +9,9 @@ import { CheckCircle2, ShieldCheck, Phone, HelpCircle, DollarSign, Award, Clock 
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Perth Home Nursing Rates ($110/hr) & SaH Co-Pay Guide',
+    absolute: 'Perth Home Nursing Rates (From $80*) & SaH Co-Pay Guide',
   },
-  description: 'Transparent private nursing rates in Perth ($110–$160/hr, $0 travel within 50km), Support at Home 0% clinical co-pay via approved providers, and Plan-Managed NDIS billing. Call 1300 919 663.',
+  description: 'Transparent private nursing rates in Perth (Registered Nursing visits starting $80*), Support at Home 0% clinical co-pay via approved providers, and Plan-Managed NDIS billing. Call 1300 919 663.',
   keywords: [
     'private nursing rates perth',
     'private nurse cost perth',
@@ -30,11 +30,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     question: "How much does a private nurse visit cost in Perth?",
-    answer: "Private Registered Nurse clinical visits typically range from $110 to $160 per hour for standard weekday care ($0 travel fees within 50km of Gosnells HQ), depending on clinical complexity (such as sterile wound care, catheter changes, or intravenous management). After-hours, weekend, and public holiday rates apply.",
+    answer: "Registered Nursing visits start from $80* depending on visit duration, clinical complexity, timing, and suburb. Standard weekday hourly care and complex procedures (such as sterile wound care, catheter changes, or intravenous management) are quoted transparently upfront, and after-hours, weekend, and public holiday rates apply.",
   },
   {
     question: "How much does it cost to hire a private nurse for a day in Perth?",
-    answer: "Private nursing in Perth is billed transparently by the hour rather than opaque package markups. An 8-hour weekday block with an AHPRA Registered Nurse ranges from $880 to $1,280 ($110–$160/hr) depending on clinical complexity, with $0 travel fees within 50km. Written itemised quotes are provided before any shift begins.",
+    answer: "Private nursing in Perth is priced transparently rather than with opaque package markups. With Registered Nursing visits starting from $80*, multi-hour and full-day weekday blocks with an AHPRA Registered Nurse are tailored to clinical complexity and duration, with a written itemised quote provided before any shift begins.",
   },
   {
     question: "Can you hire a nurse for home care without a GP referral?",
@@ -94,7 +94,7 @@ export default function PricingPage() {
                   </p>
                   <div className="pt-2 border-t border-teal-border/60 flex items-center gap-2 text-teal-accent font-bold text-sm">
                     <CheckCircle2 className="w-5 h-5 shrink-0" />
-                    <span>50km Service Radius — 0 Transportation / Travel Charges for Perth Metro Clients!</span>
+                    <span>Registered Nursing Visits Starting $80* — Serving Perth Metro within 50km!</span>
                   </div>
                 </div>
               </div>
@@ -110,17 +110,17 @@ export default function PricingPage() {
                         <Clock className="w-4 h-4" /> Weekday Clinical Care
                       </div>
                       <div className="text-navy">
-                        <span className="text-3xl font-extrabold">$110 – $160</span>
-                        <span className="text-slate-500 text-xs"> / hour</span>
+                        <span className="text-3xl font-extrabold">From $80*</span>
+                        <span className="text-slate-500 text-xs"> / visit</span>
                       </div>
                       <p className="text-body text-xs leading-relaxed">
-                        Standard daytime visits (8am – 6pm, Mon – Fri) for <Link href="/wound-care" className="text-teal-text font-semibold hover:underline">sterile wound management</Link>, medication administration, catheter changes, and clinical health checks.
+                        Registered Nursing visits starting $80* (up to $160/hr depending on visit length &amp; complexity) for <Link href="/wound-care" className="text-teal-text font-semibold hover:underline">sterile wound management</Link>, medication administration, catheter changes, and clinical health checks (8am – 6pm, Mon – Fri).
                       </p>
                     </div>
                     <ul className="text-xs text-slate-600 space-y-2 border-t border-border pt-3">
                       <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0" /> Qualified AHPRA Registered Nurse</li>
                       <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0" /> Dedicated Nurse Coordinator</li>
-                      <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0" /> 1-Hour Minimum Booking</li>
+                      <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal-accent shrink-0" /> Written Quote Confirmed Upfront*</li>
                     </ul>
                   </div>
 
@@ -165,13 +165,16 @@ export default function PricingPage() {
                   </div>
 
                 </div>
+                <p className="text-xs text-slate-500 leading-relaxed">
+                  *Starting rate of $80 applies to eligible scheduled weekday Registered Nursing visits; final pricing depends on visit duration, clinical complexity, timing, and suburb, and is confirmed in writing before care starts.
+                </p>
               </div>
 
               {/* Perth Rate Comparison Table */}
               <div className="space-y-4 pt-2">
                 <h2 className="text-navy text-2xl font-bold">How Care N Cure Compares in Perth WA</h2>
                 <p className="text-body text-sm leading-relaxed">
-                  Published private weekday Registered Nurse schedules among major Perth providers typically range from <strong>$140 to $195+/hr</strong>, often with separate travel or administration charges. Care N Cure delivers 1-on-1 Registered Nurse care with transparent pricing:
+                  Published private weekday Registered Nurse schedules among major Perth providers typically range from <strong>$140 to $195+/hr</strong>, often with opaque administration charges. Care N Cure delivers 1-on-1 Registered Nurse care with transparent pricing:
                 </p>
                 <div className="overflow-x-auto rounded-2xl border border-border">
                   <table className="w-full min-w-[540px] text-left text-sm">
@@ -184,14 +187,14 @@ export default function PricingPage() {
                     </thead>
                     <tbody className="divide-y divide-border bg-white">
                       <tr>
-                        <td className="p-3.5 font-semibold text-navy">Weekday Registered Nurse (8am–6pm)</td>
-                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">$110 – $160 / hr</td>
+                        <td className="p-3.5 font-semibold text-navy">Weekday Registered Nursing Visit (8am–6pm)</td>
+                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">Starting $80* (up to $160 / hr)</td>
                         <td className="p-3.5 text-slate-600">$140 – $195+ / hr</td>
                       </tr>
                       <tr>
-                        <td className="p-3.5 font-semibold text-navy">Travel / Kilometre Surcharge</td>
-                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">$0 within 50km of Gosnells HQ</td>
-                        <td className="p-3.5 text-slate-600">Separate per-km or travel-time billing common</td>
+                        <td className="p-3.5 font-semibold text-navy">Travel &amp; Visit Terms</td>
+                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">Confirmed upfront in your written quote (50km radius)</td>
+                        <td className="p-3.5 text-slate-600">Surprise add-ons &amp; admin markups common</td>
                       </tr>
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Support at Home Clinical Contribution</td>

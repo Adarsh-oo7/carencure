@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: 'Accredited Dietitian & Nutritionist Perth | Care N Cure',
   },
   description:
-    'Accredited Practising Dietitians & aged care nutritionists visiting your Perth home ($0 travel). Support at Home, NDIS & private malnutrition/diabetes nutrition plans. Call 1300 919 663.',
+    'Accredited Practising Dietitians & aged care nutritionists visiting your Perth home (50km metro radius). Support at Home, NDIS & private malnutrition/diabetes nutrition plans. Call 1300 919 663.',
   keywords: [
     'home nutritionist perth',
     'dietitian home visit perth',

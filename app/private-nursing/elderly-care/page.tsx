@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     absolute: 'Elderly Nursing Care at Home in Perth | Care N Cure',
   },
   description:
-    'No GP referral needed. In-home elderly nursing care in Perth from $110/hr with $0 travel fees within 50km. Dedicated AHPRA RN for ageing parents, dementia & Support at Home ($0 co-pay). Call 1300 919 663.',
+    'No GP referral needed. In-home elderly nursing care in Perth with Registered Nursing visits starting $80*. Dedicated AHPRA RN for ageing parents, dementia & Support at Home ($0 co-pay). Call 1300 919 663.',
   keywords: [
     'at home nurse for elderly perth',
     'private in home care for the elderly perth',
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Elderly Nursing Care at Home Perth | Care N Cure',
     description:
-      'Dedicated AHPRA Registered Nurses for in-home elderly care across Perth from $110/hr ($0 travel within 50km). Medication safety, wound dressing & Support at Home. Call 1300 919 663.',
+      'Dedicated AHPRA Registered Nurses for in-home elderly care across Perth starting $80*. Medication safety, wound dressing & Support at Home. Call 1300 919 663.',
     url: 'https://carencure.com.au/private-nursing/elderly-care',
     type: 'website',
     siteName: 'Care N Cure Nursing Care Services',
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Elderly Nursing Care at Home Perth | Care N Cure',
-    description: 'AHPRA Registered Nurses for in-home elderly care across Perth from $110/hr. No referral needed.',
+    description: 'AHPRA Registered Nurses for in-home elderly care across Perth starting $80*. No referral needed.',
   },
 }
 
@@ -73,9 +73,9 @@ const faqs = [
       'Traditional aged care agencies rotate casual carers, requiring elderly individuals and their families to repeat their medical history at every visit. At Care N Cure, your parent is assigned One Dedicated Nurse Coordinator. This single nurse knows your parent\'s baseline health, notices subtle changes early, coordinates medications, and provides direct, transparent updates to family members after every visit.',
   },
   {
-    question: 'Which Perth suburbs do your nurses visit, and are there travel charges?',
+    question: 'Which Perth suburbs do your nurses visit, and how are fees confirmed?',
     answer:
-      'We service the entire Perth metropolitan area within a 50km radius of our Gosnells headquarters (2232B Albany Hwy) with zero transportation or travel surcharges for clients. Our key communities include Gosnells, Harrisdale, Armadale, Byford, Canning Vale, Piara Waters, South Perth, Nedlands, Subiaco, Applecross, Fremantle, and Joondalup.',
+      'We service the entire Perth metropolitan area within a 50km radius of our Gosnells headquarters (2232B Albany Hwy), with all visit, hourly, and suburb travel terms confirmed transparently in writing before care starts. Our key communities include Gosnells, Harrisdale, Armadale, Byford, Canning Vale, Piara Waters, South Perth, Nedlands, Subiaco, Applecross, Fremantle, and Joondalup.',
   },
   {
     question: 'Can private nurses help with hospital discharge and recovery at home for seniors?',
@@ -135,7 +135,7 @@ export default function ElderlyPrivateNursing() {
                   </p>
                   <div className="pt-2 border-t border-teal-border/60 flex items-center gap-2 text-teal-accent font-bold text-sm">
                     <CheckCircle2 className="w-5 h-5 shrink-0" />
-                    <span>Intake assessments arranged within 24–48 hours · 0 travel fees within 50km Perth radius</span>
+                    <span>Intake assessments arranged within 24–48 hours · 50km Perth metro service radius</span>
                   </div>
                 </div>
               </div>
@@ -212,8 +212,8 @@ export default function ElderlyPrivateNursing() {
                         <td className="p-4 text-slate-600">Families left to manage medical coordination alone</td>
                       </tr>
                       <tr>
-                        <td className="p-4 font-semibold text-navy">Travel &amp; Admin Fees</td>
-                        <td className="p-4 text-navy bg-teal-50/40 font-medium">0 Travel surcharges within 50km Perth radius; no hidden fees</td>
+                        <td className="p-4 font-semibold text-navy">Fees &amp; Transparency</td>
+                        <td className="p-4 text-navy bg-teal-50/40 font-medium">RN visits starting $80* · Upfront written quote · No hidden admin fees</td>
                         <td className="p-4 text-slate-600">Hefty package management, mileage, and admin deductions</td>
                       </tr>
                     </tbody>
@@ -382,7 +382,7 @@ export default function ElderlyPrivateNursing() {
               <div className="p-5 bg-teal-subtle/30 rounded-2xl border border-teal-border/70 flex items-start gap-4">
                 <Navigation className="w-6 h-6 text-teal-accent shrink-0 mt-0.5" />
                 <div className="space-y-1">
-                  <h4 className="font-bold text-navy text-base">Serving Metropolitan Perth with 0 Travel Surcharges</h4>
+                  <h4 className="font-bold text-navy text-base">Serving Metropolitan Perth Within a 50km Radius</h4>
                   <p className="text-body text-xs leading-relaxed">
                     Based in <Link href="/locations/harrisdale" className="text-teal-text font-semibold hover:underline">Harrisdale</Link>, our nurses regularly visit seniors across <Link href="/locations/armadale" className="text-teal-text font-semibold hover:underline">Armadale</Link>, <Link href="/locations/byford" className="text-teal-text font-semibold hover:underline">Byford</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold hover:underline">Canning Vale</Link>, <Link href="/locations/gosnells" className="text-teal-text font-semibold hover:underline">Gosnells</Link>, <Link href="/locations/south-perth" className="text-teal-text font-semibold hover:underline">South Perth</Link>, <Link href="/locations/applecross" className="text-teal-text font-semibold hover:underline">Applecross</Link>, <Link href="/locations/nedlands" className="text-teal-text font-semibold hover:underline">Nedlands</Link>, <Link href="/locations/subiaco" className="text-teal-text font-semibold hover:underline">Subiaco</Link>, and <Link href="/locations/joondalup" className="text-teal-text font-semibold hover:underline">Joondalup</Link>.
                   </p>

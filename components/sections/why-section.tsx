@@ -34,7 +34,7 @@ export function WhySection() {
                   'Long 4–12 week waitlists while waiting for My Aged Care ACAT',
                   'Support workers only — cannot dress sterile wounds or give injections',
                   'Impersonal call center triage with long hold times',
-                  'Hidden travel fees and rigid, unmovable booking windows',
+                  'Unclear pricing structures and rigid, unmovable booking windows',
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3 text-slate-600 text-sm sm:text-base">
                     <span className="shrink-0 w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center font-bold text-xs mt-0.5">
@@ -67,7 +67,7 @@ export function WhySection() {
                   'Immediate start within 24–48 hours — no waitlist or GP referral needed',
                   'Clinical-grade expertise — sterile dressings, injections, vitals & meds',
                   'Direct mobile & WhatsApp line directly to your nurse coordinator',
-                  'Zero travel surcharges within 50km of our Gosnells headquarters',
+                  'Upfront written quotes across our 50km Perth metro radius',
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3 text-white/95 text-sm sm:text-base">
                     <span className="shrink-0 w-6 h-6 rounded-full bg-teal-accent/25 text-teal-accent flex items-center justify-center font-bold text-xs mt-0.5">

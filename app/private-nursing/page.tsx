@@ -50,11 +50,11 @@ const faqs = [
   },
   {
     question: "How much does private nursing cost in Perth?",
-    answer: "Private Registered Nurse visits in Perth range from $110 to $160 per hour for standard weekday clinical care, depending on care complexity. Weekend, after-hours, and public holiday visits range between $160 and $220 per hour. Detailed pricing is available on our pricing schedule, and a written quote is confirmed before care starts.",
+    answer: "Private Registered Nursing visits in Perth start from $80* for eligible scheduled weekday visits (up to $160 per hour depending on visit duration and clinical complexity). Weekend, after-hours, and public holiday visits range between $160 and $220 per hour. Detailed pricing is available on our pricing schedule, and a written quote is confirmed before care starts.",
   },
   {
     question: "Can I hire a nurse for a day, and what does it cost?",
-    answer: "Yes. You can book a single home visit, a few hours, or a full day shift with an AHPRA Registered Nurse. Care is billed hourly at our published rates: $110 to $160 per hour on weekdays, and $160 to $220 per hour on weekends and public holidays. As a guide, an 8-hour weekday shift is roughly $880 to $1,280 depending on clinical complexity. We confirm a written quote before care starts.",
+    answer: "Yes. You can book a single home visit, a few hours, or a full day shift with an AHPRA Registered Nurse. With Registered Nursing visits starting from $80* (up to $160/hr on weekdays and $160–$220/hr on weekends and public holidays), we tailor multi-hour and full-day blocks to your clinical needs and confirm a written itemised quote before care starts.",
   },
   {
     question: "Do you accept NDIS or Support at Home funding?",
@@ -254,7 +254,7 @@ export default function PrivateNursing() {
                     <tbody className="divide-y divide-border bg-white">
                       <tr>
                         <td className="p-4 font-semibold text-navy">Weekday Clinical Care (8am–6pm)</td>
-                        <td className="p-4 font-bold text-teal-accent">$110 – $160 / hr</td>
+                        <td className="p-4 font-bold text-teal-accent">Starting $80* (up to $160 / hr)</td>
                         <td className="p-4 text-xs">AHPRA RN home visit, sterile dressing, catheter care, health checks.</td>
                       </tr>
                       <tr>

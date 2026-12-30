@@ -268,7 +268,7 @@ If you or a family member is managing a complex chronic condition in Perth and f
     slug: 'wound-care-best-practices',
     title: 'Wound Care at Home Perth: 5 Rules & RN Dressing Guide',
     excerpt:
-      'AHPRA Registered Nurse wound care guide for Perth: 5 aseptic dressing rules, chronic ulcer care & stitch removal at home from $110/hr ($0 travel).',
+      'AHPRA Registered Nurse wound care guide for Perth: 5 aseptic dressing rules, chronic ulcer care & stitch removal at home starting $80*.',
     content: `Wound care is one of the most technically demanding aspects of nursing care, and one of the most commonly performed incorrectly at home. Improper wound management is a leading cause of surgical site infection, hospital readmission, and — in the case of chronic wounds — unnecessary progression to serious complications including limb amputation.
 
 This guide explains what best-practice wound care looks like, the difference between a wound you can manage at home and one that requires professional nursing assessment, and when to call Care N Cure.
@@ -344,7 +344,7 @@ Our nurses inspect diabetic feet at every visit — regardless of whether wound 
 
 Many Perth residents attempt to manage post-surgical wounds, chronic ulcers, or skin tears at home without professional support. In straightforward cases, this may be adequate. In complex cases — or where the patient is elderly, diabetic, immunocompromised, or has poor circulation — attempting home wound management without nursing support is risky.
 
-Care N Cure provides professional [In-Home Wound Care in Perth](/wound-care) and [Post-Hospital Nursing Care](/post-hospital-care) across all metropolitan suburbs ($0 travel within 50km of our Gosnells hub, from $110/hr private or $0 clinical co-pay under Support at Home via approved providers). Our registered nurses bring clinical-grade products, sterile technique, and the assessment skills to identify problems early. Call 1300 919 663 or [Book an RN Assessment](/contact) within 24–48 hours.`,
+Care N Cure provides professional [In-Home Wound Care in Perth](/wound-care) and [Post-Hospital Nursing Care](/post-hospital-care) across metropolitan suburbs within 50km of our Gosnells hub (Registered Nursing visits starting $80* private, or $0 clinical co-pay under Support at Home via approved providers). Our registered nurses bring clinical-grade products, sterile technique, and the assessment skills to identify problems early. Call 1300 919 663 or [Book an RN Assessment](/contact) within 24–48 hours.`,
     author: 'Jinu Maecheril Sukumaran, RN',
     date: '2026-05-30',
     category: 'Wound Care',
@@ -393,7 +393,7 @@ If you are waiting for a government-funded package, private nursing is also an e
 
 ## What Does a Private Nurse in Perth Cost?
 
-Financial transparency is vital when managing home care. In Perth, Registered Nurse clinical visits typically start from $110 per hour, depending on the complexity of the care, frequency of visits, and timing.
+Financial transparency is vital when managing home care. In Perth, Registered Nursing visits start from $80* depending on visit duration, complexity of care, frequency of visits, and timing.
 
 Because we are a locally owned nursing practice and don't carry the heavy overheads of large call-centre agencies, we are able to provide premium, consistent care at some of the most competitive rates in Western Australia. We always quote you the exact cost upfront, in writing, with no hidden fees or exit charges.
 
@@ -522,7 +522,7 @@ If you or a loved one has an upcoming procedure at Hollywood Private, Bethesda, 
     slug: 'best-home-care-providers-perth',
     title: 'Best Home Care Providers Perth (2026 Rates & Guide)',
     excerpt:
-      'Compare Perth’s top home care & nursing providers (2026): private nurse rates ($110/hr vs $180+/hr), Support at Home 0% co-pay, 24–48h start & zero travel fees.',
+      'Compare Perth’s top home care & nursing providers (2026): private nurse rates (starting $80* vs $180+/hr), Support at Home 0% co-pay & 24–48h start.',
     content: `Choosing an in-home care provider for an ageing parent, post-hospital recovery, or complex disability support in Perth is one of the most consequential decisions a family will make. With the Australian Government's Support at Home program now in effect and shifting NDIS quality standards, families are faced with an overwhelming mix of hospital conglomerates, faith-based aged care organisations, national carer brokers, and specialized nurse-led practices.
 
 However, many online directories publish misleading "price comparisons" that conflate regulated government funding caps with private hourly nursing rates, or confuse a national corporate head office with actual on-the-ground nurse availability in Perth suburbs.
@@ -543,7 +543,7 @@ When evaluating providers in Western Australia, it is vital to keep rate structu
 ### B. Private Fee-for-Service Nursing
 - Directly self-funded by the family or client.
 - **Why It Matters**: Ideal for immediate hospital discharge (from Fiona Stanley, Hollywood, or Sir Charles Gairdner), rapid clinical wound dressing, medication stabilisations, or interim care while awaiting government approvals.
-- **What to Look For**: Clear, transparent hourly rates published upfront ($110–$160/hr for an AHPRA Registered Nurse at Care N Cure, compared to $180–$225/hr typical Perth agency rates), standard 1-hour minimum bookings, and zero hidden establishment or exit penalties.
+- **What to Look For**: Clear, transparent rates published upfront (Registered Nursing visits starting $80*, up to $160/hr depending on visit duration and complexity at Care N Cure, compared to $180–$225/hr typical Perth agency rates), and zero hidden establishment or exit penalties.
 
 ---
 
@@ -553,7 +553,7 @@ A company listing "Western Australia" or having a registered office in Perth CBD
 
 Families should verify:
 1. **Physical Dispatch Hub**: Where are the nurses based?
-2. **Travel Surcharges**: Does the provider charge per-kilometre travel fees or travel time on top of hourly rates? (Care N Cure guarantees **$0 travel surcharges within a 50km radius** of its Gosnells HQ).
+2. **Upfront Travel & Visit Terms**: Does the provider confirm any applicable travel terms in writing upfront before care begins? (Care N Cure provides written itemised quotes upfront across its **50km Perth metro radius** from Gosnells HQ).
 3. **Turnaround Time**: Can a nurse visit within 24 to 48 hours, or is there a multi-week triage backlog?
 
 ---
@@ -567,7 +567,7 @@ Families should verify:
 - **Key Differentiator — "One Client. One Dedicated Nurse Coordinator"**:
   Unlike traditional agency rosters that cycle different carers through the home every week, Care N Cure pairs every client with a named, AHPRA Registered Nurse Coordinator. The same nurse oversees wound dressings, coordinates with the client’s local GP, manages medications, and performs home assessments.
 - **Assessment Speed**: Free in-home clinical assessments conducted within **24 to 48 hours**.
-- **Pricing & Transparency**: Clear private rates from $110/hr with $0 travel fees within 50km. Zero participant contribution for clinical nursing under Support at Home.
+- **Pricing & Transparency**: Clear private Registered Nursing visits starting from $80* across our 50km Perth metro radius. Zero participant contribution for clinical nursing under Support at Home.
 - **Contact**: 1300 919 663 | [carencure.com.au](/)
 
 ---
@@ -648,7 +648,7 @@ Families should verify:
 
 | Provider | Primary Specialisation | Staffing Model | Clinical Assessment Speed | Funding Types | Travel Fees |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Care N Cure** | **Nurse-Led In-Home Clinical & Aged Care** | **One Dedicated Nurse Coordinator** | **24–48 Hours** | **Private, Support at Home, NDIS** | **$0 within 50km radius** |
+| **Care N Cure** | **Nurse-Led In-Home Clinical & Aged Care** | **One Dedicated Nurse Coordinator** | **24–48 Hours** | **Private, Support at Home, NDIS** | **Confirmed upfront in written quote** |
 | **St John of God at Home** | Hospital-in-the-Home & Acute IV | Clinical Nursing Team | 2–5 Days | Private Health, DVA, Hospital | Hospital zone based |
 | **BaptistCare WA** | Aged Care & Community Support | Rotating Support Workers | 2–3 Weeks | Support at Home, CHSP, HCP | Standard WA bounds |
 | **HenderCare** | National NDIS & Home Care | Agency Roster | 1–2 Weeks | NDIS Registered, HCP | Varies by branch |

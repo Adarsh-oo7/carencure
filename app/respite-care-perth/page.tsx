@@ -9,7 +9,7 @@ import { Heart, ShieldCheck, Clock, CheckCircle2, Phone, MessageCircle, HeartHan
 
 const PAGE_TITLE = 'In-Home Respite Care Perth | Private & Nurse-Led Carer Relief | Care N Cure'
 const PAGE_DESC =
-  'Flexible in-home respite care in Perth WA — planned carer breaks, dementia respite, overnight nursing & post-hospital family relief from $110/hr ($0 travel within 50km). Support at Home & private care within 24–48h. Call 1300 919 663.'
+  'Flexible in-home respite care in Perth WA — planned carer breaks, dementia respite, overnight nursing & post-hospital family relief starting $80*. Support at Home & private care within 24–48h. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -43,7 +43,7 @@ const faqs = [
   {
     question: 'What does private in-home respite care cost in Perth?',
     answer:
-      'Clinical nurse-led weekday respite visits range from $110 to $160 per hour depending on care complexity, with $0 travel surcharges within 50km of our Gosnells HQ. After-hours and weekend rates apply outside standard weekday daytime hours. Written itemised quotes are confirmed upfront with zero lock-in contracts.',
+      'Clinical nurse-led weekday respite visits start from $80* (up to $160 per hour depending on visit length and care complexity). After-hours and weekend rates apply outside standard weekday daytime hours. Written itemised quotes are confirmed upfront with zero lock-in contracts.',
   },
   {
     question: 'Can we use Support at Home, Home Care Packages, or NDIS for in-home respite?',
@@ -162,7 +162,7 @@ export default function RespiteCarePerthPage() {
                   <span>Respite Rates &amp; Funding Compatibility</span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
-                  Private weekday clinical respite rates are <Link href="/pricing" className="text-teal-text font-semibold hover:underline">$110–$160/hr</Link> with <strong>$0 travel charges within 50km of Gosnells HQ</strong>. Respite can also be arranged through <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> only if your registered provider arranges the approved service, or through eligible plan-managed or self-managed <Link href="/ndis-nursing" className="text-teal-text font-semibold hover:underline">NDIS funding</Link>.
+                  Private weekday clinical respite visits start from <Link href="/pricing" className="text-teal-text font-semibold hover:underline">$80*</Link> (up to $160/hr depending on duration &amp; complexity) across our <strong>50km Perth metro radius</strong>. Respite can also be arranged through <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> only if your registered provider arranges the approved service, or through eligible plan-managed or self-managed <Link href="/ndis-nursing" className="text-teal-text font-semibold hover:underline">NDIS funding</Link>.
                 </p>
               </div>
 

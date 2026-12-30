@@ -85,7 +85,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Care N Cure headquarters & clinical practice at 2232B Albany Hwy, Gosnells WA 6110. Rapid in-home registered nurse visits, complex wound care, aged care at home, medication management, and NDIS clinical nursing with immediate same-day/24-hour intake across Gosnells, Maddington, Kenwick, Thornlie, Southern River, and all Perth metro suburbs.',
     surroundingSuburbs: 'Maddington, Kenwick, Thornlie, Huntingdale, and Southern River',
     localHealthcareFocus: 'practice headquarters, in-home aged care, sterile wound dressings, subcutaneous injections, catheter care, and Armadale Hospital discharge coordination',
-    localSpecificText: 'Care N Cure is proudly headquartered at 2232B Albany Hwy, Gosnells WA 6110. As our central clinical base in South-East Perth, Gosnells and City of Gosnells residents receive priority same-day and 24-hour clinical nurse intake with $0 travel surcharges. Our AHPRA Registered Nurses deliver sterile wound dressing changes, chronic disease management, insulin/subcutaneous injections, catheter care, and coordinated Support at Home / HCP care. With your consent, we coordinate with your own GP and with hospital discharge teams from Armadale Kelmscott Memorial Hospital and Fiona Stanley Hospital to support a safe, dignified recovery at home.',
+    localSpecificText: 'Care N Cure is proudly headquartered at 2232B Albany Hwy, Gosnells WA 6110. As our central clinical base in South-East Perth, Gosnells and City of Gosnells residents receive priority same-day and 24-hour clinical nurse intake with Registered Nursing visits starting from $80*. Our AHPRA Registered Nurses deliver sterile wound dressing changes, chronic disease management, insulin/subcutaneous injections, catheter care, and coordinated Support at Home / HCP care. With your consent, we coordinate with your own GP and with hospital discharge teams from Armadale Kelmscott Memorial Hospital and Fiona Stanley Hospital to support a safe, dignified recovery at home.',
     fromBase: 'Practice Headquarters & Clinic Hub',
   },
   armadale: {
@@ -114,10 +114,10 @@ const suburbsMap: Record<string, SuburbData> = {
     name: 'Applecross',
     region: 'Perth South',
     nearestHospital: 'Fiona Stanley Hospital & St John of God Murdoch',
-    description: 'Providing in-home private nursing visits, sterile wound care, and post-operative recovery around Applecross, Mount Pleasant, Ardross, and Booragoon with $0 metro travel fees.',
+    description: 'Providing in-home private nursing visits, sterile wound care, and post-operative recovery around Applecross, Mount Pleasant, Ardross, and Booragoon across our 50km Perth metro radius.',
     surroundingSuburbs: 'Mount Pleasant, Ardross, and Alfred Cove',
     localHealthcareFocus: 'private nursing care, post-surgical rehabilitation, dementia nursing, and specialist handovers',
-    localSpecificText: 'Our Registered Nurses support Applecross, Mount Pleasant, and Ardross residents returning home from St John of God Murdoch, Fiona Stanley Hospital, or private clinics along Canning Highway. Whether you require sequential post-surgical wound care, subcutaneous injections, dementia clinical support, or ongoing aged care coordination for an elderly parent, your dedicated AHPRA Registered Nurse visits within 24–48 hours with zero travel charges.',
+    localSpecificText: 'Our Registered Nurses support Applecross, Mount Pleasant, and Ardross residents returning home from St John of God Murdoch, Fiona Stanley Hospital, or private clinics along Canning Highway. Whether you require sequential post-surgical wound care, subcutaneous injections, dementia clinical support, or ongoing aged care coordination for an elderly parent, your dedicated AHPRA Registered Nurse visits within 24–48 hours with transparent upfront written quotes.',
   },
   'mount-lawley': {
     id: 'mount-lawley',
@@ -147,7 +147,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home Registered Nurse visits, companion care, respite nursing, and active medication reconciliation across South Perth, Como, Manning, and Kensington.',
     surroundingSuburbs: 'Como, Kensington, and Manning',
     localHealthcareFocus: 'South Perth home nursing visits, medication management, dementia care, and GP clinical coordination',
-    localSpecificText: 'We support families across South Perth, Como, Manning, Salter Point, and Kensington with dedicated one-on-one Registered Nurse home visits. For seniors ageing independently in apartments or family homes near Angelo Street and Mends Street, or returning from Royal Perth Hospital or St John of God Murdoch, Care N Cure puts consistent clinical nursing and Support at Home care in place within 24–48 hours with $0 travel fees.',
+    localSpecificText: 'We support families across South Perth, Como, Manning, Salter Point, and Kensington with dedicated one-on-one Registered Nurse home visits. For seniors ageing independently in apartments or family homes near Angelo Street and Mends Street, or returning from Royal Perth Hospital or St John of God Murdoch, Care N Cure puts consistent clinical nursing and Support at Home care in place within 24–48 hours with transparent upfront written quotes.',
   },
   claremont: {
     id: 'claremont',
@@ -368,7 +368,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Care N Cure provides rapid in-home registered nurse visits, complex wound care, medication management, and aged care nursing across Harrisdale, Piara Waters, and Southern River.',
     surroundingSuburbs: 'Piara Waters, Southern River, and Canning Vale',
     localHealthcareFocus: 'dedicated nurse coordination, elderly home care, sterile wound management, and rapid intake assessments',
-    localSpecificText: 'Harrisdale is in our primary immediate service corridor. Our Registered Nurses provide immediate local availability with priority 24-hour intake response, zero travel charges, and continuous, familiar clinical care for Harrisdale families, coordinating directly with Armadale Health Service and local GPs.',
+    localSpecificText: 'Harrisdale is in our primary immediate service corridor. Our Registered Nurses provide immediate local availability with priority 24-hour intake response, upfront written quotes, and continuous, familiar clinical care for Harrisdale families, coordinating directly with Armadale Health Service and local GPs.',
     fromBase: 'approx. 10 minutes',
   },
   byford: {
@@ -379,7 +379,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home clinical nursing and aged care in Byford and the Serpentine-Jarrahdale region. Professional registered nurse visits for wound care, post-hospital recovery, and Home Care Packages.',
     surroundingSuburbs: 'Armadale, Cardup, and Darling Downs',
     localHealthcareFocus: 'in-home aged care nursing, post-hospital recovery, chronic condition monitoring, and medication management',
-    localSpecificText: 'Byford is one of Perth\'s fastest-growing communities, and local families deserve high-quality clinical nursing without traveling to distant clinics. Care N Cure provides qualified Registered Nurse visits directly to Byford homes with zero travel surcharge, coordinating closely with Armadale Health Service and local GPs.',
+    localSpecificText: 'Byford is one of Perth\'s fastest-growing communities, and local families deserve high-quality clinical nursing without traveling to distant clinics. Care N Cure provides qualified Registered Nurse visits directly to Byford homes with transparent upfront quotes, coordinating closely with Armadale Health Service and local GPs.',
     fromBase: 'approx. 20 minutes',
   },
   'piara-waters': {
@@ -390,7 +390,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Professional in-home registered nurse visits across Piara Waters and Harrisdale. Clinical wound dressing, elderly care coordination, and post-discharge recovery.',
     surroundingSuburbs: 'Harrisdale, Southern River, and Cockburn Central',
     localHealthcareFocus: 'sterile wound care, medication reconciliation, elderly support, and vital sign monitoring',
-    localSpecificText: 'Minutes from our Gosnells headquarters, Piara Waters clients receive rapid clinical assessment and dedicated Registered Nurse coordination within 24 hours. Whether recovering from surgery at Fiona Stanley or needing ongoing elderly care at home, we deliver trusted 1-on-1 nursing with $0 travel surcharges.',
+    localSpecificText: 'Minutes from our Gosnells headquarters, Piara Waters clients receive rapid clinical assessment and dedicated Registered Nurse coordination within 24 hours. Whether recovering from surgery at Fiona Stanley or needing ongoing elderly care at home, we deliver trusted 1-on-1 nursing starting from $80*.',
     fromBase: 'approx. 5 minutes',
   },
   thornlie: {
@@ -401,7 +401,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Providing dedicated in-home registered nurse visits and community aged care across Thornlie, Langford, and Canning Vale. Clinical wound care, medication oversight, and dedicated nurse coordination.',
     surroundingSuburbs: 'Langford, Canning Vale, and Gosnells',
     localHealthcareFocus: 'community nursing care, elderly home care, post-surgical dressing changes, and chronic condition management',
-    localSpecificText: 'Thornlie residents are just minutes from our primary South-East Perth nursing team. We work closely with local medical centres along Spencer Road and Thornlie Square, as well as Armadale Health Service. Whether your loved one needs sterile wound management, daily medication checks, or Home Care Package coordination, we provide registered nurse visits with zero travel surcharges.',
+    localSpecificText: 'Thornlie residents are just minutes from our primary South-East Perth nursing team. We work closely with local medical centres along Spencer Road and Thornlie Square, as well as Armadale Health Service. Whether your loved one needs sterile wound management, daily medication checks, or Home Care Package coordination, we provide registered nurse visits with transparent upfront quotes.',
     fromBase: 'approx. 5–10 minutes',
   },
   'southern-river': {
@@ -485,20 +485,20 @@ const suburbsMap: Record<string, SuburbData> = {
     name: 'Baldivis',
     region: 'Perth South',
     nearestHospital: 'Rockingham General Hospital',
-    description: 'Community nursing care, NDIS clinical nursing, and aged care at home in Baldivis, Wellard, and Warnbro with zero metro travel charges.',
+    description: 'Community nursing care, NDIS clinical nursing, and aged care at home in Baldivis, Wellard, and Warnbro across our 50km Perth metro radius.',
     surroundingSuburbs: 'Wellard, Warnbro, and Rockingham',
     localHealthcareFocus: 'community nursing care Baldivis, post-hospital recovery, chronic care, and elderly medication support',
-    localSpecificText: 'Baldivis is one of Perth\'s fastest-growing outer-southern communities, where multi-generational families frequently struggle with long waitlists and travel surcharges from city-based agencies. Care N Cure provides reliable community nursing care across Baldivis, Rivergums, Settlers Hills, Wellard, and Warnbro — delivering sterile wound care, insulin/subcutaneous injections, catheter management, and Support at Home clinical nursing with $0 travel fees within our 50km service radius.',
+    localSpecificText: 'Baldivis is one of Perth\'s fastest-growing outer-southern communities, where multi-generational families frequently struggle with long waitlists and opaque city-agency billing. Care N Cure provides reliable community nursing care across Baldivis, Rivergums, Settlers Hills, Wellard, and Warnbro — delivering sterile wound care, insulin/subcutaneous injections, catheter management, and Support at Home clinical nursing within our 50km service radius.',
   },
   joondanna: {
     id: 'joondanna',
     name: 'Joondanna',
     region: 'Inner North',
     nearestHospital: 'Osborne Park Hospital, Royal Perth Hospital & Sir Charles Gairdner Hospital',
-    description: 'Community nursing care, AHPRA Registered Nurse home visits, and Support at Home care in Joondanna, Tuart Hill, Yokine, and Osborne Park with $0 metro travel fees.',
+    description: 'Community nursing care, AHPRA Registered Nurse home visits, and Support at Home care in Joondanna, Tuart Hill, Yokine, and Osborne Park across our 50km metro radius.',
     surroundingSuburbs: 'Tuart Hill, Yokine, Osborne Park, and Coolbinia',
     localHealthcareFocus: 'community nursing care Joondanna, wound dressings, catheter care, medication safety, and post-hospital recovery',
-    localSpecificText: 'Joondanna, Tuart Hill, Yokine, and Coolbinia have a large community of long-term residents and seniors wanting to stay independent at home rather than enter residential care. Care N Cure provides consistent 1-on-1 community nursing care in Joondanna — dispatching one dedicated AHPRA Registered Nurse within 24–48 hours for sterile wound care, subcutaneous injections, catheter changes, dementia support, and Support at Home clinical visits with $0 travel surcharges.',
+    localSpecificText: 'Joondanna, Tuart Hill, Yokine, and Coolbinia have a large community of long-term residents and seniors wanting to stay independent at home rather than enter residential care. Care N Cure provides consistent 1-on-1 community nursing care in Joondanna — dispatching one dedicated AHPRA Registered Nurse within 24–48 hours for sterile wound care, subcutaneous injections, catheter changes, dementia support, and Support at Home clinical visits within our 50km metro radius.',
   },
   // ── Albany Highway corridor — immediate neighbours of the Gosnells HQ ──
   maddington: {
@@ -509,7 +509,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home registered nurse visits, aged care at home, wound care, and medication management in Maddington, Orange Grove, and Martin — minutes up Albany Highway from our Gosnells headquarters.',
     surroundingSuburbs: 'Orange Grove, Martin, Kenwick, and Gosnells',
     localHealthcareFocus: 'aged care at home, sterile wound dressings, medication checks, and post-hospital recovery',
-    localSpecificText: 'Maddington sits directly along Albany Highway from our Gosnells headquarters, so our Registered Nurses are genuinely local. Many Maddington families support an older parent at home — we provide reliable nurse visits for wound care, medication oversight, diabetes and blood pressure monitoring, and recovery after a hospital stay, with $0 travel surcharge and the same dedicated nurse each visit.',
+    localSpecificText: 'Maddington sits directly along Albany Highway from our Gosnells headquarters, so our Registered Nurses are genuinely local. Many Maddington families support an older parent at home — we provide reliable nurse visits for wound care, medication oversight, diabetes and blood pressure monitoring, and recovery after a hospital stay, with upfront written quotes and the same dedicated nurse each visit.',
     fromBase: 'approx. 5 minutes',
   },
   kenwick: {
@@ -952,7 +952,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
 
                     <h3 className="text-navy text-xl font-bold">Local Service Coverage in Armadale & South-East Perth</h3>
                     <p className="text-body leading-relaxed text-sm">
-                      Operating from our headquarters in Gosnells (2232B Albany Hwy, approx. 12 minutes away), our nursing team regularly visits clients across the City of Armadale. We actively service <strong>Armadale, Kelmscott, Seville Grove, Mount Nasura, Mount Richon, Roleystone, Bedfordale, Wungong, and Champion Lakes</strong> — from short sterile wound visits to extended day shifts, with $0 travel surcharges and transparent pricing confirmed upfront.
+                      Operating from our headquarters in Gosnells (2232B Albany Hwy, approx. 12 minutes away), our nursing team regularly visits clients across the City of Armadale. We actively service <strong>Armadale, Kelmscott, Seville Grove, Mount Nasura, Mount Richon, Roleystone, Bedfordale, Wungong, and Champion Lakes</strong> — from short sterile wound visits to extended day shifts, with transparent pricing confirmed upfront.
                     </p>
 
                     <h3 className="text-navy text-xl font-bold">Post-Hospital Recovery Support: Returning Home to Armadale</h3>
@@ -985,7 +985,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
 
                     <h3 className="text-navy text-xl font-bold">Flexible Funding: Private-Pay, Home Care Packages & NDIS</h3>
                     <p className="text-body leading-relaxed text-sm">
-                      Clinical nursing in Armadale is available through private fee-for-service with transparent hourly rates ($110–$160/hr weekdays). For <strong>Support at Home</strong> or <strong>NDIS</strong> enquiries, confirm the specific service and billing with your registered provider or plan manager before booking.
+                      Clinical nursing in Armadale is available through private fee-for-service with Registered Nursing visits starting $80* (weekdays). For <strong>Support at Home</strong> or <strong>NDIS</strong> enquiries, confirm the specific service and billing with your registered provider or plan manager before booking.
                     </p>
 
                     <h3 className="text-navy text-xl font-bold">What Happens on Your First Armadale Home Visit?</h3>
@@ -1142,12 +1142,12 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                     <p className="font-bold">
                       {['bunbury', 'busselton', 'albany', 'geraldton'].includes(suburb)
                         ? `Transparent Regional WA Nursing Rates in ${data.name}`
-                        : `Zero Travel Surcharge Across ${data.name}`}
+                        : `Transparent In-Home Nursing Rates Across ${data.name}`}
                     </p>
                     <p className="text-body text-xs mt-0.5">
                       {['bunbury', 'busselton', 'albany', 'geraldton'].includes(suburb)
-                        ? `Care N Cure offers transparent hourly Registered Nurse rates ($110–$160/hr weekdays) with any regional scheduling terms confirmed in writing before care begins across ${data.name} (${data.region}).`
-                        : `Dispatched from our Gosnells headquarters (2232B Albany Hwy), we guarantee $0 travel surcharges for scheduled in-home nurse visits ($110–$160/hr weekdays vs $180–$225/hr typical Perth rates) across ${data.name} and surrounding suburbs within 50km.`}
+                        ? `Care N Cure offers transparent private Registered Nursing visits starting from $80* with any regional scheduling and travel terms confirmed in writing before care begins across ${data.name} (${data.region}).`
+                        : `Dispatched from our Gosnells headquarters (2232B Albany Hwy), Registered Nursing visits start from $80* (up to $160/hr weekdays depending on duration and complexity), with all visit and travel terms confirmed in writing upfront across ${data.name} and suburbs within 50km.`}
                     </p>
                   </div>
                 </div>
@@ -1351,7 +1351,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                 <h2 className="text-navy text-2xl font-bold">Other Suburbs We Service Near {data.name}</h2>
                 <div className="section-divider mx-auto" />
                 <p className="text-body text-sm max-w-xl mx-auto mt-2">
-                  We provide registered nurse home care visits with zero travel charges across the entire Perth metro region, including these nearby suburbs:
+                  We provide registered nurse home care visits across our 50km Perth metro service radius, including these nearby suburbs:
                 </p>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-5 gap-4 max-w-5xl mx-auto">

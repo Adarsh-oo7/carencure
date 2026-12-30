@@ -284,7 +284,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <div>
                     <h3 className="text-navy font-bold text-lg mb-1">Need a Perth Nurse at Home?</h3>
                     <p className="text-body text-xs leading-relaxed">
-                      $110–$160/hr ($0 travel within 50km) · Support at Home 0% clinical co-pay · 24–48h start.
+                      RN visits starting $80* · Support at Home 0% clinical co-pay · 24–48h start.
                     </p>
                   </div>
                   <div className="grid grid-cols-2 gap-2">

@@ -40,7 +40,7 @@ export default function ReviewPage() {
             </div>
             <p className="text-navy font-bold text-lg">Care N Cure Community Nursing</p>
             <p className="text-body text-xs mt-1">
-              Registered Nurse Led • Zero Travel Surcharges within 50km • Gosnells HQ
+              Registered Nurse Led • 50km Perth Metro Service Radius • Gosnells HQ
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 mt-4 text-xs text-slate-600">
               <span className="flex items-center gap-1">

@@ -57,7 +57,7 @@ const faqs = [
   {
     question: 'How fast can you start dementia support visits in Perth?',
     answer:
-      'After a gentle phone triage on 1300 919 663, we arrange an in-home clinical assessment within 24–48 hours across metropolitan Perth with $0 travel fees within 50km of our Gosnells headquarters.',
+      'After a gentle phone triage on 1300 919 663, we arrange an in-home clinical assessment within 24–48 hours across metropolitan Perth within 50km of our Gosnells headquarters.',
   },
 ]
 
@@ -152,7 +152,7 @@ export default function DementiaCarePerthPage() {
                   <span>Flexible Private Care &amp; Support at Home Integration</span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
-                  Engage us immediately while waiting for My Aged Care ($110–$160/hr weekdays, $0 travel surcharge within 50km) or connect Care N Cure as an associated clinical nursing provider under your existing <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> arrangement, subject to your registered provider approving a written agreement.
+                  Engage us immediately while waiting for My Aged Care (Registered Nursing visits starting $80* weekdays) or connect Care N Cure as an associated clinical nursing provider under your existing <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> arrangement, subject to your registered provider approving a written agreement.
                 </p>
                 <ul className="space-y-2 text-xs text-navy font-medium pt-1">
                   <li className="flex items-center gap-2">

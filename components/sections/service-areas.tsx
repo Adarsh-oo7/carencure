@@ -67,13 +67,13 @@ export function ServiceAreas() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-3" style={{ background: 'rgba(45, 212, 191, 0.15)', border: '1px solid rgba(45, 212, 191, 0.3)' }}>
             <Navigation className="w-4 h-4 text-teal-accent" />
             <span className="text-sm font-bold uppercase tracking-wider text-teal-accent">
-              50km Service Radius — NO Transportation Charges
+              50km Perth Metro Service Radius
             </span>
           </div>
           <h2 id="areas-heading" className="text-white text-3xl font-bold mb-4">Perth Metropolitan Suburbs & Regional WA Hubs We Cover</h2>
           <div className="w-12 h-1 rounded-full mx-auto mb-5" style={{ background: 'var(--teal-accent)' }} />
           <p style={{ color: 'rgba(255,255,255,0.85)' }} className="max-w-2xl mx-auto text-lg leading-relaxed">
-            Care N Cure provides registered nurse home visits across <strong>North of the River</strong> (Joondalup, Joondanna, Scarborough), <strong>Western Suburbs</strong>, and <strong>South-East &amp; Coastal Perth</strong> within a <strong>50km radius</strong> of our Gosnells headquarters (<strong>2232B Albany Hwy</strong>) with <strong>zero travel surcharges within that radius</strong>.
+            Care N Cure provides registered nurse home visits across <strong>North of the River</strong> (Joondalup, Joondanna, Scarborough), <strong>Western Suburbs</strong>, and <strong>South-East &amp; Coastal Perth</strong> within a <strong>50km radius</strong> of our Gosnells headquarters (<strong>2232B Albany Hwy</strong>), with transparent visit and travel terms confirmed upfront.
           </p>
         </div>
 
@@ -172,7 +172,7 @@ export function ServiceAreas() {
         {/* Guarantee Banner */}
         <div className="text-center space-y-4 pt-4 border-t border-white/10">
           <p className="text-white/80 text-sm font-medium">
-            ✨ <strong>Transparent Local Coverage:</strong> Dedicated registered nurse home visits across Perth North &amp; South with $0 travel fees within 50km of 2232B Albany Hwy, Gosnells.
+            ✨ <strong>Transparent Local Coverage:</strong> Dedicated registered nurse home visits across Perth North &amp; South within 50km of 2232B Albany Hwy, Gosnells.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link

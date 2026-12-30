@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 
 const northSuburbs = [
   { name: 'Joondalup & Edgewater (6027)', href: '/locations/joondalup', note: 'Near Joondalup Health Campus' },
-  { name: 'Joondanna & Tuart Hill (6060)', href: '/locations/joondanna', note: 'Inner-North Hub · $0 Travel' },
+  { name: 'Joondanna & Tuart Hill (6060)', href: '/locations/joondanna', note: 'Inner-North Hub · 24–48h Start' },
   { name: 'Scarborough & Trigg (6019)', href: '/locations/scarborough', note: 'Coastal North Metro' },
   { name: 'Duncraig & Carine (6023)', href: '/locations/duncraig', note: 'Senior Support & Wound Care' },
   { name: 'Karrinyup & Innaloo (6018)', href: '/locations/karrinyup', note: 'Post-Hospital & Aged Care' },
@@ -49,9 +49,9 @@ const northSuburbs = [
 
 const faqs = [
   {
-    question: 'Do you charge travel fees for home care visits north of the river in Perth?',
+    question: 'Do you cover home care visits north of the river in Perth?',
     answer:
-      'No. Care N Cure charges $0 transportation or travel surcharges for scheduled Registered Nurse home visits within 50km of our Perth practice base — covering Inner North and Northern Suburbs including Joondanna, Inglewood, Mount Lawley, Scarborough, Duncraig, Karrinyup, Sorrento, and Joondalup.',
+      'Yes. Care N Cure provides scheduled Registered Nurse home visits across our 50km Perth metro radius — covering Inner North and Northern Suburbs including Joondanna, Inglewood, Mount Lawley, Scarborough, Duncraig, Karrinyup, Sorrento, and Joondalup. Visit and travel terms are confirmed upfront in your written quote before care starts.',
   },
   {
     question: 'Which northern Perth hospitals do you coordinate discharges with?',
@@ -88,7 +88,7 @@ export default function HomeCareNorthOfTheRiverPage() {
 
       <PageHeader
         title="Home Care & In-Home Nursing North of the River Perth"
-        subtitle="Dedicated AHPRA Registered Nurses visiting Joondalup, Joondanna, Scarborough, Duncraig, Karrinyup, Inglewood & Mount Lawley — from $110/hr with $0 travel fees and 24–48h intake."
+        subtitle="Dedicated AHPRA Registered Nurses visiting Joondalup, Joondanna, Scarborough, Duncraig, Karrinyup, Inglewood & Mount Lawley — Registered Nursing visits starting $80* with 24–48h intake."
         breadcrumbItems={[
           { name: 'Locations', href: '/locations' },
           { name: 'North of the River Perth', href: '/home-care-north-of-the-river' },
@@ -101,14 +101,14 @@ export default function HomeCareNorthOfTheRiverPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             <div className="lg:col-span-7 space-y-8">
               <div>
-                <p className="section-label mb-2">Perth North Metro · Zero Travel Surcharges</p>
+                <p className="section-label mb-2">Perth North Metro · Dedicated Home RNs</p>
                 <h2 className="text-navy text-3xl font-bold">
                   Dedicated Registered Nurse Care Across Perth&apos;s Northern Suburbs
                 </h2>
                 <div className="section-divider" />
                 <div className="bg-teal-subtle/40 p-6 rounded-2xl border border-teal-border mt-4 space-y-3">
                   <p className="text-navy font-semibold text-base leading-relaxed">
-                    Families looking for <strong>home care north of the river</strong> often face multi-week waitlists or rotating casual agency staff across northern corridors. Care N Cure assigns <strong>One Dedicated AHPRA Registered Nurse Coordinator</strong> who visits your home reliably within <strong>24–48 hours</strong> — with <strong>$0 travel fees</strong> across northern Perth within our 50km metro radius.
+                    Families looking for <strong>home care north of the river</strong> often face multi-week waitlists or rotating casual agency staff across northern corridors. Care N Cure assigns <strong>One Dedicated AHPRA Registered Nurse Coordinator</strong> who visits your home reliably within <strong>24–48 hours</strong> across northern Perth within our 50km metro radius, with written quotes confirmed upfront.
                   </p>
                   <div className="flex flex-wrap gap-2 pt-1">
                     <a
@@ -178,7 +178,7 @@ export default function HomeCareNorthOfTheRiverPage() {
                     <Clock className="w-6 h-6 text-teal-accent shrink-0" />
                     <div>
                       <h4 className="text-navy font-bold text-sm">Transparent Private Rates</h4>
-                      <p className="text-body text-xs mt-1">Weekday clinical RN care <Link href="/pricing" className="text-teal-text font-semibold hover:underline">$110–$160/hr</Link> with zero lock-in contracts and zero northern metro travel surcharges.</p>
+                      <p className="text-body text-xs mt-1">Weekday clinical Registered Nursing visits <Link href="/pricing" className="text-teal-text font-semibold hover:underline">starting $80*</Link> with zero lock-in contracts and transparent quotes upfront.</p>
                     </div>
                   </div>
                 </div>

@@ -80,7 +80,7 @@ export function trackPhoneClick(location: string = 'header') {
     lead_source: 'phone_call',
     click_location: loc,
     currency: 'AUD',
-    value: 110,
+    value: 80,
   })
 }
 
@@ -94,7 +94,7 @@ export function trackWhatsAppClick(location: string = 'unknown') {
     lead_source: 'whatsapp',
     click_location: loc,
     currency: 'AUD',
-    value: 110,
+    value: 80,
   })
 }
 
@@ -134,7 +134,7 @@ export function trackFormSubmit(
     location: cleanLocation,
     funding_pathway: cleanFunding,
     currency: 'AUD',
-    value: 110,
+    value: 80,
   })
 }
 

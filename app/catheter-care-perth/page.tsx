@@ -11,7 +11,7 @@ import { ShieldCheck, CheckCircle2, Stethoscope, Activity, ClipboardCheck } from
 
 const PAGE_TITLE = 'Catheter Care at Home Perth | IDC, SPC & Continence Nurse | Care N Cure'
 const PAGE_DESC =
-  'In-home catheter & continence nursing in Perth by AHPRA Registered Nurses. Scheduled & urgent indwelling (IDC) & suprapubic (SPC) catheter changes, bladder flushes & CAUTI prevention. From $110/hr or Support at Home. Call 1300 919 663.'
+  'In-home catheter & continence nursing in Perth by AHPRA Registered Nurses. Scheduled & urgent indwelling (IDC) & suprapubic (SPC) catheter changes, bladder flushes & CAUTI prevention. RN visits starting $80* or Support at Home. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -154,7 +154,7 @@ export default function CatheterCarePerthPage() {
               <div className="bg-surface p-6 rounded-2xl border border-border space-y-3">
                 <h3 className="text-navy font-bold text-lg">Funding: Private, Support at Home &amp; NDIS</h3>
                 <p className="text-body text-sm leading-relaxed">
-                  Private weekday Registered Nurse catheter visits are billed transparently at $110–$160/hr with $0 travel surcharges within 50km of Gosnells. Support at Home participants enjoy <strong>0% clinical co-payment</strong> for approved clinical nursing arranged by their registered provider.
+                  Private Registered Nurse catheter visits start from $80* (depending on visit length, timing, and clinical complexity) with written quotes confirmed upfront. Support at Home participants enjoy <strong>0% clinical co-payment</strong> for approved clinical nursing arranged by their registered provider.
                 </p>
                 <p className="text-body text-xs leading-relaxed">{NDIS_STATUS_LINE}</p>
                 <ul className="space-y-2 text-xs text-navy font-medium pt-1">
@@ -200,7 +200,7 @@ export default function CatheterCarePerthPage() {
 
       <CTASection
         title="Discreet catheter care in the comfort of home"
-        description="Call 1300 919 663 to book an AHPRA Registered Nurse anywhere within 50km of Perth metro — zero travel fees."
+        description="Call 1300 919 663 to book an AHPRA Registered Nurse anywhere within 50km of Perth metro — RN visits starting $80*."
         secondaryLink={{ text: 'View Pricing & Rates', href: '/pricing', isPhone: false }}
       />
     </>
