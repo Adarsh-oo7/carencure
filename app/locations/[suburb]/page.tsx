@@ -114,7 +114,7 @@ const suburbsMap: Record<string, SuburbData> = {
     name: 'Applecross',
     region: 'Perth South',
     nearestHospital: 'Fiona Stanley Hospital & St John of God Murdoch',
-    description: 'Providing in-home private nursing visits, sterile wound care, and post-operative recovery around Applecross, Mount Pleasant, Ardross, and Booragoon across our 50km Perth metro radius.',
+    description: 'Providing in-home private nursing visits, sterile wound care, and post-operative recovery around Applecross, Mount Pleasant, Ardross, and Booragoon across Greater Perth.',
     surroundingSuburbs: 'Mount Pleasant, Ardross, and Alfred Cove',
     localHealthcareFocus: 'private nursing care, post-surgical rehabilitation, dementia nursing, and specialist handovers',
     localSpecificText: 'Our Registered Nurses support Applecross, Mount Pleasant, and Ardross residents returning home from St John of God Murdoch, Fiona Stanley Hospital, or private clinics along Canning Highway. Whether you require sequential post-surgical wound care, subcutaneous injections, dementia clinical support, or ongoing aged care coordination for an elderly parent, your dedicated AHPRA Registered Nurse visits within 24–48 hours with transparent upfront written quotes.',
@@ -485,20 +485,20 @@ const suburbsMap: Record<string, SuburbData> = {
     name: 'Baldivis',
     region: 'Perth South',
     nearestHospital: 'Rockingham General Hospital',
-    description: 'Community nursing care, NDIS clinical nursing, and aged care at home in Baldivis, Wellard, and Warnbro across our 50km Perth metro radius.',
+    description: 'Community nursing care, NDIS clinical nursing, and aged care at home in Baldivis, Wellard, and Warnbro across Greater Perth & Peel.',
     surroundingSuburbs: 'Wellard, Warnbro, and Rockingham',
     localHealthcareFocus: 'community nursing care Baldivis, post-hospital recovery, chronic care, and elderly medication support',
-    localSpecificText: 'Baldivis is one of Perth\'s fastest-growing outer-southern communities, where multi-generational families frequently struggle with long waitlists and opaque city-agency billing. Care N Cure provides reliable community nursing care across Baldivis, Rivergums, Settlers Hills, Wellard, and Warnbro — delivering sterile wound care, insulin/subcutaneous injections, catheter management, and Support at Home clinical nursing within our 50km service radius.',
+    localSpecificText: 'Baldivis is one of Perth\'s fastest-growing outer-southern communities, where multi-generational families frequently struggle with long waitlists and opaque city-agency billing. Care N Cure provides reliable community nursing care across Baldivis, Rivergums, Settlers Hills, Wellard, and Warnbro — delivering sterile wound care, insulin/subcutaneous injections, catheter management, and Support at Home clinical nursing with visits scheduled by arrangement.',
   },
   joondanna: {
     id: 'joondanna',
     name: 'Joondanna',
     region: 'Inner North',
     nearestHospital: 'Osborne Park Hospital, Royal Perth Hospital & Sir Charles Gairdner Hospital',
-    description: 'Community nursing care, AHPRA Registered Nurse home visits, and Support at Home care in Joondanna, Tuart Hill, Yokine, and Osborne Park across our 50km metro radius.',
+    description: 'Community nursing care, AHPRA Registered Nurse home visits, and Support at Home care in Joondanna, Tuart Hill, Yokine, and Osborne Park across Greater Perth.',
     surroundingSuburbs: 'Tuart Hill, Yokine, Osborne Park, and Coolbinia',
     localHealthcareFocus: 'community nursing care Joondanna, wound dressings, catheter care, medication safety, and post-hospital recovery',
-    localSpecificText: 'Joondanna, Tuart Hill, Yokine, and Coolbinia have a large community of long-term residents and seniors wanting to stay independent at home rather than enter residential care. Care N Cure provides consistent 1-on-1 community nursing care in Joondanna — dispatching one dedicated AHPRA Registered Nurse within 24–48 hours for sterile wound care, subcutaneous injections, catheter changes, dementia support, and Support at Home clinical visits within our 50km metro radius.',
+    localSpecificText: 'Joondanna, Tuart Hill, Yokine, and Coolbinia have a large community of long-term residents and seniors wanting to stay independent at home rather than enter residential care. Care N Cure provides consistent 1-on-1 community nursing care in Joondanna — dispatching one dedicated AHPRA Registered Nurse within 24–48 hours for sterile wound care, subcutaneous injections, catheter changes, dementia support, and Support at Home clinical visits across Greater Perth.',
   },
   // ── Albany Highway corridor — immediate neighbours of the Gosnells HQ ──
   maddington: {
@@ -1147,7 +1147,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                     <p className="text-body text-xs mt-0.5">
                       {['bunbury', 'busselton', 'albany', 'geraldton'].includes(suburb)
                         ? `Care N Cure offers transparent private Registered Nursing visits starting from $80* with any regional scheduling and travel terms confirmed in writing before care begins across ${data.name} (${data.region}).`
-                        : `Dispatched from our Gosnells headquarters (2232B Albany Hwy), Registered Nursing visits start from $80* (up to $160/hr weekdays depending on duration and complexity), with all visit and travel terms confirmed in writing upfront across ${data.name} and suburbs within 50km.`}
+                        : `Dispatched from our Gosnells headquarters (2232B Albany Hwy), Registered Nursing visits start from $80* (up to $160/hr weekdays depending on duration and complexity), with all visit and travel terms confirmed in writing upfront across ${data.name}, Greater Perth, and surrounding WA regions.`}
                     </p>
                   </div>
                 </div>
@@ -1351,7 +1351,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                 <h2 className="text-navy text-2xl font-bold">Other Suburbs We Service Near {data.name}</h2>
                 <div className="section-divider mx-auto" />
                 <p className="text-body text-sm max-w-xl mx-auto mt-2">
-                  We provide registered nurse home care visits across our 50km Perth metro service radius, including these nearby suburbs:
+                  We provide registered nurse home care visits across Greater Perth and surrounding WA regions, including these nearby suburbs:
                 </p>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-5 gap-4 max-w-5xl mx-auto">

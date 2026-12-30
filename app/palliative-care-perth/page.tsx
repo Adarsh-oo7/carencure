@@ -142,7 +142,7 @@ export default function PalliativeCarePerthPage() {
                     <div>
                       <h4 className="text-navy font-bold text-sm mb-1">24–48h Priority Intake</h4>
                       <p className="text-body text-xs leading-relaxed">
-                        Speak directly with a Registered Nurse coordinator on <a href="tel:1300919663" className="text-teal-text font-semibold hover:underline">1300 919 663</a> across our 50km Perth metro radius.
+                        Speak directly with a Registered Nurse coordinator on <a href="tel:1300919663" className="text-teal-text font-semibold hover:underline">1300 919 663</a> for Greater Perth &amp; WA coverage.
                       </p>
                     </div>
                   </div>

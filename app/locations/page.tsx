@@ -97,7 +97,7 @@ const locationFaqs = [
   {
     question: 'Which Perth suburbs do you visit and how are visit fees quoted?',
     answer:
-      'From our practice headquarters at 2232B Albany Hwy, Gosnells WA 6110, we visit suburbs within a 50km metropolitan Perth radius — including Harrisdale, Piara Waters, Canning Vale, Southern River, Armadale, Byford, Fremantle, South Perth, Subiaco, Nedlands, and Joondalup. Registered Nursing visits start from $80*, and any applicable visit, duration, and travel terms are confirmed in a written quote before care starts.',
+      'From our practice headquarters at 2232B Albany Hwy, Gosnells WA 6110, we visit homes across Greater Perth—North & South of the River, Western Suburbs, and outer corridors including Harrisdale, Piara Waters, Canning Vale, Southern River, Armadale, Byford, Fremantle, South Perth, Subiaco, Nedlands, and Joondalup—plus surrounding WA regions by arrangement. Registered Nursing visits start from $80*, and all visit, duration, and travel terms are confirmed in a written quote before care starts.',
   },
   {
     question: 'How fast can a Registered Nurse visit my Perth home?',
@@ -345,12 +345,12 @@ export default function LocationsPage() {
         <div className="section-container max-w-5xl space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-6 space-y-4">
-              <p className="section-label">50km Perth Metro Service Area · Perth WA</p>
+              <p className="section-label">Greater Perth &amp; Surrounding WA Coverage</p>
               <h2 className="text-navy text-2xl sm:text-3xl font-bold">
-                How In-Home Nursing &amp; Funded Care Work Across Perth Suburbs
+                How In-Home Nursing &amp; Funded Care Work Across Perth &amp; WA
               </h2>
               <p className="text-body text-sm leading-relaxed">
-                Every suburb in our metropolitan network receives one named AHPRA Registered Nurse Coordinator rather than rotating agency casuals. Whether your loved one lives 10 minutes from our Gosnells hub in <Link href="/locations/harrisdale" className="text-teal-text font-semibold underline">Harrisdale</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold underline">Canning Vale</Link>, <Link href="/locations/piara-waters" className="text-teal-text font-semibold underline">Piara Waters</Link>, or <Link href="/locations/southern-river" className="text-teal-text font-semibold underline">Southern River</Link>, or coastal in Fremantle, Cottesloe, and Joondalup, you receive the same nurse-led clinical standard with transparent upfront written quotes across our 50km metro radius.
+                Every suburb in our care network receives one named AHPRA Registered Nurse Coordinator rather than rotating agency casuals. Whether your loved one lives 10 minutes from our Gosnells hub in <Link href="/locations/harrisdale" className="text-teal-text font-semibold underline">Harrisdale</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold underline">Canning Vale</Link>, <Link href="/locations/piara-waters" className="text-teal-text font-semibold underline">Piara Waters</Link>, or <Link href="/locations/southern-river" className="text-teal-text font-semibold underline">Southern River</Link>, coastal in Fremantle, Cottesloe, and Joondalup, or in surrounding outer metro and WA regions, you receive the same nurse-led clinical standard with transparent upfront written quotes.
               </p>
               <div className="flex flex-wrap gap-2 pt-1">
                 {[

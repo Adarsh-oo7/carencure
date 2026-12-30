@@ -200,7 +200,7 @@ export default function CatheterCarePerthPage() {
 
       <CTASection
         title="Discreet catheter care in the comfort of home"
-        description="Call 1300 919 663 to book an AHPRA Registered Nurse anywhere within 50km of Perth metro — RN visits starting $80*."
+        description="Call 1300 919 663 to book an AHPRA Registered Nurse across Greater Perth & surrounding WA regions — RN visits starting $80*."
         secondaryLink={{ text: 'View Pricing & Rates', href: '/pricing', isPhone: false }}
       />
     </>

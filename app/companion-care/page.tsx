@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: 'Companion Care for Older Adults in Perth | Care N Cure',
   },
   description:
-    'Nurse-supervised companion care in Perth (50km metro radius). Social support, wellbeing checks, medication reminders & family updates under Support at Home or private care. Call 1300 919 663.',
+    'Nurse-supervised companion care across Greater Perth & WA. Social support, wellbeing checks, medication reminders & family updates under Support at Home or private care. Call 1300 919 663.',
   keywords: [
     'companion care perth',
     'elderly companion care perth',

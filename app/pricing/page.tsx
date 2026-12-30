@@ -94,7 +94,7 @@ export default function PricingPage() {
                   </p>
                   <div className="pt-2 border-t border-teal-border/60 flex items-center gap-2 text-teal-accent font-bold text-sm">
                     <CheckCircle2 className="w-5 h-5 shrink-0" />
-                    <span>Registered Nursing Visits Starting $80* — Serving Perth Metro within 50km!</span>
+                    <span>Registered Nursing Visits Starting $80* — Serving Greater Perth &amp; Surrounding WA Regions!</span>
                   </div>
                 </div>
               </div>
@@ -193,7 +193,7 @@ export default function PricingPage() {
                       </tr>
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Travel &amp; Visit Terms</td>
-                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">Confirmed upfront in your written quote (50km radius)</td>
+                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">Confirmed upfront in your written quote (Greater Perth &amp; WA)</td>
                         <td className="p-3.5 text-slate-600">Surprise add-ons &amp; admin markups common</td>
                       </tr>
                       <tr>

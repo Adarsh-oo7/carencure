@@ -71,12 +71,12 @@ export default function ContactPage() {
                 </p>
               </div>
 
-              {/* Service Radius Banner */}
+              {/* Service Area Banner */}
               <div className="p-4 bg-teal-subtle/50 border border-teal-border rounded-2xl flex items-center gap-3 shadow-xs">
                 <Navigation className="w-6 h-6 text-teal-accent shrink-0" />
                 <div>
-                  <h4 className="font-bold text-navy text-sm">Metropolitan Perth Service Radius</h4>
-                  <p className="text-body text-xs mt-0.5">We cover Perth metropolitan suburbs from our Gosnells headquarters (2232B Albany Hwy) with transparent travel terms confirmed upfront during clinical intake.</p>
+                  <h4 className="font-bold text-navy text-sm">Greater Perth &amp; Surrounding WA Coverage</h4>
+                  <p className="text-body text-xs mt-0.5">We cover Greater Perth suburbs and surrounding WA regions from our Gosnells headquarters (2232B Albany Hwy) with transparent visit and travel terms confirmed upfront during clinical intake.</p>
                 </div>
               </div>
 
@@ -192,7 +192,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-navy text-lg font-bold">Practice Headquarters</h3>
                     <p className="text-navy font-semibold text-sm mt-0.5">2232B Albany Hwy, Gosnells WA 6110, Australia</p>
-                    <p className="text-body text-xs mt-0.5">Serving Gosnells, Thornlie, Maddington, Kenwick, Harrisdale, Southern River, Canning Vale, Armadale, Kelmscott, Cockburn, Nedlands, Joondalup, and all Perth metro suburbs within 50km.</p>
+                    <p className="text-body text-xs mt-0.5">Serving Gosnells, Thornlie, Maddington, Kenwick, Harrisdale, Southern River, Canning Vale, Armadale, Kelmscott, Cockburn, Nedlands, Joondalup, and Greater Perth &amp; surrounding WA regions.</p>
                   </div>
                 </div>
 

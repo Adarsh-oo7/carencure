@@ -54,7 +54,7 @@ const faqs = [
   {
     question: 'Is Care N Cure an aged care agency in Perth?',
     answer:
-      'Yes, Care N Cure is a nurse-led aged care agency and in-home care provider headquartered in Gosnells (2232B Albany Hwy) serving families within 50km across metropolitan Perth. Our dedicated Registered Nurse coordinator helps plan visits and, with consent, communicate with your parent’s GP. Care N Cure does not operate residential accommodation or manage Support at Home funding.',
+      'Yes, Care N Cure is a nurse-led aged care agency and in-home care provider headquartered in Gosnells (2232B Albany Hwy), serving families across Greater Perth and surrounding WA regions. Our dedicated Registered Nurse coordinator helps plan visits and, with consent, communicate with your parent’s GP. Care N Cure does not operate residential accommodation or manage Support at Home funding.',
   },
   {
     question: 'Why choose a nurse-led aged care agency over a standard care provider?',
@@ -69,7 +69,7 @@ const faqs = [
   {
     question: 'Do you offer aged care at home in Gosnells, Harrisdale, Piara Waters, and surrounding suburbs?',
     answer:
-      'Yes. Our practice is headquartered at 2232B Albany Hwy, Gosnells WA 6110. We provide in-home aged care across Gosnells, Thornlie, Maddington, Kenwick, Harrisdale, Piara Waters, Southern River, Forrestdale, Canning Vale, Armadale, Kelmscott, Byford, Willetton, Cockburn Central and Bull Creek, plus most Perth metropolitan suburbs within 50km.',
+      'Yes. Our practice is headquartered at 2232B Albany Hwy, Gosnells WA 6110. We provide in-home aged care across Gosnells, Thornlie, Maddington, Kenwick, Harrisdale, Piara Waters, Southern River, Forrestdale, Canning Vale, Armadale, Kelmscott, Byford, Willetton, Cockburn Central and Bull Creek, as well as Greater Perth (North & South of the River) and surrounding WA regions by arrangement.',
   },
   {
     question: 'Can private nursing care start immediately while we wait for My Aged Care approval?',
@@ -187,10 +187,10 @@ export default function AgedCareAtHomePerthPage() {
                 <div className="p-4 rounded-xl border border-border bg-surface flex flex-col gap-2">
                   <div className="flex items-center gap-2.5">
                     <MapPin className="w-5 h-5 text-teal-accent shrink-0" />
-                    <h3 className="font-bold text-navy text-sm">50km Perth Metro Radius</h3>
+                    <h3 className="font-bold text-navy text-sm">Greater Perth &amp; WA Coverage</h3>
                   </div>
                   <p className="text-xs text-body">
-                    Based at 2232B Albany Hwy, Gosnells. We service Perth metro suburbs within 50km with upfront written quotes.
+                    Based at 2232B Albany Hwy, Gosnells. We service Greater Perth suburbs—North &amp; South of the River—and surrounding WA regions with upfront written quotes.
                   </p>
                 </div>
               </div>

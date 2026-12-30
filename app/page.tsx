@@ -103,7 +103,7 @@ const homeFaqs = [
     id: 'faq-suburb',
     question: 'Do you service my Perth suburb?',
     answer:
-      'We cover Perth metropolitan suburbs and surrounding areas within our 50km service radius, including Armadale, Nedlands, Subiaco, Applecross, Mount Lawley, Fremantle, South Perth, Cottesloe, City of Gosnells, Rockingham, Canning Vale, Midland, and Joondalup. If you are unsure whether we cover your area, call 1300 919 663.',
+      'We cover all Greater Perth metropolitan suburbs—North & South of the River—including Armadale, Nedlands, Subiaco, Applecross, Mount Lawley, Fremantle, South Perth, Cottesloe, City of Gosnells, Rockingham, Canning Vale, Midland, and Joondalup, plus surrounding WA regions by arrangement. Call 1300 919 663 to discuss your suburb.',
   },
   {
     id: 'faq-cost',
@@ -148,7 +148,7 @@ export default function HomePage() {
           locality: 'Gosnells',
           region: 'WA',
           postalCode: '6110',
-          areaNote: 'Perth Metro (50km)',
+          areaNote: 'Greater Perth & WA',
           href: '/locations/gosnells',
         }}
         abn="87 152 479 362"
@@ -176,7 +176,7 @@ export default function HomePage() {
               Verified Google Business Profile · 2232B Albany Hwy, Gosnells WA
             </p>
             <p className="text-sm sm:text-base font-semibold text-white">
-              Registered Nursing Visits Starting <span className="text-teal-accent">$80*</span> · <span className="text-white">North &amp; South Perth (50km)</span>
+              Registered Nursing Visits Starting <span className="text-teal-accent">$80*</span> · <span className="text-white">Greater Perth &amp; WA</span>
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
@@ -305,7 +305,7 @@ export default function HomePage() {
               <ul className="space-y-3 text-sm text-navy font-medium pt-1">
                 <li className="flex items-start gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-                  <span><strong>Transparent Private Rates:</strong> Registered Nursing visits starting $80* · Perth metro (50km)</span>
+                  <span><strong>Transparent Private Rates:</strong> Registered Nursing visits starting $80* · Greater Perth &amp; WA</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-teal-subtle text-teal-text flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>

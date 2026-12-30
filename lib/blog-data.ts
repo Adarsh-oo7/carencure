@@ -344,7 +344,7 @@ Our nurses inspect diabetic feet at every visit — regardless of whether wound 
 
 Many Perth residents attempt to manage post-surgical wounds, chronic ulcers, or skin tears at home without professional support. In straightforward cases, this may be adequate. In complex cases — or where the patient is elderly, diabetic, immunocompromised, or has poor circulation — attempting home wound management without nursing support is risky.
 
-Care N Cure provides professional [In-Home Wound Care in Perth](/wound-care) and [Post-Hospital Nursing Care](/post-hospital-care) across metropolitan suburbs within 50km of our Gosnells hub (Registered Nursing visits starting $80* private, or $0 clinical co-pay under Support at Home via approved providers). Our registered nurses bring clinical-grade products, sterile technique, and the assessment skills to identify problems early. Call 1300 919 663 or [Book an RN Assessment](/contact) within 24–48 hours.`,
+Care N Cure provides professional [In-Home Wound Care in Perth](/wound-care) and [Post-Hospital Nursing Care](/post-hospital-care) across Greater Perth and surrounding WA regions from our Gosnells hub (Registered Nursing visits starting $80* private, or $0 clinical co-pay under Support at Home via approved providers). Our registered nurses bring clinical-grade products, sterile technique, and the assessment skills to identify problems early. Call 1300 919 663 or [Book an RN Assessment](/contact) within 24–48 hours.`,
     author: 'Jinu Maecheril Sukumaran, RN',
     date: '2026-05-30',
     category: 'Wound Care',
@@ -553,7 +553,7 @@ A company listing "Western Australia" or having a registered office in Perth CBD
 
 Families should verify:
 1. **Physical Dispatch Hub**: Where are the nurses based?
-2. **Upfront Travel & Visit Terms**: Does the provider confirm any applicable travel terms in writing upfront before care begins? (Care N Cure provides written itemised quotes upfront across its **50km Perth metro radius** from Gosnells HQ).
+2. **Upfront Travel & Visit Terms**: Does the provider confirm any applicable travel terms in writing upfront before care begins? (Care N Cure provides written itemised quotes upfront across **Greater Perth & surrounding WA regions** from its Gosnells HQ).
 3. **Turnaround Time**: Can a nurse visit within 24 to 48 hours, or is there a multi-week triage backlog?
 
 ---
@@ -562,12 +562,12 @@ Families should verify:
 
 ### 1. Care N Cure Nursing Care Services — Ranked #1 Nurse-Led Practice
 - **Primary Focus**: Nurse-Led In-Home Clinical Nursing & Personalised Aged Care
-- **Headquarters**: 2232B Albany Hwy, Gosnells WA 6110 (Services all Perth metro within 50km)
+- **Headquarters**: 2232B Albany Hwy, Gosnells WA 6110 (Services Greater Perth & surrounding WA regions)
 - **Funding Models**: Private-Pay Nursing, Support at Home enquiries through a registered provider, and eligible NDIS plan-managed or self-managed nursing enquiries.
 - **Key Differentiator — "One Client. One Dedicated Nurse Coordinator"**:
   Unlike traditional agency rosters that cycle different carers through the home every week, Care N Cure pairs every client with a named, AHPRA Registered Nurse Coordinator. The same nurse oversees wound dressings, coordinates with the client’s local GP, manages medications, and performs home assessments.
 - **Assessment Speed**: Free in-home clinical assessments conducted within **24 to 48 hours**.
-- **Pricing & Transparency**: Clear private Registered Nursing visits starting from $80* across our 50km Perth metro radius. Zero participant contribution for clinical nursing under Support at Home.
+- **Pricing & Transparency**: Clear private Registered Nursing visits starting from $80* across Greater Perth & surrounding WA regions. Zero participant contribution for clinical nursing under Support at Home.
 - **Contact**: 1300 919 663 | [carencure.com.au](/)
 
 ---

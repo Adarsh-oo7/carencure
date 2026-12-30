@@ -84,15 +84,23 @@ export function MedicalBusinessSchema() {
         currenciesAccepted: 'AUD',
         paymentAccepted: 'Cash, Credit Card',
         contactPoint: PHONE_SUPPORT_CONTACT,
-        areaServed: {
-          '@type': 'GeoCircle',
-          geoMidpoint: {
-            '@type': 'GeoCoordinates',
-            latitude: -32.0713,
-            longitude: 116.0021,
+        areaServed: [
+          {
+            '@type': 'City',
+            name: 'Perth',
+            containedInPlace: { '@type': 'State', name: 'Western Australia' },
           },
-          geoRadius: '50000',
-        },
+          {
+            '@type': 'State',
+            name: 'Western Australia',
+            containedInPlace: { '@type': 'Country', name: 'Australia' },
+          },
+          ...AREA_SERVED.filter((area) => area !== 'Perth').map((area) => ({
+            '@type': 'City',
+            name: area,
+            containedInPlace: { '@type': 'State', name: 'Western Australia' },
+          })),
+        ],
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: 'Care N Cure Healthcare & Nursing Services',

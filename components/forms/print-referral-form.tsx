@@ -189,7 +189,7 @@ export function PrintReferralForm() {
           <div className="text-xs font-bold text-navy uppercase tracking-wider bg-slate-100 px-3 py-1.5 rounded mb-3 flex items-center justify-between">
             <span>1. Patient Demographics</span>
             <span className="text-[10px] text-slate-500 normal-case font-normal">
-              Serving Perth Metro within 50km of Gosnells HQ
+              Serving Greater Perth & surrounding WA regions from Gosnells HQ
             </span>
           </div>
 

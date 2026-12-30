@@ -173,7 +173,7 @@ export const FUNDED_LEVEL_SLIDES: FundedLevelSlide[] = [
     title: 'CHSP, DVA, Workers Comp, MVA & Private Nursing',
     summary:
       'Ask your GP, insurer, or registered CHSP provider about funded approvals, or arrange private RN visits starting $80*.',
-    highlights: ['CHSP entry-level & DVA pathway info', 'Workers Compensation & Motor Injury claims', 'Private RN visits starting $80* (Perth Metro 50km)'],
+    highlights: ['CHSP entry-level & DVA pathway info', 'Workers Compensation & Motor Injury claims', 'Private RN visits starting $80* (Greater Perth & WA)'],
     href: '/funded-care',
     ctaLabel: 'Compare All Pathways',
   },

@@ -34,8 +34,8 @@ const trustItems = [
   },
   {
     icon: ShieldCheck,
-    label: '50km Perth Metro Radius',
-    sub: 'Visits from our Gosnells headquarters',
+    label: 'Greater Perth & WA Coverage',
+    sub: 'Home visits North to South Perth & beyond',
     id: 'trust-travel',
     iconColor: '#0D9488',
   },

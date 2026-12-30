@@ -158,7 +158,7 @@ export default function HospitalDischargeCarePage() {
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Coming Home From Hospital in WA</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Our nurses visit homes across metropolitan Perth from our headquarters at <strong>2232B Albany Hwy, Gosnells</strong> (50km metro radius), as well as supporting transitional discharge recovery across regional Western Australia centres.
+              Our nurses visit homes across Greater Perth from our headquarters at <strong>2232B Albany Hwy, Gosnells</strong>, as well as supporting transitional discharge recovery across surrounding and regional Western Australia centres.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto">

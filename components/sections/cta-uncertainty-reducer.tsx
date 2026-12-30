@@ -60,7 +60,7 @@ export function CtaUncertaintyReducer() {
           <div>
             <p className="text-navy font-bold text-sm">Where do you visit?</p>
             <p className="text-body text-xs leading-relaxed mt-1">
-              We visit throughout metropolitan Perth and Armadale within our 50km service radius, with visit and travel terms confirmed upfront.
+              We visit throughout Greater Perth—including North, South, Western Suburbs, and Armadale—plus surrounding WA regions by arrangement, with visit and travel terms confirmed upfront.
             </p>
           </div>
         </div>

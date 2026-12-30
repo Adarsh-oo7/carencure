@@ -75,7 +75,7 @@ const faqs = [
   {
     question: 'Which Perth suburbs do your nurses visit, and how are fees confirmed?',
     answer:
-      'We service the entire Perth metropolitan area within a 50km radius of our Gosnells headquarters (2232B Albany Hwy), with all visit, hourly, and suburb travel terms confirmed transparently in writing before care starts. Our key communities include Gosnells, Harrisdale, Armadale, Byford, Canning Vale, Piara Waters, South Perth, Nedlands, Subiaco, Applecross, Fremantle, and Joondalup.',
+      'We service Greater Perth—North & South of the River—and surrounding Western Australian regions from our Gosnells headquarters (2232B Albany Hwy), with all visit, hourly, and suburb travel terms confirmed transparently in writing before care starts. Our key communities include Gosnells, Harrisdale, Armadale, Byford, Canning Vale, Piara Waters, South Perth, Nedlands, Subiaco, Applecross, Fremantle, and Joondalup.',
   },
   {
     question: 'Can private nurses help with hospital discharge and recovery at home for seniors?',
@@ -135,7 +135,7 @@ export default function ElderlyPrivateNursing() {
                   </p>
                   <div className="pt-2 border-t border-teal-border/60 flex items-center gap-2 text-teal-accent font-bold text-sm">
                     <CheckCircle2 className="w-5 h-5 shrink-0" />
-                    <span>Intake assessments arranged within 24–48 hours · 50km Perth metro service radius</span>
+                    <span>Intake assessments arranged within 24–48 hours · Serving Greater Perth &amp; WA</span>
                   </div>
                 </div>
               </div>
@@ -382,7 +382,7 @@ export default function ElderlyPrivateNursing() {
               <div className="p-5 bg-teal-subtle/30 rounded-2xl border border-teal-border/70 flex items-start gap-4">
                 <Navigation className="w-6 h-6 text-teal-accent shrink-0 mt-0.5" />
                 <div className="space-y-1">
-                  <h4 className="font-bold text-navy text-base">Serving Metropolitan Perth Within a 50km Radius</h4>
+                  <h4 className="font-bold text-navy text-base">Serving Greater Perth &amp; Surrounding WA Suburbs</h4>
                   <p className="text-body text-xs leading-relaxed">
                     Based in <Link href="/locations/harrisdale" className="text-teal-text font-semibold hover:underline">Harrisdale</Link>, our nurses regularly visit seniors across <Link href="/locations/armadale" className="text-teal-text font-semibold hover:underline">Armadale</Link>, <Link href="/locations/byford" className="text-teal-text font-semibold hover:underline">Byford</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold hover:underline">Canning Vale</Link>, <Link href="/locations/gosnells" className="text-teal-text font-semibold hover:underline">Gosnells</Link>, <Link href="/locations/south-perth" className="text-teal-text font-semibold hover:underline">South Perth</Link>, <Link href="/locations/applecross" className="text-teal-text font-semibold hover:underline">Applecross</Link>, <Link href="/locations/nedlands" className="text-teal-text font-semibold hover:underline">Nedlands</Link>, <Link href="/locations/subiaco" className="text-teal-text font-semibold hover:underline">Subiaco</Link>, and <Link href="/locations/joondalup" className="text-teal-text font-semibold hover:underline">Joondalup</Link>.
                   </p>

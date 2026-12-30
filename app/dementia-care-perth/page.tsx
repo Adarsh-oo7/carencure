@@ -57,7 +57,7 @@ const faqs = [
   {
     question: 'How fast can you start dementia support visits in Perth?',
     answer:
-      'After a gentle phone triage on 1300 919 663, we arrange an in-home clinical assessment within 24–48 hours across metropolitan Perth within 50km of our Gosnells headquarters.',
+      'After a gentle phone triage on 1300 919 663, we arrange an in-home clinical assessment within 24–48 hours across Greater Perth and surrounding WA regions from our Gosnells headquarters.',
   },
 ]
 

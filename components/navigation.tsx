@@ -395,7 +395,7 @@ export function Navigation() {
 
                         {/* Bottom link */}
                         <div className="pt-2.5 mt-2 border-t border-border flex items-center justify-between text-xs">
-                          <span className="text-[11px] text-muted-brand">Serving Perth Metro within 50km of Gosnells HQ</span>
+                          <span className="text-[11px] text-muted-brand">Serving Greater Perth &amp; surrounding WA regions</span>
                           <Link
                             href="/locations"
                             className="text-teal-text font-bold hover:underline"

@@ -126,7 +126,7 @@ export function CTASection({
           </p>
 
           <div className="flex flex-wrap justify-center gap-2 sm:gap-3 text-xs font-semibold text-white/90 mb-7 sm:mb-8">
-            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">RN Visits Starting $80* · Perth Metro (50km)</span>
+            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">RN Visits Starting $80* · Greater Perth &amp; WA</span>
             <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">Ask about funded care</span>
             <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">24–48h Home Start · No Referral Needed</span>
           </div>

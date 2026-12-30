@@ -51,7 +51,7 @@ const faqs = [
   {
     question: 'Do you cover home care visits north of the river in Perth?',
     answer:
-      'Yes. Care N Cure provides scheduled Registered Nurse home visits across our 50km Perth metro radius — covering Inner North and Northern Suburbs including Joondanna, Inglewood, Mount Lawley, Scarborough, Duncraig, Karrinyup, Sorrento, and Joondalup. Visit and travel terms are confirmed upfront in your written quote before care starts.',
+      'Yes. Care N Cure provides scheduled Registered Nurse home visits across Greater Perth and northern corridors — covering Inner North and Northern Suburbs including Joondanna, Inglewood, Mount Lawley, Scarborough, Duncraig, Karrinyup, Sorrento, Joondalup, and surrounding areas. Visit and travel terms are confirmed upfront in your written quote before care starts.',
   },
   {
     question: 'Which northern Perth hospitals do you coordinate discharges with?',
@@ -108,7 +108,7 @@ export default function HomeCareNorthOfTheRiverPage() {
                 <div className="section-divider" />
                 <div className="bg-teal-subtle/40 p-6 rounded-2xl border border-teal-border mt-4 space-y-3">
                   <p className="text-navy font-semibold text-base leading-relaxed">
-                    Families looking for <strong>home care north of the river</strong> often face multi-week waitlists or rotating casual agency staff across northern corridors. Care N Cure assigns <strong>One Dedicated AHPRA Registered Nurse Coordinator</strong> who visits your home reliably within <strong>24–48 hours</strong> across northern Perth within our 50km metro radius, with written quotes confirmed upfront.
+                    Families looking for <strong>home care north of the river</strong> often face multi-week waitlists or rotating casual agency staff across northern corridors. Care N Cure assigns <strong>One Dedicated AHPRA Registered Nurse Coordinator</strong> who visits your home reliably within <strong>24–48 hours</strong> across northern Perth and surrounding suburbs, with written quotes confirmed upfront.
                   </p>
                   <div className="flex flex-wrap gap-2 pt-1">
                     <a

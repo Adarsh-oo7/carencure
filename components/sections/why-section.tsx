@@ -67,7 +67,7 @@ export function WhySection() {
                   'Immediate start within 24–48 hours — no waitlist or GP referral needed',
                   'Clinical-grade expertise — sterile dressings, injections, vitals & meds',
                   'Direct mobile & WhatsApp line directly to your nurse coordinator',
-                  'Upfront written quotes across our 50km Perth metro radius',
+                  'Upfront written quotes across Greater Perth & surrounding WA regions',
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3 text-white/95 text-sm sm:text-base">
                     <span className="shrink-0 w-6 h-6 rounded-full bg-teal-accent/25 text-teal-accent flex items-center justify-center font-bold text-xs mt-0.5">

@@ -162,7 +162,7 @@ export default function RespiteCarePerthPage() {
                   <span>Respite Rates &amp; Funding Compatibility</span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
-                  Private weekday clinical respite visits start from <Link href="/pricing" className="text-teal-text font-semibold hover:underline">$80*</Link> (up to $160/hr depending on duration &amp; complexity) across our <strong>50km Perth metro radius</strong>. Respite can also be arranged through <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> only if your registered provider arranges the approved service, or through eligible plan-managed or self-managed <Link href="/ndis-nursing" className="text-teal-text font-semibold hover:underline">NDIS funding</Link>.
+                  Private weekday clinical respite visits start from <Link href="/pricing" className="text-teal-text font-semibold hover:underline">$80*</Link> (up to $160/hr depending on duration &amp; complexity) across <strong>Greater Perth &amp; surrounding WA regions</strong>. Respite can also be arranged through <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> only if your registered provider arranges the approved service, or through eligible plan-managed or self-managed <Link href="/ndis-nursing" className="text-teal-text font-semibold hover:underline">NDIS funding</Link>.
                 </p>
               </div>
 
