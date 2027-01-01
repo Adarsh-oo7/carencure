@@ -270,7 +270,7 @@ export default function PrivateNursing() {
                       <tr>
                         <td className="p-4 font-semibold text-navy">24-Hour Shift / Overnight Care</td>
                         <td className="p-4 font-bold text-teal-accent">Custom Quote</td>
-                        <td className="p-4 text-xs">Continuous clinical oversight for high-dependency recovery. See our full <Link href="/pricing" className="text-teal-text font-semibold hover:underline">pricing breakdown</Link>.</td>
+                        <td className="p-4 text-xs">Continuous clinical oversight for high-dependency recovery. See our full <Link href="/pricing" className="text-teal-text font-semibold hover:underline">pricing breakdown</Link> or <Link href="/after-hours-nursing-perth" className="text-teal-text font-semibold hover:underline">discuss after-hours and overnight nursing</Link>.</td>
                       </tr>
                     </tbody>
                   </table>

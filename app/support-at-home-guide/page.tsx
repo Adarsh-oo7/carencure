@@ -6,9 +6,9 @@ import { ServicePageSchema } from '@/components/schema'
 import { GuideLeadForm } from '@/components/forms/guide-lead-form'
 import { BookOpen, CheckCircle, AlertTriangle, ArrowRight, Phone } from 'lucide-react'
 
-const PAGE_TITLE = 'Support at Home Guide for Perth Families (2026) | Care N Cure'
+const PAGE_TITLE = 'Support at Home Guide for Perth Families (2027) | Care N Cure'
 const PAGE_DESC =
-  'Plain-English 2026 guide to Support at Home in Perth: assessments, classifications, quarterly budgets, what clinical nursing costs, and getting care while you wait. Free from Care N Cure.'
+  'Plain-English 2027 guide to Support at Home in Perth: assessments, classifications, quarterly budgets, what clinical nursing costs, and getting care while you wait. Free from Care N Cure.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   keywords: [
     'support at home guide',
     'support at home perth',
-    'support at home 2026',
+    'support at home 2027',
     'how does support at home work',
     'home care packages replaced support at home',
     'my aged care assessment perth',
@@ -64,12 +64,12 @@ const faqs = [
   {
     question: 'Do I pay a contribution for nursing under Support at Home?',
     answer:
-      'Clinical care, such as registered nursing, does not attract a participant contribution under Support at Home. Contributions may apply to independence and everyday-living supports depending on your circumstances. Confirm your own situation with My Aged Care or your provider.',
+      'Approved clinical supports, including nursing and personal care (from 1 October 2026), do not attract a participant contribution under Support at Home. Contributions may apply to independence and everyday living supports depending on your circumstances. Confirm your situation with My Aged Care or your registered provider.',
   },
   {
     question: 'Can we get nursing before our Support at Home budget starts?',
     answer:
-      'Yes. Many Perth families start with private Registered Nurse visits while waiting, then continue with the same nurse once their budget is assigned through their provider.',
+      'Yes, you can discuss private registered nurse visits while waiting. Once funding starts, ask your registered provider whether it can approve and arrange the same nursing service.',
   },
   {
     question: 'Is Care N Cure a registered Support at Home provider?',
@@ -94,7 +94,7 @@ export default function SupportAtHomeGuidePage() {
       />
 
       <PageHeader
-        title="The Perth Family Guide to Support at Home (2026)"
+        title="The Perth Family Guide to Support at Home (2027)"
         subtitle="What changed, how to get assessed, what nursing costs, and how to keep your parent safe while you wait — in plain English."
         breadcrumbItems={[
           { name: 'Support at Home', href: '/support-at-home' },
@@ -115,8 +115,8 @@ export default function SupportAtHomeGuidePage() {
                   'Support at Home replaced Home Care Packages on 1 November 2025.',
                   'Everything starts with a My Aged Care assessment (1800 200 422).',
                   'Funding is a quarterly budget based on one of eight classifications.',
-                  'Clinical nursing has no participant contribution under Support at Home.',
-                  'You can arrange private nursing now and keep the same nurse once funding starts.',
+                  'Approved clinical nursing and personal care have no participant contribution under Support at Home.',
+                  'You can discuss private nursing while waiting; your registered provider must approve any later funded arrangement.',
                 ].map((p) => (
                   <li key={p} className="flex gap-3 items-start text-body">
                     <CheckCircle className="w-5 h-5 text-teal-text shrink-0 mt-0.5" /> {p}
@@ -167,7 +167,7 @@ export default function SupportAtHomeGuidePage() {
                 </div>
               ))}
               <p className="text-xs text-body/80">
-                This guide is general information only and reflects program rules as we understand them at the time of writing. Always confirm your eligibility and costs with My Aged Care or your registered provider.
+                This guide is general information only. Contribution rules checked on 1 January 2027 against the <a href="https://www.health.gov.au/our-work/support-at-home/charging-for-support-at-home-services/support-at-home-participant-contributions" className="text-teal-text underline">Australian Government participant contributions guidance</a> and <a href="https://www.myagedcare.gov.au/support-at-home-costs-and-contributions" className="text-teal-text underline">My Aged Care costs and contributions</a>. Confirm eligibility, approved supports and costs with My Aged Care or your registered provider.
               </p>
             </div>
 

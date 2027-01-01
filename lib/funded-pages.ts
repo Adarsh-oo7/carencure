@@ -566,7 +566,7 @@ export const fundedPages: LandingPage[] = [
       {
         heading: 'How client contributions work (in simple terms)',
         paragraphs: [
-          'Support at Home groups services into three types. Clinical supports (like nursing) have no client contribution. Independence supports (like personal care) and everyday living supports (like cleaning) have contributions that depend on your pension or income status, as set by the government.',
+          'Support at Home groups services into three types. Approved clinical supports, including nursing and (from 1 October 2026) personal care, have no participant contribution. Independence supports such as respite or transport and everyday living supports such as cleaning may attract contributions based on your circumstances.',
           'Rules differ for people who had a Home Care Package or were assessed before 12 September 2024 — your provider or My Aged Care can confirm what applies to you.',
         ],
       },
@@ -590,7 +590,7 @@ export const fundedPages: LandingPage[] = [
       {
         question: 'Do I pay anything for nursing under Support at Home?',
         answer:
-          'Clinical supports such as nursing have no client contribution under Support at Home. The cost comes from your Support at Home budget. Other services, such as cleaning or personal care, may have a contribution.',
+          'Approved clinical supports such as nursing and personal care have no participant contribution under Support at Home. The service is funded from your approved budget. Independence and everyday living services such as transport or cleaning may attract contributions. Private visits are separate.',
       },
       {
         question: 'Is Care N Cure a registered Support at Home provider?',
@@ -610,6 +610,7 @@ export const fundedPages: LandingPage[] = [
     related: [
       { label: 'Support at Home (overview)', href: '/support-at-home' },
       { label: 'Self-managed Support at Home', href: '/support-at-home/self-managed' },
+      { label: 'Updated government rules and family guide', href: '/support-at-home-guide' },
       { label: 'Wound care', href: '/wound-care' },
       { label: 'Medication management', href: '/medication-management' },
     ],

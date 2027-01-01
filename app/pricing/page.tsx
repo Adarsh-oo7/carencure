@@ -38,11 +38,11 @@ const faqs = [
   },
   {
     question: "Can you hire a nurse for home care without a GP referral?",
-    answer: "Yes. Anyone in Perth or regional WA can hire an AHPRA Registered Nurse directly for home care visits — no doctor referral, ACAT wait, or long-term contract is required. Call 1300 919 663 to arrange an assessment within 24–48 hours.",
+    answer: "You can enquire directly about privately paid nursing without a GP referral. Some clinical procedures require a medical order or treatment plan. Call 1300 919 663 to confirm suitability, location and visit availability.",
   },
   {
     question: "Can I use NDIS or Home Care Package (HCP) funding?",
-    answer: "Yes. Care N Cure services are fully compatible with NDIS funding (Capacity Building and Core Supports) and Home Care Packages (Levels 1 through 4). We work directly with plan managers, self-managed participants, and HCP providers.",
+    answer: "Eligible nursing supports may be arranged through a self-managed or plan-managed NDIS plan, or through a registered Support at Home provider. Confirm approval, budget and billing in writing; private visits have separate charges.",
   },
   {
     question: "Is there a minimum commitment or lock-in contract?",
@@ -90,7 +90,7 @@ export default function PricingPage() {
                 <div className="section-divider my-4" />
                 <div className="bg-teal-subtle/40 p-6 rounded-2xl border border-teal-border space-y-3">
                   <p className="text-navy font-semibold text-lg leading-relaxed">
-                    At Care N Cure, we believe families deserve complete clarity when hiring a <strong>private nurse in Perth</strong>. Our clinical fees reflect high-level care delivered exclusively by AHPRA-Registered Nurses—with no hidden administration surcharges, no lock-in contracts, and full compatibility with NDIS, Home Care Packages, and self-funded private care.
+                    At Care N Cure, we believe families deserve complete clarity when hiring a <strong>private nurse in Perth</strong>. Our clinical fees reflect high-level care delivered exclusively by AHPRA-Registered Nurses—with itemised written quotes and no long-term lock-in contracts. Private fees and any eligible funded arrangements are confirmed separately before care begins.
                   </p>
                   <div className="pt-2 border-t border-teal-border/60 flex items-center gap-2 text-teal-accent font-bold text-sm">
                     <CheckCircle2 className="w-5 h-5 shrink-0" />
@@ -246,15 +246,15 @@ export default function PricingPage() {
                   </div>
                   <div className="p-4 bg-surface rounded-xl border border-border">
                     <h3 className="text-navy font-bold text-base">2. Plan-Managed &amp; Self-Managed NDIS</h3>
-                    <p className="text-body text-sm mt-1">Direct invoicing to your NDIS Plan Manager within NDIS Price Limits ($0 gap fee). Explore <Link href="/ndis-nursing/plan-managed" className="text-teal-text font-semibold hover:underline">Plan-Managed NDIS Nursing</Link>.</p>
+                    <p className="text-body text-sm mt-1">Ask your plan manager or confirm self-managed funding eligibility and applicable price limits in your written agreement. Explore <Link href="/ndis-nursing/plan-managed" className="text-teal-text font-semibold hover:underline">Plan-Managed NDIS Nursing</Link>.</p>
                   </div>
                   <div className="p-4 bg-surface rounded-xl border border-border">
                     <h3 className="text-navy font-bold text-base">3. Support at Home &amp; Home Care Packages (0% Clinical Co-Pay)</h3>
-                    <p className="text-body text-sm mt-1">Care N Cure partners as an associated clinical nursing provider alongside registered aged care providers (partner-managed or self-managed) so approved clinical nursing attracts 0% co-payment. See <Link href="/support-at-home/plan-managed" className="text-teal-text font-semibold hover:underline">Support at Home nursing options</Link>.</p>
+                    <p className="text-body text-sm mt-1">Approved Support at Home clinical nursing and personal care do not attract participant contributions. Your registered provider must arrange eligible care in writing; private visits are billed separately. See <Link href="/support-at-home/plan-managed" className="text-teal-text font-semibold hover:underline">Support at Home nursing options</Link>.</p>
                   </div>
                   <div className="p-4 bg-surface rounded-xl border border-border">
                     <h3 className="text-navy font-bold text-base">4. Scheduled 7-Day Visits &amp; Extended Care Blocks</h3>
-                    <p className="text-body text-sm mt-1">Single clinical visits, multi-hour daytime blocks, and pre-scheduled weekend or evening shifts across Perth — with a dedicated written quote prior to commencement.</p>
+                    <p className="text-body text-sm mt-1">Single clinical visits, multi-hour daytime blocks, and pre-scheduled weekend or evening shifts across Perth — with a written quote prior to commencement. <Link href="/after-hours-nursing-perth" className="text-teal-text font-semibold hover:underline">Explore after-hours and overnight nursing arrangements</Link>.</p>
                   </div>
                 </div>
               </div>

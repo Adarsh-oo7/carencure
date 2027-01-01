@@ -118,6 +118,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${BASE_URL}/after-hours-nursing-perth`,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: `${BASE_URL}/community-nursing`,
       changeFrequency: 'monthly',
       priority: 0.9,

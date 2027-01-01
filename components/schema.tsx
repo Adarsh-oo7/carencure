@@ -505,7 +505,7 @@ export function ServicePageSchema({
           followup: 'Regular home visits by dedicated nurse coordinator',
           howPerformed:
             'Registered Nurse visits patient at home for clinical assessments, medication management, wound care, and care coordination',
-          preparation: 'Free in-home clinical assessment scheduled within 24-48 hours',
+          preparation: 'Contact the registered nurse team to discuss clinical suitability, visit availability and written fees before arranging care',
         },
         ...(faqs && faqs.length > 0
           ? {

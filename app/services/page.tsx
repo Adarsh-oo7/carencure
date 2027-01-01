@@ -88,6 +88,14 @@ const services = [
     icon: Activity,
   },
   {
+    id: 'service-after-hours-nursing',
+    title: 'After-Hours & Overnight Nursing',
+    description: 'Ask about planned evening, weekend or extended nursing shifts. Phone enquiries and nursing support available 24/7; visits by arrangement.',
+    href: '/after-hours-nursing-perth',
+    image: '/images/services/private-nursing.webp',
+    icon: Stethoscope,
+  },
+  {
     id: 'service-personal-care',
     title: 'Personal Care at Home',
     description:

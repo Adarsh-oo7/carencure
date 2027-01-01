@@ -303,7 +303,7 @@ export default function SupportAtHome() {
                 { label: 'Support at Home Clinical Care', href: '/support-at-home/clinical-nursing' },
                 { label: 'Plan & Partner-Managed Care', href: '/support-at-home/plan-managed' },
                 { label: 'Associated Provider Nursing', href: '/support-at-home/self-managed' },
-                { label: 'Support at Home 2026 Guide', href: '/support-at-home-guide' },
+                { label: 'Support at Home 2027 Guide', href: '/support-at-home-guide' },
                 { label: 'Hospital Discharge Nursing', href: '/hospital-discharge-care-perth' },
               ].map(({ label, href }) => (
                 <Link
