@@ -6,9 +6,9 @@ import { FAQSection } from '@/components/sections/faq-section'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Care N Cure FAQ | Rates, Support at Home & Nursing Questions Perth',
+    absolute: 'Care N Cure FAQ | Home Nursing Rates & SaH Perth',
   },
-  description: 'Answers about Care N Cure private nursing rates (RN visits starting $80*), Support at Home 0% clinical co-payment, NDIS billing & in-home nurse visits by arrangement in Perth. Call 1300 919 663.',
+  description: 'Answers on private nursing rates (from $80*), Support at Home clinical care, NDIS billing & in-home nurse visits across Greater Perth. Call 1300 919 663.',
   alternates: { canonical: 'https://carencure.com.au/faq' },
 }
 
@@ -30,9 +30,9 @@ const allFaqs = [
   },
   {
     id: 'faq-1',
-    question: 'What is the Support at Home program in 2026?',
+    question: 'What is the Support at Home program?',
     answer:
-      "It's the Australian Government's main program for in-home aged care in 2026. It replaced Home Care Packages on 1 November 2025 and introduced eight classification levels with quarterly budgets.",
+      "It's the Australian Government's main program for in-home aged care, having replaced Home Care Packages on 1 November 2025 with eight classification levels, quarterly budgets, and an End-of-Life Pathway.",
   },
   {
     id: 'faq-2',

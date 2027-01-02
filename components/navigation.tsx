@@ -26,7 +26,7 @@ const agedCareServices = [
   { label: 'Aged Care at Home Perth', href: '/aged-care-at-home-perth', desc: 'Comprehensive senior home care in Perth' },
   { label: 'Dementia Care at Home', href: '/dementia-care-perth', desc: 'One Dedicated Nurse model for memory care' },
   { label: 'In-Home Respite Care', href: '/respite-care-perth', desc: 'Planned & urgent carer relief in Perth' },
-  { label: 'Support at Home (2026)', href: '/support-at-home', desc: 'Guidance & care under the new framework' },
+  { label: 'Support at Home', href: '/support-at-home', desc: 'Guidance & clinical nursing under Support at Home' },
   { label: 'Support at Home 2027 Guide', href: '/support-at-home-guide', desc: 'Free online family guide & contribution rules' },
   { label: 'Home Care Packages (HCP)', href: '/homecare-packages', desc: 'Self-managed & provider-managed support' },
   { label: 'Elderly Care at Home', href: '/private-nursing/elderly-care', desc: 'Dedicated senior nurse companion & checks' },

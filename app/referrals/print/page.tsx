@@ -2,9 +2,12 @@ import type { Metadata } from 'next'
 import { PrintReferralForm } from '@/components/forms/print-referral-form'
 
 export const metadata: Metadata = {
-  title: 'Printable Clinical Referral Form | Hospital & GP In-Home Nursing Perth | Care N Cure',
+  title: {
+    absolute: 'Printable Clinical Referral Form Perth | Care N Cure',
+  },
   description:
     'Download and print the official Care N Cure clinical referral form for hospital discharge coordinators, GPs, and specialists in Perth, WA.',
+  alternates: { canonical: 'https://carencure.com.au/referrals/print' },
   robots: {
     index: true,
     follow: true,

@@ -20,10 +20,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Community Nursing Perth | Registered Nurses at Home | Care N Cure',
+    absolute: 'Clinical & Community Nursing Services Perth | Care N Cure',
   },
   description:
-    'Community nursing across Greater Perth: registered nurse home visits for wound care, medication support, catheter care and monitoring. Call 1300 919 663.',
+    'Clinical & community nursing services at home across Greater Perth: wound care, meds, catheters & monitoring by AHPRA RNs. From $80*. Call 1300 919 663.',
   keywords: [
     'clinical nursing at home perth',
     'community nursing perth',
@@ -117,8 +117,8 @@ export default function CommunityNursingPage() {
       />
 
       <PageHeader
-        title="Community Nursing Care Perth"
-        subtitle="AHPRA-registered nurses delivering clinical treatments, health assessments, and ongoing care at home."
+        title="Clinical & Community Nursing Services Perth"
+        subtitle="AHPRA-registered nurses delivering clinical nursing services, health assessments, and ongoing care at home across Greater Perth."
         breadcrumbItems={[
           { name: 'Services', href: '/services' },
           { name: 'Community Nursing', href: '/community-nursing' },

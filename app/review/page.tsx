@@ -5,9 +5,11 @@ import { ReviewFunnel } from '@/components/review/review-funnel'
 import { Star, Heart, CheckCircle2, Phone, MapPin } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Leave a Review | Care N Cure Perth In-Home Nursing',
+  title: {
+    absolute: 'Leave a Google Review | Perth Home Nursing | Care N Cure',
+  },
   description:
-    'Share your experience with Care N Cure Registered Nurses in Perth. Your feedback helps local Western Australian families and participants find trusted community care.',
+    'Share your feedback with Care N Cure Registered Nurses in Perth to help local Western Australian families and NDIS participants find trusted home care.',
   alternates: { canonical: 'https://carencure.com.au/review' },
   openGraph: {
     title: 'Leave a Review | Care N Cure Perth In-Home Nursing',

@@ -8,10 +8,10 @@ import { Activity, CheckCircle, HeartPulse, ShieldCheck, Dumbbell, ArrowRight, P
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Physiotherapist Perth | In-Home Physio & Allied Health | Care N Cure',
+    absolute: 'Home Physiotherapist Perth | Mobile Rehab | Care N Cure',
   },
   description:
-    'Experienced physiotherapists visiting your home across Perth. Post-surgery rehab, mobility improvement, falls prevention & chronic pain management. NDIS, HCP & private. Call 1300 919 663.',
+    'Mobile physiotherapists visiting your home across Greater Perth for post-surgery rehab, mobility, falls prevention & NDIS or aged care. Call 1300 919 663.',
   keywords: [
     'home physiotherapist perth',
     'physiotherapist home visit perth',

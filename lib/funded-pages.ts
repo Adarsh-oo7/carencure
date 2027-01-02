@@ -56,9 +56,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'funding-guide',
     hub: 'ndis',
-    metaTitle: 'Using NDIS Funding for Nursing in Perth | Plan & Self-Managed Guide | Care N Cure',
+    metaTitle: 'NDIS Funding for Nursing Perth | Plan Guide | Care N Cure',
     metaDescription:
-      'How Plan-Managed & Self-Managed NDIS participants in Perth use their plan for in-home Registered Nurse care: budgets, direct plan-manager billing, service agreements and clinical assessments.',
+      'How Plan-Managed & Self-Managed NDIS participants in Perth use NDIS funding for in-home Registered Nurse care, agreements and assessments.',
     label: 'NDIS Participant Guide',
     h1: 'How to Use Your NDIS Plan for In-Home Nursing in Perth',
     subtitle:
@@ -148,9 +148,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'support-coordinators',
     hub: 'ndis',
-    metaTitle: 'NDIS Nursing Referrals Perth | For Support Coordinators & Plan Managers | Care N Cure',
+    metaTitle: 'NDIS Nursing Referrals Perth | Coordinators | Care N Cure',
     metaDescription:
-      'Refer NDIS participants to a Perth Registered Nurse team. Fast nursing assessments, clear quotes within NDIS price limits, written clinical reports and one dedicated nurse per participant.',
+      'Refer NDIS participants to a Perth Registered Nurse team. Nursing assessments, NDIS price-limit quotes, clinical reports & one dedicated nurse.',
     label: 'For Support Coordinators',
     h1: 'NDIS Nursing Referrals in Perth for Support Coordinators',
     subtitle:
@@ -222,9 +222,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'catheter-care',
     hub: 'ndis',
-    metaTitle: 'NDIS Catheter Care Perth | Suprapubic & Indwelling Catheter Nurse | Care N Cure',
+    metaTitle: 'NDIS Catheter Care Perth | SPC & IDC Nurse | Care N Cure',
     metaDescription:
-      'In-home catheter and continence care for NDIS participants in Perth. Registered Nurses for suprapubic (SPC) and indwelling catheter changes, site care, continence assessments and carer training.',
+      'In-home catheter & continence care for NDIS participants in Perth by AHPRA RNs: SPC & IDC changes, site care & carer training. Call 1300 919 663.',
     label: 'NDIS Clinical Support',
     h1: 'NDIS Catheter & Continence Care at Home in Perth',
     subtitle:
@@ -282,9 +282,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'peg-feeding',
     hub: 'ndis',
-    metaTitle: 'NDIS PEG Feeding Nurse Perth | Enteral Nutrition & Stoma Care at Home | Care N Cure',
+    metaTitle: 'NDIS PEG Feeding Nurse Perth | Tube & Stoma | Care N Cure',
     metaDescription:
-      'In-home PEG and enteral feeding support for NDIS participants in Perth. Registered Nurses for feeds, flushes, stoma site care, medication via tube and support-worker training.',
+      'In-home PEG and enteral feeding support for NDIS participants in Perth by Registered Nurses: feeds, flushes, stoma care & carer training.',
     label: 'NDIS Clinical Support',
     h1: 'NDIS PEG & Enteral Feeding Support at Home in Perth',
     subtitle:
@@ -332,9 +332,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'bowel-care',
     hub: 'ndis',
-    metaTitle: 'NDIS Complex Bowel Care Perth | In-Home Registered Nurse | Care N Cure',
+    metaTitle: 'NDIS Complex Bowel Care Perth | Home Nurse | Care N Cure',
     metaDescription:
-      'Complex bowel care at home for NDIS participants in Perth, including people with spinal cord injury or neurological conditions. Dignified, consistent care from a dedicated Registered Nurse.',
+      'Complex bowel care at home for NDIS participants in Perth with spinal cord injury or neurological needs by a dedicated Registered Nurse.',
     label: 'NDIS Clinical Support',
     h1: 'NDIS Complex Bowel Care at Home in Perth',
     subtitle:
@@ -377,9 +377,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'diabetes-insulin',
     hub: 'ndis',
-    metaTitle: 'NDIS Diabetes & Insulin Nurse Perth | In-Home Diabetes Management | Care N Cure',
+    metaTitle: 'NDIS Diabetes & Insulin Nurse Perth | Home Care | Care N Cure',
     metaDescription:
-      'In-home diabetes and insulin support for NDIS participants in Perth. Registered Nurses for insulin administration, blood glucose monitoring, hypo plans and support-worker training.',
+      'In-home diabetes and insulin nursing for NDIS participants in Perth by Registered Nurses: insulin doses, glucose checks & carer training.',
     label: 'NDIS Clinical Support',
     h1: 'NDIS Diabetes & Insulin Support at Home in Perth',
     subtitle:
@@ -427,9 +427,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'wound-pressure-care',
     hub: 'ndis',
-    metaTitle: 'NDIS Wound & Pressure Injury Care Perth | In-Home Nurse | Care N Cure',
+    metaTitle: 'NDIS Wound & Pressure Care Perth | Home RN | Care N Cure',
     metaDescription:
-      'In-home wound and pressure injury care for NDIS participants in Perth. Registered Nurses for dressings, pressure area prevention, skin checks and support-worker training.',
+      'In-home wound and pressure injury care for NDIS participants in Perth by Registered Nurses: dressings, skin checks & pressure prevention.',
     label: 'NDIS Clinical Support',
     h1: 'NDIS Wound & Pressure Injury Care at Home in Perth',
     subtitle:
@@ -683,9 +683,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'choosing-a-provider',
     hub: 'sah',
-    metaTitle: 'How to Choose a Support at Home Provider in Perth | 2026 Checklist | Care N Cure',
+    metaTitle: 'Choose a Support at Home Provider Perth (2027) | Care N Cure',
     metaDescription:
-      'A practical checklist for choosing a Support at Home or aged care provider in Perth: questions to ask about fees, nurse access, staff consistency, coverage of your suburb and how to switch.',
+      '2027 Perth Support at Home checklist: compare provider fees, nurse access, staff continuity, suburb coverage & switching rules.',
     label: 'Family Guide',
     h1: 'How to Choose a Support at Home Provider in Perth',
     subtitle:
@@ -752,9 +752,9 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'plan-managed',
     hub: 'sah',
-    metaTitle: 'Plan & Partner-Managed Support at Home Nurse Perth | Care N Cure',
+    metaTitle: 'Partner & Plan-Managed Support at Home Perth | Care N Cure',
     metaDescription:
-      'Support at Home nursing Perth through partner-managed or plan-managed arrangements with $0 clinical co-pay. Associated AHPRA Registered Nurses alongside your registered provider.',
+      'Support at Home clinical nursing Perth with registered provider approval: 0% clinical co-pay alongside your registered provider.',
     label: 'Partner & Plan-Managed Support at Home',
     h1: 'Plan-Managed & Partner-Managed Support at Home Nursing in Perth',
     subtitle:

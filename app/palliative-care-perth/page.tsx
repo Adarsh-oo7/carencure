@@ -7,9 +7,9 @@ import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
 import { Heart, ShieldCheck, HeartPulse, CheckCircle2, Phone, Stethoscope, Clock } from 'lucide-react'
 
-const PAGE_TITLE = 'Palliative Care at Home Perth | Private End-of-Life Nursing | Care N Cure'
+const PAGE_TITLE = 'Palliative Care at Home Perth | Home RNs | Care N Cure'
 const PAGE_DESC =
-  'Compassionate palliative & end-of-life nursing care at home in Perth. AHPRA Registered Nurses for pain & symptom monitoring, syringe driver checks, family respite & Support at Home. Visits by arrangement. Call 1300 919 663.'
+  'Palliative & end-of-life nursing care at home across Greater Perth. Pain monitoring, carer respite & Support at Home options by arrangement. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },

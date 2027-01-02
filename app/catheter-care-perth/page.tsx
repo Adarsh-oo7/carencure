@@ -9,9 +9,9 @@ import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-s
 import { NDIS_STATUS_LINE } from '@/lib/registration'
 import { ShieldCheck, CheckCircle2, Stethoscope, Activity, ClipboardCheck } from 'lucide-react'
 
-const PAGE_TITLE = 'Catheter Care at Home Perth | IDC, SPC & Continence Nurse | Care N Cure'
+const PAGE_TITLE = 'Catheter Care at Home Perth | IDC & SPC | Care N Cure'
 const PAGE_DESC =
-  'In-home catheter & continence nursing in Perth by AHPRA Registered Nurses. Scheduled & urgent indwelling (IDC) & suprapubic (SPC) catheter changes, bladder flushes & CAUTI prevention. RN visits starting $80* or Support at Home. Call 1300 919 663.'
+  'In-home IDC & SPC catheter and continence nursing across Greater Perth by AHPRA Registered Nurses. Starting $80* or Support at Home. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },

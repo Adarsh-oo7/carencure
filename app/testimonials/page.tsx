@@ -6,7 +6,7 @@ import { BreadcrumbSchema } from '@/components/schema'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Clinical Quality & Feedback | Governance & Standards | Care N Cure Perth',
+    absolute: 'Clinical Quality & Governance Perth | Care N Cure',
   },
   description: 'Our clinical quality framework, AHPRA regulatory compliance, feedback procedures, and healthcare governance for in-home nursing care across Perth.',
   alternates: { canonical: 'https://carencure.com.au/testimonials' },

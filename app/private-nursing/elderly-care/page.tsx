@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     absolute: 'Elderly Nursing Care at Home in Perth | Care N Cure',
   },
   description:
-    'Private enquiries welcome. In-home elderly nursing care in Perth with Registered Nursing visits starting $80*. Dedicated AHPRA RN for ageing parents, dementia & Support at Home ($0 co-pay). Call 1300 919 663.',
+    'In-home elderly nursing care in Perth with Registered Nursing visits starting $80*. Dedicated AHPRA RN for parents, dementia & aged care. Call 1300 919 663.',
   keywords: [
     'at home nurse for elderly perth',
     'private in home care for the elderly perth',

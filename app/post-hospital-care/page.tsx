@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: {
     absolute: 'Post-Hospital Recovery Nursing at Home | Perth',
   },
-  description: 'Post-hospital nursing care at home in Perth from AHPRA Registered Nurses. Hospital-to-home transitions, sterile wound care, medication checks, Support at Home ($0 clinical co-pay), NDIS & private nursing. Call 1300 919 663.',
+  description: 'Post-hospital nursing care at home across Greater Perth: sterile wound dressings, medication checks & recovery by AHPRA RNs. Call 1300 919 663.',
   keywords: [
     'post hospital nursing care perth',
     'post hospital care perth',

@@ -9,9 +9,9 @@ import { CheckCircle2, ShieldCheck, Phone, HelpCircle, DollarSign, Award, Clock 
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Perth Home Nursing Rates (From $80*) & SaH Co-Pay Guide',
+    absolute: 'Home Nursing & Hire a Nurse Cost Perth ($80*) | Care N Cure',
   },
-  description: 'Transparent private nursing rates in Perth (Registered Nursing visits starting $80*), Support at Home 0% clinical co-pay via approved providers, and Plan-Managed NDIS billing. Call 1300 919 663.',
+  description: 'Private home nurse & hire-a-nurse-for-a-day cost in Perth: RN visits from $80*, upfront quotes, Support at Home 0% co-pay & NDIS billing. Call 1300 919 663.',
   keywords: [
     'private nursing rates perth',
     'private nurse cost perth',

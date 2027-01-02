@@ -240,7 +240,7 @@ export function MedicalBusinessSchema() {
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'MedicalProcedure',
-                name: 'Support at Home 2026 Guide',
+                name: 'Support at Home Family Guide',
                 url: `${SITE_URL}/support-at-home-guide`,
               },
             },

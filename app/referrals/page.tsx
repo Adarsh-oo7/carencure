@@ -9,10 +9,10 @@ import { ReferralForm } from '@/components/forms/referral-form'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'GP & Hospital Discharge Nursing Referrals Perth | Care N Cure',
+    absolute: 'GP & Hospital Nursing Referrals Perth | Care N Cure',
   },
   description:
-    'Clinician referral pathway for hospital discharge planners, Perth GPs, and allied health teams. Refer patients for post-surgical wound care & RN home visits. Ask about referral and home assessment availability.',
+    'Clinician referral pathway for Perth hospital discharge planners, GPs & allied health teams: post-surgical wound care & RN home visits. Call 1300 919 663.',
   keywords: [
     'gp nursing referral perth',
     'hospital discharge nursing referral perth',
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://carencure.com.au/referrals' },
   openGraph: {
-    title: 'GP & Hospital Discharge Nursing Referrals Perth | Care N Cure',
+    title: 'GP & Hospital Nursing Referrals Perth | Care N Cure',
     description:
-      'Streamlined clinician referral pathway for Perth hospital discharge teams, GPs & allied health professionals. Ask about referral and home assessment availability.',
+      'Streamlined clinician referral pathway for Perth hospital discharge teams, GPs & allied health professionals. Ask about home assessment availability.',
     url: 'https://carencure.com.au/referrals',
   },
 }

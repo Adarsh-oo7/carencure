@@ -91,7 +91,7 @@ Call 1300 919 663 or visit carencure.com.au/contact to book a free initial asses
   {
     id: '2',
     slug: 'post-surgery-recovery-tips',
-    title: 'Post-Surgery Recovery at Home: What Perth Patients Need to Know',
+    title: 'Post-Surgery Recovery at Home Perth | Nursing Tips',
     excerpt:
       'Expert guidance from registered nurses on safe, successful post-surgical recovery at home in Perth — including when to call your nurse and what to watch for.',
     content: `Recovering from surgery at home in Perth is entirely achievable with the right nursing support in place. Whether you have had a joint replacement at Hollywood Private, cardiac surgery at Fiona Stanley, or an elective procedure at Hollywood Private or Mount Hospital, the period following discharge is arguably more important than the surgery itself.
@@ -180,7 +180,7 @@ Call us on 1300 919 663 to arrange a pre-discharge consultation or to start post
   {
     id: '3',
     slug: 'managing-chronic-diseases',
-    title: 'Managing Chronic Diseases at Home: A Nurse-Led Guide for Perth Residents',
+    title: 'Managing Chronic Diseases at Home: Perth Nurse Guide',
     excerpt:
       'Expert nursing advice on managing diabetes, heart failure, COPD, and other chronic conditions safely at home in Perth — with registered nurse oversight.',
     content: `Living with a chronic disease requires a level of daily clinical vigilance that most people find difficult to sustain alone. Diabetes, heart failure, COPD, chronic kidney disease, and Parkinson's disease all demand consistent monitoring, medication adherence, and rapid recognition of deterioration. When managed well, chronic disease can be lived with comfortably. When managed poorly, it leads to avoidable hospital admissions and serious complications.
@@ -362,8 +362,8 @@ Care N Cure provides professional [In-Home Wound Care in Perth](/wound-care) and
   {
     id: '5',
     slug: 'how-to-find-a-private-nurse-in-perth',
-    title: 'How to Find a Private Nurse in Perth (Without Getting Lost in the System)',
-    excerpt: 'Discover what a private nurse actually does, how fast care can start, what it costs, and how to hire a qualified clinical professional in Perth without the waitlist.',
+    title: 'How to Find a Private Nurse in Perth | Home Nursing Guide',
+    excerpt: 'Learn what a private nurse in Perth does, what home visits cost (from $80*), and how to arrange AHPRA Registered Nurse care without long waitlists.',
     content: `Navigating the healthcare system when a loved one needs professional medical support at home can feel like learning a foreign language in a crisis. If you are searching for a **private nurse** or a **home nurse in Perth**, you have likely run into a frustrating wall of jargon, long waitlists, and rotating rosters of support workers. Because the people you love deserve to stay home safely, understanding how to hire a qualified clinical professional is the key to preventing unnecessary hospital readmissions.
 
 ## What Does a Private Nurse Actually Do?
@@ -520,9 +520,9 @@ If you or a loved one has an upcoming procedure at Hollywood Private, Bethesda, 
   {
     id: '9',
     slug: 'best-home-care-providers-perth',
-    title: 'How to Choose a Home Care Provider in Perth: Nursing & Aged Care Guide',
+    title: 'Best Home Care Providers Perth (2027 Rates Guide)',
     excerpt:
-      'Questions to ask when comparing home care providers across Perth: nursing qualifications, home visit availability, written fees, Support at Home and NDIS arrangements.',
+      'Compare Perth home care & Support at Home providers in 2027: RN qualifications, written quotes from $80*, availability, and NDIS or aged care options.',
     content: `Choosing a home nursing or aged care provider in Greater Perth starts with understanding what care your family actually needs. Some people need clinical visits from a registered nurse; others need assistance with personal care, routines or companionship. The right provider depends on those needs, location, staff availability and your funding arrangements.
 
 ## 1. Identify the type of home care you need

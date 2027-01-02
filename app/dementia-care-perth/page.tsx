@@ -7,9 +7,9 @@ import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
 import { Brain, ShieldCheck, UserCheck, CheckCircle2, HeartHandshake, Pill } from 'lucide-react'
 
-const PAGE_TITLE = 'Dementia Care at Home Perth | Nurse-Led Memory Support | Care N Cure'
+const PAGE_TITLE = 'Dementia Care at Home Perth | Nursing | Care N Cure'
 const PAGE_DESC =
-  'Calm, familiar dementia & Alzheimer’s nursing care at home in Perth. Dedicated registered nurse coordinator with familiar backup cover. Medication safety, UTI/delirium screening & Support at Home. Call 1300 919 663.'
+  'Calm, familiar dementia & Alzheimer’s home nursing across Greater Perth. Dedicated RN coordinator for medication safety, UTI checks & respite. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },

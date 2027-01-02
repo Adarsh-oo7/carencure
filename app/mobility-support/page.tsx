@@ -8,9 +8,9 @@ import { PersonStanding, ShieldCheck, HeartPulse, Sparkles, CheckCircle } from '
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Mobility Support Perth | Home Mobility Assistance | Care N Cure',
+    absolute: 'Mobility Support at Home Perth | Care N Cure',
   },
-  description: 'Safe mobility support at home with clinical oversight. Fall prevention, transfer assistance & equipment guidance from registered nurses across Perth.',
+  description: 'Safe mobility support at home with clinical oversight: fall prevention, transfer assistance & equipment guidance from RNs across Perth.',
   alternates: { canonical: 'https://carencure.com.au/mobility-support' },
 }
 

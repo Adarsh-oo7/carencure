@@ -8,10 +8,10 @@ import { Heart, CheckCircle, HeartPulse, ShieldCheck, ArrowRight, UserCheck, Spa
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Personal Care at Home Perth | In-Home Personal Care Services WA | Care N Cure',
+    absolute: 'Personal Care at Home Perth | RN-Led Support | Care N Cure',
   },
   description:
-    'Professional personal care services at home in Perth. Nurse-supervised bathing, grooming, dressing & continence care for elderly & NDIS clients. Call 1300 919 663.',
+    'Nurse-supervised personal care at home in Perth: showering, grooming, dressing & continence care for elderly & NDIS clients. Call 1300 919 663.',
   keywords: [
     'personal care at home perth',
     'personal care services perth',

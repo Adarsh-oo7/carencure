@@ -22,10 +22,10 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Nursing Gosnells & Perth | Aged Care at Home | Care N Cure',
+    absolute: 'Home Nursing Gosnells & Perth | Aged Care | Care N Cure',
   },
   description:
-    'Registered nurse home visits from our Gosnells headquarters (2232B Albany Hwy) across Maddington, Thornlie, Kenwick, Canning Vale & Greater Perth. Call 1300 919 663 for 24/7 phone and nursing support.',
+    'Registered nurse home visits from our Gosnells HQ across Greater Perth for aged care & wound care. Visits from $80*; call 1300 919 663 (24/7 support).',
   keywords: [
     'home nursing gosnells',
     'home care gosnells',
