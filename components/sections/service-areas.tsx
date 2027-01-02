@@ -106,8 +106,8 @@ export function ServiceAreas() {
               href: '/locations/rockingham',
             },
             {
-              title: 'Regional availability enquiries',
-              suburbs: 'Availability must be confirmed before booking',
+              title: 'Eastern Suburbs, Hills & All Greater Perth',
+              suburbs: 'Midland · Kalamunda · Morley · Bayswater · Belmont · Stirling · Mandurah & Regional WA',
               href: '/locations',
             },
           ].map((corridor) => (

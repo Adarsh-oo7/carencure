@@ -31,9 +31,10 @@ const PHONE_SUPPORT_CONTACT = {
 }
 
 const AREA_SERVED = [
-  'Perth', 'Nedlands', 'Subiaco', 'Cottesloe', 'Claremont',
+  'Perth', 'Greater Perth', 'Perth CBD', 'North Perth', 'South Perth',
+  'Nedlands', 'Subiaco', 'Cottesloe', 'Claremont',
   'Mount Lawley', 'Inglewood', 'Gosnells', 'Armadale',
-  'Rockingham', 'Fremantle', 'South Perth', 'Mount Pleasant',
+  'Rockingham', 'Fremantle', 'Mount Pleasant',
   'Wembley', 'Floreat', 'Leederville', 'Victoria Park',
   'Joondalup', 'Midland', 'Booragoon', 'Canning Vale',
   'Applecross', 'Scarborough', 'Sorrento', 'Duncraig',
@@ -43,7 +44,9 @@ const AREA_SERVED = [
   'Southern River', 'Forrestdale', 'Willetton', 'Kelmscott',
   'Cockburn Central', 'Success', 'Atwell', 'Bull Creek', 'Leeming',
   'Melville', 'Baldivis', 'Riverton', 'Huntingdale', 'Maddington',
-  'Kenwick', 'Beckenham', 'Langford',
+  'Kenwick', 'Beckenham', 'Langford', 'Joondanna', 'Stirling',
+  'Wanneroo', 'Kalamunda', 'Bayswater', 'Morley', 'Belmont',
+  'Bassendean', 'Ellenbrook', 'Kwinana', 'Mandurah',
 ]
 
 // ── MedicalOrganization (Homepage primary schema) ──────────────────────────
@@ -376,9 +379,13 @@ export function LocalBusinessSchema() {
     name: 'CARE N CURE NURSING CARE SERVICES',
     alternateName: ['Care N Cure Nursing Care Services', 'Care N Cure'],
     description:
-      'In-home nursing care by registered nurses. Gosnells & Greater Perth, WA. Dedicated nurse coordinators for private nursing, aged care at home, wound care, medication management, and post-hospital support.',
+      'In-home nursing care by AHPRA registered nurses headquartered at 2232B Albany Hwy, Gosnells WA 6110 (office — no walk-ins), visiting all suburbs across Greater Perth, WA (North, South, East, West & Outer Metro). Phone support 24/7.',
     url: SITE_URL,
     hasMap: GBP_URL,
+    sameAs: [
+      GBP_URL,
+      'https://www.instagram.com/carencurenursing/',
+    ],
     image: `${SITE_URL}/logo.png`,
     telephone: PHONE_SCHEMA,
     email: EMAIL,
@@ -392,11 +399,30 @@ export function LocalBusinessSchema() {
       longitude: 116.0021,
     },
     priceRange: '$$',
-    areaServed: AREA_SERVED.map((area) => ({
-      '@type': 'City',
-      name: area,
-      containedInPlace: { '@type': 'State', name: 'Western Australia' },
-    })),
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '00:00',
+        closes: '23:59',
+      },
+    ],
+    areaServed: [
+      {
+        '@type': 'AdministrativeArea',
+        name: 'Greater Perth, Western Australia',
+      },
+      {
+        '@type': 'State',
+        name: 'Western Australia',
+        containedInPlace: { '@type': 'Country', name: 'Australia' },
+      },
+      ...AREA_SERVED.map((area) => ({
+        '@type': 'City',
+        name: area,
+        containedInPlace: { '@type': 'State', name: 'Western Australia' },
+      })),
+    ],
     contactPoint: PHONE_SUPPORT_CONTACT,
   }
 
@@ -632,7 +658,7 @@ const suburbGeo: Record<string, SuburbGeoData> = {
   nedlands:        { lat: -31.982,  lng: 115.806,  postCode: '6009', nearbySuburbs: 'Dalkeith, Crawley, Shenton Park' },
   subiaco:         { lat: -31.948,  lng: 115.826,  postCode: '6008', nearbySuburbs: 'Jolimont, West Perth, Daglish' },
   cottesloe:       { lat: -31.993,  lng: 115.756,  postCode: '6011', nearbySuburbs: 'Swanbourne, Peppermint Grove, Mosman Park' },
-  gosnells:        { lat: -32.080,  lng: 116.005,  postCode: '6110', nearbySuburbs: 'Maddington, Kenwick, Thornlie' },
+  gosnells:        { lat: -32.0713, lng: 116.0021, postCode: '6110', nearbySuburbs: 'Maddington, Kenwick, Thornlie' },
   armadale:        { lat: -32.149,  lng: 116.013,  postCode: '6112', nearbySuburbs: 'Kelmscott, Byford, Seville Grove' },
   rockingham:      { lat: -32.280,  lng: 115.729,  postCode: '6168', nearbySuburbs: 'Baldivis, Safety Bay, Port Kennedy' },
   applecross:      { lat: -32.012,  lng: 115.840,  postCode: '6153', nearbySuburbs: 'Mount Pleasant, Ardross, Myaree' },

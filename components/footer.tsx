@@ -100,9 +100,14 @@ export function Footer() {
             <div className="grid grid-cols-2 gap-x-4 gap-y-2.5">
               {[
                 { label: 'Gosnells (HQ)', href: '/locations/gosnells' },
+                { label: 'Maddington', href: '/locations/maddington' },
+                { label: 'Kenwick', href: '/locations/kenwick' },
+                { label: 'Huntingdale', href: '/locations/huntingdale' },
+                { label: 'Thornlie', href: '/locations/thornlie' },
+                { label: 'Southern River', href: '/locations/southern-river' },
+                { label: 'Canning Vale', href: '/locations/canning-vale' },
                 { label: 'Harrisdale', href: '/locations/harrisdale' },
                 { label: 'Piara Waters', href: '/locations/piara-waters' },
-                { label: 'Southern River', href: '/locations/southern-river' },
                 { label: 'Byford', href: '/locations/byford' },
                 { label: 'Nedlands', href: '/locations/nedlands' },
                 { label: 'Subiaco', href: '/locations/subiaco' },
@@ -110,13 +115,11 @@ export function Footer() {
                 { label: 'Claremont', href: '/locations/claremont' },
                 { label: 'Wembley', href: '/locations/wembley' },
                 { label: 'Floreat', href: '/locations/floreat' },
-                { label: 'Thornlie', href: '/locations/thornlie' },
                 { label: 'Armadale', href: '/locations/armadale' },
                 { label: 'Rockingham', href: '/locations/rockingham' },
                 { label: 'Applecross', href: '/locations/applecross' },
                 { label: 'South Perth', href: '/locations/south-perth' },
                 { label: 'Booragoon', href: '/locations/booragoon' },
-                { label: 'Canning Vale', href: '/locations/canning-vale' },
                 { label: 'Mt Pleasant', href: '/locations/mount-pleasant' },
                 { label: 'Fremantle', href: '/locations/fremantle' },
                 { label: 'Mt Lawley', href: '/locations/mount-lawley' },
@@ -172,7 +175,7 @@ export function Footer() {
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: 'var(--teal-accent)' }} />
                 <span className="text-white/70">
-                  2232B Albany Hwy, Gosnells WA 6110 (Serving Perth Metro)
+                  2232B Albany Hwy, Gosnells WA 6110 (Serving all of Greater Perth)
                 </span>
               </div>
 
