@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     question: "How much does it cost to hire a private nurse for a day in Perth?",
-    answer: "Private nursing in Perth is priced transparently rather than with opaque package markups. With Registered Nursing visits starting from $80*, multi-hour and full-day weekday blocks with an AHPRA Registered Nurse are tailored to clinical complexity and duration, with a written itemised quote provided before any shift begins.",
+    answer: "Ask for a written quote for the visit duration and care required. With Registered Nursing visits starting from $80*, multi-hour and full-day weekday blocks with an AHPRA Registered Nurse are tailored to clinical complexity and duration, with a written itemised quote provided before any shift begins.",
   },
   {
     question: "Can you hire a nurse for home care without a GP referral?",
@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     question: "Is there a minimum commitment or lock-in contract?",
-    answer: "No. You can book single short-term clinical visits (e.g. post-hospital discharge wound dressing) or ongoing weekly nursing appointments without long-term contracts.",
+    answer: "There are no lock-in contracts or exit fees. Single, short-term or ongoing visits are available by arrangement; confirm scheduling and cancellation terms in your written agreement.",
   },
   {
     question: "Can I claim private nursing on private health insurance?",
@@ -172,9 +172,9 @@ export default function PricingPage() {
 
               {/* Perth Rate Comparison Table */}
               <div className="space-y-4 pt-2">
-                <h2 className="text-navy text-2xl font-bold">How Care N Cure Compares in Perth WA</h2>
+                <h2 className="text-navy text-2xl font-bold">What Is Included in Your Written Quote?</h2>
                 <p className="text-body text-sm leading-relaxed">
-                  Published private weekday Registered Nurse schedules among major Perth providers typically range from <strong>$140 to $195+/hr</strong>, often with opaque administration charges. Care N Cure delivers 1-on-1 Registered Nurse care with transparent pricing:
+                  Compare the same visit duration, clinical requirements, travel terms and funding arrangements when discussing quotes with any provider.
                 </p>
                 <div className="overflow-x-auto rounded-2xl border border-border">
                   <table className="w-full min-w-[540px] text-left text-sm">
@@ -182,37 +182,37 @@ export default function PricingPage() {
                       <tr>
                         <th className="p-3.5 font-bold">Feature / Cost Item</th>
                         <th className="p-3.5 font-bold text-teal-accent">Care N Cure</th>
-                        <th className="p-3.5 font-bold text-slate-300">Typical Large WA Providers</th>
+                        <th className="p-3.5 font-bold text-slate-300">What to check</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-border bg-white">
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Weekday Registered Nursing Visit (8am–6pm)</td>
                         <td className="p-3.5 font-bold text-navy bg-teal-50/40">Starting $80* (up to $160 / hr)</td>
-                        <td className="p-3.5 text-slate-600">$140 – $195+ / hr</td>
+                        <td className="p-3.5 text-slate-600">Ask for an itemised quote</td>
                       </tr>
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Travel &amp; Visit Terms</td>
                         <td className="p-3.5 font-bold text-navy bg-teal-50/40">Confirmed upfront in your written quote (Greater Perth &amp; WA)</td>
-                        <td className="p-3.5 text-slate-600">Surprise add-ons &amp; admin markups common</td>
+                        <td className="p-3.5 text-slate-600">Ask what travel and other charges apply</td>
                       </tr>
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Support at Home Clinical Contribution</td>
-                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">0% client co-pay (associated provider)</td>
-                        <td className="p-3.5 text-slate-600">0% clinical rate, high package admin fees common</td>
+                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">Approved clinical support only via registered provider</td>
+                        <td className="p-3.5 text-slate-600">Confirm the approved service with your registered provider</td>
                       </tr>
                       <tr>
                         <td className="p-3.5 font-semibold text-navy">Clinician Consistency &amp; Intake Speed</td>
-                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">1 Dedicated AHPRA RN · 24–48h start</td>
-                        <td className="p-3.5 text-slate-600">Rotating agency rosters · multi-week waitlists</td>
+                        <td className="p-3.5 font-bold text-navy bg-teal-50/40">Dedicated nurse coordinator · visits by arrangement</td>
+                        <td className="p-3.5 text-slate-600">Check staffing, continuity and visit availability</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
                 <div className="p-4 sm:p-5 rounded-2xl bg-navy text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>
-                    <p className="text-teal-accent text-[11px] font-bold uppercase tracking-wider">Lock-In Free · Written Itemised Quote</p>
-                    <p className="font-bold text-sm sm:text-base">Confirm your exact hourly rate or funding plan in 2 minutes</p>
+                    <p className="text-teal-accent text-[11px] font-bold uppercase tracking-wider">No lock-in contracts · Written Itemised Quote</p>
+                    <p className="font-bold text-sm sm:text-base">Discuss your quote and funding options</p>
                   </div>
                   <div className="flex flex-wrap gap-2 shrink-0">
                     <a
@@ -250,7 +250,7 @@ export default function PricingPage() {
                   </div>
                   <div className="p-4 bg-surface rounded-xl border border-border">
                     <h3 className="text-navy font-bold text-base">3. Support at Home &amp; Home Care Packages (0% Clinical Co-Pay)</h3>
-                    <p className="text-body text-sm mt-1">Approved Support at Home clinical nursing and personal care do not attract participant contributions. Your registered provider must arrange eligible care in writing; private visits are billed separately. See <Link href="/support-at-home/plan-managed" className="text-teal-text font-semibold hover:underline">Support at Home nursing options</Link>.</p>
+                    <p className="text-body text-sm mt-1">Approved clinical nursing and, from 1 October 2026, approved personal care have no participant contribution when covered by the participant’s Support at Home plan and available funding. Your registered provider must arrange eligible care in writing; private visits are billed separately. See <Link href="/support-at-home/plan-managed" className="text-teal-text font-semibold hover:underline">Support at Home nursing options</Link>.</p>
                   </div>
                   <div className="p-4 bg-surface rounded-xl border border-border">
                     <h3 className="text-navy font-bold text-base">4. Scheduled 7-Day Visits &amp; Extended Care Blocks</h3>

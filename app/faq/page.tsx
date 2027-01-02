@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: {
     absolute: 'Care N Cure FAQ | Rates, Support at Home & Nursing Questions Perth',
   },
-  description: 'Answers about Care N Cure private nursing rates (RN visits starting $80*), Support at Home 0% clinical co-payment, NDIS billing & 24–48h in-home nurse visits in Perth. Call 1300 919 663.',
+  description: 'Answers about Care N Cure private nursing rates (RN visits starting $80*), Support at Home 0% clinical co-payment, NDIS billing & in-home nurse visits by arrangement in Perth. Call 1300 919 663.',
   alternates: { canonical: 'https://carencure.com.au/faq' },
 }
 
@@ -16,12 +16,12 @@ const allFaqs = [
   {
     id: 'faq-hire-nurse',
     question: 'How do I hire an in-home nurse in Perth?',
-    answer: 'Hiring an in-home Registered Nurse with Care N Cure is direct and rapid. You can call our nursing coordinator directly on 1300 919 663 or complete our online enquiry form. We conduct a free clinical triage over the phone, agree on a transparent care plan and fee structure, and can schedule your dedicated AHPRA Registered Nurse home visit within 24 to 48 hours across the Perth metro area.',
+    answer: 'Hiring an in-home Registered Nurse with Care N Cure is direct and rapid. You can call our nursing coordinator directly on 1300 919 663 or complete our online enquiry form. We offer a free initial clinical assessment, agree on a transparent care plan and fee structure, and can schedule your dedicated registered nurse home visit subject to appointment availability across the Perth metro area.',
   },
   {
     id: 'faq-nurse-day',
     question: 'Can I hire a private nurse for a single day or short-term recovery?',
-    answer: 'Yes. We offer flexible nurse hire arrangements ranging from a single clinical visit (for sterile wound dressing, IV antibiotic administration, or catheter changes) to full-day or multi-day bedside recovery support following hospital discharge. There are no lock-in contracts.',
+    answer: 'Yes. We offer flexible nurse hire arrangements ranging from a single clinical visit (for sterile wound dressing, IV antibiotic administration, or catheter changes) to full-day or multi-day bedside recovery support following hospital discharge. There are no lock-in contracts or exit fees; agreed visit and cancellation terms are provided in writing.',
   },
   {
     id: 'faq-nurse-cost',
@@ -47,7 +47,7 @@ const allFaqs = [
   {
     id: 'faq-4',
     question: 'How quickly can a nursing visit be arranged?',
-    answer: 'We aim to coordinate and conduct an initial telephone or home assessment within 24–48 hours of your enquiry. Depending on the complexity of care and roster availability, nursing visits can often begin within a few days. For urgent post-discharge needs, call us directly and we will make every effort to accommodate you quickly.',
+    answer: 'We aim to arrange an initial assessment within 24–48 hours, subject to clinical suitability and availability. Same-day initial assessments may be available. The initial clinical assessment is free; subsequent nursing visits and any applicable travel or service fees are confirmed in writing. An assessment is not a guarantee that a nursing visit can start in that timeframe. Call 1300 919 663 for 24/7 phone and nursing support; for a medical emergency, call 000.',
   },
   {
     id: 'faq-5',

@@ -7,10 +7,10 @@ import { MedicalBusinessSchema } from '@/components/schema'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Contact Care N Cure Perth | 1300 919 663 · Gosnells HQ',
+    absolute: 'Contact Home Nursing Perth | 1300 919 663 | Care N Cure',
   },
   description:
-    'Contact Care N Cure Nursing Care Services (ABN 87 152 479 362) on 1300 919 663, WhatsApp or online form. Based at 2232B Albany Hwy, Gosnells WA 6110 serving Perth Metro.',
+    'Contact Care N Cure for 24/7 phone and nursing support across Greater Perth. Home visits by arrangement. ABN 87 152 479 362; Gosnells base, no walk-ins.',
   keywords: [
     'care n cure contact',
     'care n cure nursing phone number',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact Care N Cure Perth | 1300 919 663 | Nurse Intake & Enquiries',
     description:
-      'Contact Care N Cure directly by phone, WhatsApp, or online enquiry. 2232B Albany Hwy, Gosnells WA. In-home assessments arranged within 24–48 hours across Perth.',
+      'Contact Care N Cure directly by phone, WhatsApp, or online enquiry. 2232B Albany Hwy, Gosnells WA. In-home assessments arranged subject to appointment availability across Perth.',
     url: 'https://carencure.com.au/contact',
     type: 'website',
     siteName: 'Care N Cure Nursing Care Services',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Contact Care N Cure Perth | 1300 919 663',
-    description: 'Nurse acknowledgment within 24 hours; in-home clinical assessments within 24–48 hours across Perth.',
+    description: 'Phone and nursing support 24/7; home assessments across Perth by arrangement.',
   },
 }
 
@@ -67,7 +67,7 @@ export default function ContactPage() {
                 </h2>
                 <div className="section-divider my-4" />
                 <p className="text-body text-base leading-relaxed">
-                  No call centres or delayed ticketing systems. Speak or message directly with an AHPRA Registered Nurse coordinator for clinical guidance, hospital discharge support, or a <strong>24–48h home care assessment</strong> (Registered Nursing visits starting <strong>$80*</strong> across Perth metro).
+                  Speak directly with our registered nurse coordinator about clinical guidance, hospital discharge support, or a <strong>free initial clinical assessment</strong> (Registered Nursing visits starting <strong>$80*</strong> across Perth metro).
                 </p>
               </div>
 
@@ -95,13 +95,13 @@ export default function ContactPage() {
                       <Phone className="w-6 h-6" />
                     </div>
                     <div>
-                      <span className="text-xs font-extrabold uppercase tracking-wider text-teal-text">Immediate Call</span>
+                      <span className="text-xs font-extrabold uppercase tracking-wider text-teal-text">Phone Enquiries 24/7</span>
                       <h4 className="text-navy text-lg font-bold leading-tight">Call 1300 919 663</h4>
                       <p className="text-body text-xs mt-0.5">Speak with an AHPRA RN</p>
                     </div>
                   </a>
 
-                  {/* WhatsApp Instant Chat */}
+                  {/* WhatsApp Enquiries */}
                   <a
                     href={WHATSAPP_HREF}
                     target="_blank"
@@ -112,7 +112,7 @@ export default function ContactPage() {
                       <MessageCircle className="w-6 h-6" />
                     </div>
                     <div>
-                      <span className="text-xs font-extrabold uppercase tracking-wider text-emerald-700">Instant Chat</span>
+                      <span className="text-xs font-extrabold uppercase tracking-wider text-emerald-700">WhatsApp Enquiries</span>
                       <h4 className="text-navy text-lg font-bold leading-tight">WhatsApp Chat</h4>
                       <p className="text-body text-xs mt-0.5">+61 481 748 516</p>
                     </div>
@@ -144,7 +144,7 @@ export default function ContactPage() {
                     <div>
                       <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500">Email Consult</span>
                       <h4 className="text-navy text-base font-bold leading-tight truncate">{EMAIL}</h4>
-                      <p className="text-body text-xs mt-0.5">24-hour digital response</p>
+                      <p className="text-body text-xs mt-0.5">Online enquiries</p>
                     </div>
                   </a>
 
@@ -230,7 +230,7 @@ export default function ContactPage() {
                 <div>
                   <h4 className="text-navy font-bold text-sm">Clinical Duty of Care & Privacy</h4>
                   <p className="text-body text-xs mt-1 leading-relaxed">
-                    Care N Cure Nursing Care Services (ABN 87 152 479 362) is a registered healthcare business in Western Australia. All professional patient consultations and medical data are secured in strict compliance with the Australian Privacy Act 1988.
+                    Care N Cure Nursing Care Services (ABN 87 152 479 362) is a Western Australian nursing care business. We treat health information as private. Read our privacy policy for information about how we handle personal and clinical information.
                   </p>
                 </div>
               </div>
@@ -251,10 +251,10 @@ export default function ContactPage() {
                 <div className="bg-surface p-6 rounded-2xl border border-border space-y-3">
                   <div className="flex items-center gap-2 text-navy font-bold text-sm">
                     <Clock className="w-4 h-4 text-teal-accent" />
-                    <span>Rapid Care Dispatch</span>
+                    <span>Home Visit Scheduling</span>
                   </div>
                   <p className="text-body text-xs leading-relaxed">
-                    In-home nursing care assessments and visits can commence within <strong>24 to 48 hours</strong> of booking across all Perth suburbs. Emergency discharge support available.
+                    We aim to arrange an initial assessment within 24–48 hours, subject to clinical suitability and availability. Same-day assessments may be available. The initial clinical assessment is free; subsequent nursing visits and travel terms are confirmed in writing before booking. Actual home visits are by arrangement. Phone and nursing support are available 24/7; call 000 for emergencies.
                   </p>
                 </div>
 

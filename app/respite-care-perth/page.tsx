@@ -7,9 +7,9 @@ import { ContactForm } from '@/components/contact-form'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
 import { Heart, ShieldCheck, Clock, CheckCircle2, Phone, MessageCircle, HeartHandshake, Users } from 'lucide-react'
 
-const PAGE_TITLE = 'In-Home Respite Care Perth | Private & Nurse-Led Carer Relief | Care N Cure'
+const PAGE_TITLE = 'Respite Care Perth | In-Home Nurse-Led Support | Care N Cure'
 const PAGE_DESC =
-  'Flexible in-home respite care in Perth WA — planned carer breaks, dementia respite, overnight nursing & post-hospital family relief starting $80*. Support at Home & private care within 24–48h. Call 1300 919 663.'
+  'Arrange in-home respite care in Perth for family carer breaks, dementia support and planned overnight nursing. Ask about availability and fees: 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -38,12 +38,12 @@ const faqs = [
   {
     question: 'How quickly can in-home respite care start in Perth?',
     answer:
-      'For urgent carer fatigue, illness, or post-hospital family relief, Care N Cure can typically complete a home intake assessment and start scheduled in-home respite care within 24 to 48 hours across metropolitan Perth.',
+      'For urgent carer fatigue, illness, or post-hospital family relief, Care N Cure can typically complete a home intake assessment and start scheduled in-home respite care subject to appointment availability across metropolitan Perth.',
   },
   {
     question: 'What does private in-home respite care cost in Perth?',
     answer:
-      'Clinical nurse-led weekday respite visits start from $80* (up to $160 per hour depending on visit length and care complexity). After-hours and weekend rates apply outside standard weekday daytime hours. Written itemised quotes are confirmed upfront with zero lock-in contracts.',
+      'Clinical nurse-led weekday respite visits start from $80* (up to $160 per hour depending on visit length and care complexity). After-hours and weekend rates apply outside standard weekday daytime hours. Written itemised quotes are confirmed upfront with flexible visit arrangements.',
   },
   {
     question: 'Can we use Support at Home, Home Care Packages, or NDIS for in-home respite?',
@@ -94,7 +94,7 @@ export default function RespiteCarePerthPage() {
                 <div className="section-divider" />
                 <div className="bg-teal-subtle/40 p-6 rounded-2xl border border-teal-border mt-4 space-y-3">
                   <p className="text-navy font-semibold text-base leading-relaxed">
-                    Caring for an ageing parent, partner with dementia, or medically complex loved one around the clock is exhausting. Care N Cure gives family carers genuine breathing space — sending <strong>One Dedicated AHPRA Registered Nurse</strong> into your home within <strong>24–48 hours</strong> for short blocks, full day shifts, or scheduled multi-day respite across Perth.
+                    Caring for an ageing parent, partner with dementia, or medically complex loved one around the clock is exhausting. Care N Cure gives family carers genuine breathing space — sending <strong>One Dedicated AHPRA Registered Nurse</strong> into your home at the agreed visit time for short blocks, full day shifts, or scheduled multi-day respite across Perth.
                   </p>
                   <div className="flex flex-wrap gap-2 pt-1">
                     <a
@@ -141,7 +141,7 @@ export default function RespiteCarePerthPage() {
                   <div>
                     <h3 className="text-navy font-bold text-sm">Short Breaks or Multi-Hour Cover</h3>
                     <p className="text-body text-xs mt-1 leading-relaxed">
-                      Book regular weekly carer breaks (e.g., medical appointments, shopping, rest) or rapid backup cover within 24–48 hours with zero lock-in contracts.
+                      Book regular weekly carer breaks (e.g., medical appointments, shopping, rest) or rapid backup cover subject to appointment availability with flexible visit arrangements.
                     </p>
                   </div>
                 </div>
@@ -195,7 +195,7 @@ export default function RespiteCarePerthPage() {
 
       <CTASection
         title="Take a restorative break knowing an RN is at home"
-        description="Call 1300 919 663 to arrange trusted in-home respite care across Perth within 24–48 hours."
+        description="Call 1300 919 663 to arrange trusted in-home respite care across Perth subject to appointment availability."
       />
     </>
   )

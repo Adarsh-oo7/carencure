@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: 'GP & Hospital Discharge Nursing Referrals Perth | Care N Cure',
   },
   description:
-    'Clinician referral pathway for hospital discharge planners, Perth GPs, and allied health teams. Refer patients for post-surgical wound care & RN home visits. Acknowledged within 24 hours; home assessment in 24–48h.',
+    'Clinician referral pathway for hospital discharge planners, Perth GPs, and allied health teams. Refer patients for post-surgical wound care & RN home visits. Ask about referral and home assessment availability.',
   keywords: [
     'gp nursing referral perth',
     'hospital discharge nursing referral perth',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'GP & Hospital Discharge Nursing Referrals Perth | Care N Cure',
     description:
-      'Streamlined clinician referral pathway for Perth hospital discharge teams, GPs & allied health professionals. Acknowledged within 24 hours; home assessments within 24–48 hours.',
+      'Streamlined clinician referral pathway for Perth hospital discharge teams, GPs & allied health professionals. Ask about referral and home assessment availability.',
     url: 'https://carencure.com.au/referrals',
   },
 }
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: 'How quickly will Care N Cure respond to a referral?',
     answer:
-      'We aim to contact the patient or their family within 24 to 48 hours of receiving a referral. For urgent post-discharge situations, please call us directly on 1300 919 663.',
+      'We aim to arrange an initial assessment within 24–48 hours, subject to clinical suitability and availability. Same-day assessments may be available. The initial clinical assessment is free; we review the referral and confirm consent, clinical care requirements, pricing and scheduling before booking nursing visits. For urgent post-discharge enquiries, call 1300 919 663; in a medical emergency, call 000.',
   },
   {
     question: 'What information do you need to process a referral?',
@@ -65,14 +65,14 @@ const referralTypes = [
     icon: Stethoscope,
     title: 'GPs & Specialists',
     description:
-      'Trusted by Perth GPs for post-procedure recovery, wound dressing, medication initiation, and chronic condition monitoring. We report back with clinical notes after every visit.',
+      'We accept GP and specialist referrals for post-procedure recovery, wound dressing, medication support and clinical monitoring. With client consent, we coordinate clinical notes and care instructions with the treating team.',
   },
   {
     id: 'referral-family',
     icon: Heart,
     title: 'Family Members',
     description:
-      'No referral required. If you are a son, daughter, or carer who needs nursing support for a loved one, call or email us directly. We will conduct a free initial assessment and propose a care plan.',
+      'No GP referral is needed for a private enquiry. Call or email us directly about a loved one. We offer a free initial clinical assessment, subject to availability, and agree any subsequent visit fees in writing. Some procedures require clinician instructions.',
   },
   {
     id: 'referral-allied',
@@ -171,9 +171,9 @@ export default function ReferralsPage() {
                     },
                     {
                       step: '3',
-                      title: 'Intake triage & visit scheduling (24–48 hours)',
+                      title: 'Intake triage & visit scheduling',
                       detail:
-                        'Our Registered Nurse Coordinator acknowledges all referrals within 24 hours, conducts an initial phone triage assessment with the patient or family, and schedules the home clinical assessment within 24 to 48 hours.',
+                        'Our Registered Nurse Coordinator reviews referrals, confirms consent and care requirements, and discusses the next available assessment with the patient or family.',
                     },
                     {
                       step: '4',
@@ -285,7 +285,7 @@ export default function ReferralsPage() {
 
       <CTASection
         title="Ready to refer? We'll take it from here."
-        description="Call 1300 919 663 or submit above. A registered nurse coordinator will acknowledge your referral within 24 hours and coordinate the in-home assessment within 24–48 hours."
+        description="Call 1300 919 663 or submit above. A registered nurse coordinator will review your referral and discuss the next available assessment."
         secondaryLink={{ text: 'Contact Us', href: '/contact' }}
       />
     </>

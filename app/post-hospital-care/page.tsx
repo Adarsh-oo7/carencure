@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     question: 'How soon can post-hospital care start?',
-    answer: 'We accept referrals from hospital discharge planners, social workers, and families across Perth, scheduling initial in-home clinical assessments within 24 to 48 hours of return home.',
+    answer: 'We accept referrals from hospital discharge planners, social workers, and families across Perth, scheduling initial in-home clinical assessments around the planned return home, subject to availability.',
   },
   {
     question: 'Do you manage medication changes after hospital discharge?',

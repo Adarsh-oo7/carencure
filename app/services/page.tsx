@@ -216,7 +216,7 @@ const services = [
     id: 'service-respite-care',
     title: 'In-Home Respite Care Perth',
     description:
-      'Flexible nurse-led carer relief, dementia respite, and urgent 24–48h family support at home without disruptive facility stays.',
+      'Flexible nurse-led carer relief, dementia respite, and planned family support at home without disruptive facility stays.',
     href: '/respite-care-perth',
     image: '/images/services/elderly-care.webp',
     icon: HeartHandshake,

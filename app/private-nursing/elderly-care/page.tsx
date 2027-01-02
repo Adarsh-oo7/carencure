@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     absolute: 'Elderly Nursing Care at Home in Perth | Care N Cure',
   },
   description:
-    'No GP referral needed. In-home elderly nursing care in Perth with Registered Nursing visits starting $80*. Dedicated AHPRA RN for ageing parents, dementia & Support at Home ($0 co-pay). Call 1300 919 663.',
+    'Private enquiries welcome. In-home elderly nursing care in Perth with Registered Nursing visits starting $80*. Dedicated AHPRA RN for ageing parents, dementia & Support at Home ($0 co-pay). Call 1300 919 663.',
   keywords: [
     'at home nurse for elderly perth',
     'private in home care for the elderly perth',
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Elderly Nursing Care at Home Perth | Care N Cure',
-    description: 'AHPRA Registered Nurses for in-home elderly care across Perth starting $80*. No referral needed.',
+    description: 'AHPRA Registered Nurses for in-home elderly care across Perth starting $80*. Private enquiries welcome.',
   },
 }
 
@@ -55,7 +55,7 @@ const faqs = [
   {
     question: 'How do I hire a private nurse for an elderly parent in Perth?',
     answer:
-      'Hiring a private nurse for your elderly parent is simple with Care N Cure. Call our nursing intake line on 1300 919 663 or message us on WhatsApp (+61 481 748 516). You will speak directly with an AHPRA Registered Nurse coordinator—not a call centre operator. We conduct a thorough clinical intake, review your parent\'s medical history, liaise with their GP, and organize an in-home assessment within 24 to 48 hours.',
+      'Hiring a private nurse for your elderly parent is simple with Care N Cure. Call our nursing intake line on 1300 919 663 or message us on WhatsApp (+61 481 748 516). You will speak directly with an AHPRA Registered Nurse coordinator—not a call centre operator. We conduct a thorough clinical intake, review your parent\'s medical history, liaise with their GP, and organize an in-home assessment subject to appointment availability.',
   },
   {
     question: 'Can private nursing care be covered by Home Care Packages (HCP) or Support at Home?',
@@ -135,7 +135,7 @@ export default function ElderlyPrivateNursing() {
                   </p>
                   <div className="pt-2 border-t border-teal-border/60 flex items-center gap-2 text-teal-accent font-bold text-sm">
                     <CheckCircle2 className="w-5 h-5 shrink-0" />
-                    <span>Intake assessments arranged within 24–48 hours · Serving Greater Perth &amp; WA</span>
+                    <span>Intake assessments arranged subject to appointment availability · Serving Greater Perth &amp; WA</span>
                   </div>
                 </div>
               </div>
@@ -148,7 +148,7 @@ export default function ElderlyPrivateNursing() {
                     Need to Arrange Care for an Aging Parent?
                   </h3>
                   <span className="text-xs font-bold px-2.5 py-1 bg-teal-subtle text-teal-accent rounded-full">
-                    Fast 24-48h Assessment
+                    Assessment by Arrangement
                   </span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
@@ -176,9 +176,9 @@ export default function ElderlyPrivateNursing() {
 
               {/* Comparison: Care N Cure vs Traditional Agencies */}
               <div className="space-y-4">
-                <h3 className="text-navy text-2xl font-bold">Why Families Choose Care N Cure Over Traditional Agencies</h3>
+                <h3 className="text-navy text-2xl font-bold">Choosing Nursing Support for an Older Family Member</h3>
                 <p className="text-body text-sm leading-relaxed">
-                  Most aged care providers operate like roster agencies, sending different casual carers to your parent&apos;s home each week. We do the opposite:
+                  Consider how visits, clinical responsibilities, continuity and fees will be organised for your family.
                 </p>
                 
                 <div className="overflow-x-auto rounded-2xl border border-border">
@@ -187,34 +187,34 @@ export default function ElderlyPrivateNursing() {
                       <tr className="bg-navy text-white">
                         <th className="p-4 font-bold">Care Factor</th>
                         <th className="p-4 font-bold text-teal-accent">Care N Cure Model</th>
-                        <th className="p-4 font-bold text-slate-300">Typical Aged Care Agency</th>
+                        <th className="p-4 font-bold text-slate-300">What to check</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-border bg-white">
                       <tr>
                         <td className="p-4 font-semibold text-navy">Caregiver Continuity</td>
                         <td className="p-4 text-navy bg-teal-50/40 font-medium">One Dedicated Nurse Coordinator who knows your parent</td>
-                        <td className="p-4 text-slate-600">Rotating casual workers; repeating medical stories</td>
+                        <td className="p-4 text-slate-600">Ask who coordinates care and covers leave</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-semibold text-navy">Clinical Qualifications</td>
-                        <td className="p-4 text-navy bg-teal-50/40 font-medium">100% University-Trained AHPRA Registered Nurses</td>
-                        <td className="p-4 text-slate-600">Support workers without clinical diagnostic training</td>
+                        <td className="p-4 text-navy bg-teal-50/40 font-medium">Clinical nursing by university-trained, Ahpra-registered nurses</td>
+                        <td className="p-4 text-slate-600">Check clinical qualifications and scope</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-semibold text-navy">Response &amp; Intake</td>
-                        <td className="p-4 text-navy bg-teal-50/40 font-medium">In-home clinical assessment within 24–48 hours</td>
-                        <td className="p-4 text-slate-600">Weeks of bureaucratic waiting and onboarding delays</td>
+                        <td className="p-4 text-navy bg-teal-50/40 font-medium">Free initial clinical assessment; timing subject to availability</td>
+                        <td className="p-4 text-slate-600">Confirm assessment and visit availability</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-semibold text-navy">Doctor &amp; Hospital Liaison</td>
                         <td className="p-4 text-navy bg-teal-50/40 font-medium">Direct GP communication and post-discharge handovers</td>
-                        <td className="p-4 text-slate-600">Families left to manage medical coordination alone</td>
+                        <td className="p-4 text-slate-600">Ask how treating clinicians are contacted with consent</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-semibold text-navy">Fees &amp; Transparency</td>
-                        <td className="p-4 text-navy bg-teal-50/40 font-medium">RN visits starting $80* · Upfront written quote · No hidden admin fees</td>
-                        <td className="p-4 text-slate-600">Hefty package management, mileage, and admin deductions</td>
+                        <td className="p-4 text-navy bg-teal-50/40 font-medium">RN visits starting $80* · written quote · no hidden admin fees</td>
+                        <td className="p-4 text-slate-600">Check travel, visit duration and other fees</td>
                       </tr>
                     </tbody>
                   </table>
@@ -318,7 +318,7 @@ export default function ElderlyPrivateNursing() {
                     <div>
                       <h4 className="font-bold text-navy text-base">Comprehensive In-Home Assessment</h4>
                       <p className="text-body text-xs leading-relaxed">
-                        Within 24 to 48 hours, your designated Registered Nurse visits your parent at home in Perth to conduct a complete clinical, medication, mobility, and environmental assessment.
+                        At the agreed appointment time, a Registered Nurse visits your parent at home in Perth to conduct a complete clinical, medication, mobility, and environmental assessment.
                       </p>
                     </div>
                   </div>
@@ -372,7 +372,7 @@ export default function ElderlyPrivateNursing() {
                   <div className="p-4 bg-white rounded-xl border border-border space-y-2">
                     <h5 className="font-bold text-navy text-sm">Self-Funded Private Care</h5>
                     <p className="text-body text-xs">
-                      No waiting lists, no lock-in contracts. Pay per visit while awaiting ACAT assessments or as an immediate top-up to existing care.
+                      No lock-in contracts or exit fees. Ask about available private visits while waiting for a My Aged Care assessment or as agreed support alongside existing care.
                     </p>
                   </div>
                 </div>
@@ -485,7 +485,7 @@ export default function ElderlyPrivateNursing() {
 
       <CTASection
         title="Give Your Aging Parents the Dignity of Professional Home Care"
-        description="Call 1300 919 663 to speak directly with our registered nurse intake team. We arrange comprehensive in-home clinical assessments within 24–48 hours across metropolitan Perth."
+        description="Call 1300 919 663 to speak directly with our registered nurse intake team. We arrange comprehensive in-home clinical assessments subject to appointment availability across metropolitan Perth."
         secondaryLink={{ text: 'Request Consultation Online', href: '/contact' }}
       />
     </>

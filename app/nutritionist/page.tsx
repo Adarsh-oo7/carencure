@@ -102,7 +102,7 @@ export default function Nutritionist() {
               {/* CTA box */}
               <div className="bg-teal-subtle/40 p-5 rounded-xl border border-teal-border">
                 <p className="text-navy font-semibold text-sm leading-relaxed">
-                  <strong>Need a nutritionist or dietitian at home in Perth?</strong> Call <a href="tel:1300919663" className="text-teal-text font-bold hover:underline">1300 919 663</a>. We coordinate APD home visits within 48–72 hours. NDIS, Home Care Package & private welcome.
+                  <strong>Need a nutritionist or dietitian at home in Perth?</strong> Call <a href="tel:1300919663" className="text-teal-text font-bold hover:underline">1300 919 663</a>. We coordinate APD home visits subject to appointment availability. NDIS, Home Care Package & private welcome.
                 </p>
               </div>
 

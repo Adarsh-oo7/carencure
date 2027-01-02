@@ -9,7 +9,7 @@ import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-s
 
 export const metadata: Metadata = {
   title: { absolute: 'Perth Home Nursing Service Areas | Care N Cure' },
-  description: 'Find in-home nursing and aged care across Perth, including Gosnells, Canning Vale, Armadale and Harrisdale. Contact us to confirm availability.',
+  description: 'Arrange registered nurse home visits across Greater Perth, north and south of the river, and enquire about surrounding WA. Call 1300 919 663 for availability.',
   keywords: [
     'care n cure service areas',
     'aged care service areas perth',
@@ -29,23 +29,23 @@ export const metadata: Metadata = {
 // Home-base corridor — closest to 2232B Albany Hwy, Gosnells (strongest local relevance & fastest intake)
 const homeBaseSuburbs = [
   { name: 'City of Gosnells', href: '/locations/gosnells', description: 'Our practice is based at 2232B Albany Hwy. Ask about home nursing, wound care and aged care visits by arrangement.', distance: 'Home Base / HQ' },
-  { name: 'Thornlie', href: '/locations/thornlie', description: 'Community nursing care and elderly home care in Thornlie, Langford and Crestwood.', distance: '5 mins from base' },
-  { name: 'Maddington', href: '/locations/maddington', description: 'Aged care at home, wound care and medication checks along Albany Hwy in Maddington, Orange Grove and Martin.', distance: '5 mins from base' },
-  { name: 'Huntingdale', href: '/locations/huntingdale', description: 'Registered nurse visits and aged care at home for Huntingdale families, bordering Gosnells.', distance: '5–8 mins from base' },
-  { name: 'Kenwick', href: '/locations/kenwick', description: 'Injections, wound care and community nursing in Kenwick and Wattle Grove.', distance: '8–10 mins from base' },
-  { name: 'Langford', href: '/locations/langford', description: 'Elderly home nursing and medication management in Langford, between Thornlie and Beckenham.', distance: '10 mins from base' },
-  { name: 'Beckenham & Cannington', href: '/locations/beckenham', description: 'Hospital discharge nursing and aged care at home in Beckenham and Cannington.', distance: '10–12 mins from base' },
-  { name: 'Harrisdale', href: '/locations/harrisdale', description: 'Dedicated registered nurse visits, complex wound care, and in-home aged care support.', distance: '10 mins from base' },
-  { name: 'Piara Waters', href: '/locations/piara-waters', description: 'Aged care at home and registered nurse visits, about 10 minutes from our base.', distance: '10 mins from base' },
-  { name: 'Southern River', href: '/locations/southern-river', description: 'Local aged care, sterile wound dressings and medication checks for Southern River families.', distance: '8 mins from base' },
-  { name: 'Canning Vale', href: '/locations/canning-vale', description: 'Community nursing care, wound dressings and chronic disease monitoring in Canning Vale.', distance: '10 mins from base' },
-  { name: 'Willetton', href: '/locations/willetton', description: 'Aged care at home & clinical nursing for Willetton, Riverton and Rossmoyne seniors.', distance: '15 mins from base' },
-  { name: 'Cockburn Central', href: '/locations/cockburn-central', description: 'Post-discharge nursing near Fiona Stanley for Success, Atwell, Cockburn and Aubin Grove.', distance: '15 mins from base' },
-  { name: 'Bull Creek', href: '/locations/bull-creek', description: 'In-home aged care and clinical recovery in Bull Creek, Leeming and Bateman.', distance: '15 mins from base' },
-  { name: 'City of Armadale', href: '/locations/armadale', description: 'Registered nurse visits for post-hospital recovery and chronic condition management in Armadale.', distance: '12 mins from base' },
-  { name: 'Kelmscott', href: '/locations/kelmscott', description: 'Community nursing and aged care at home in Kelmscott, Camillo and Champion Lakes.', distance: '10 mins from base' },
-  { name: 'Byford', href: '/locations/byford', description: 'In-home aged care nursing for Byford and the Serpentine-Jarrahdale corridor.', distance: '18 mins from base' },
-  { name: 'Forrestdale', href: '/locations/forrestdale', description: 'Dedicated registered nurse visits for Forrestdale, Hilbert and Haynes residents.', distance: '12 mins from base' },
+  { name: 'Thornlie', href: '/locations/thornlie', description: 'Community nursing care and elderly home care in Thornlie, Langford and Crestwood.', distance: 'Perth Metro' },
+  { name: 'Maddington', href: '/locations/maddington', description: 'Aged care at home, wound care and medication checks along Albany Hwy in Maddington, Orange Grove and Martin.', distance: 'Perth Metro' },
+  { name: 'Huntingdale', href: '/locations/huntingdale', description: 'Registered nurse visits and aged care at home for Huntingdale families, bordering Gosnells.', distance: 'Perth Metro' },
+  { name: 'Kenwick', href: '/locations/kenwick', description: 'Injections, wound care and community nursing in Kenwick and Wattle Grove.', distance: 'Perth Metro' },
+  { name: 'Langford', href: '/locations/langford', description: 'Elderly home nursing and medication management in Langford, between Thornlie and Beckenham.', distance: 'Perth Metro' },
+  { name: 'Beckenham & Cannington', href: '/locations/beckenham', description: 'Hospital discharge nursing and aged care at home in Beckenham and Cannington.', distance: 'Perth Metro' },
+  { name: 'Harrisdale', href: '/locations/harrisdale', description: 'Dedicated registered nurse visits, complex wound care, and in-home aged care support.', distance: 'Perth Metro' },
+  { name: 'Piara Waters', href: '/locations/piara-waters', description: 'Aged care at home and registered nurse visits, by arrangement.', distance: 'Perth Metro' },
+  { name: 'Southern River', href: '/locations/southern-river', description: 'Local aged care, sterile wound dressings and medication checks for Southern River families.', distance: 'Perth Metro' },
+  { name: 'Canning Vale', href: '/locations/canning-vale', description: 'Community nursing care, wound dressings and chronic disease monitoring in Canning Vale.', distance: 'Perth Metro' },
+  { name: 'Willetton', href: '/locations/willetton', description: 'Aged care at home & clinical nursing for Willetton, Riverton and Rossmoyne seniors.', distance: 'Perth Metro' },
+  { name: 'Cockburn Central', href: '/locations/cockburn-central', description: 'Post-discharge nursing near Fiona Stanley for Success, Atwell, Cockburn and Aubin Grove.', distance: 'Perth Metro' },
+  { name: 'Bull Creek', href: '/locations/bull-creek', description: 'In-home aged care and clinical recovery in Bull Creek, Leeming and Bateman.', distance: 'Perth Metro' },
+  { name: 'City of Armadale', href: '/locations/armadale', description: 'Registered nurse visits for post-hospital recovery and chronic condition management in Armadale.', distance: 'Perth Metro' },
+  { name: 'Kelmscott', href: '/locations/kelmscott', description: 'Community nursing and aged care at home in Kelmscott, Camillo and Champion Lakes.', distance: 'Perth Metro' },
+  { name: 'Byford', href: '/locations/byford', description: 'In-home aged care nursing for Byford and the Serpentine-Jarrahdale corridor.', distance: 'Perth Metro' },
+  { name: 'Forrestdale', href: '/locations/forrestdale', description: 'Dedicated registered nurse visits for Forrestdale, Hilbert and Haynes residents.', distance: 'Perth Metro' },
 ]
 
 // Priority Metro Hubs — High client demand and proven search volume
@@ -87,10 +87,10 @@ const regionalWAHubs = [
 ]
 
 const hospitalPartners = [
-  { name: 'Fiona Stanley Hospital', location: 'Murdoch', icon: Building2, desc: 'Coordinating safe discharges for south metro surgical and medical patients.' },
-  { name: 'Sir Charles Gairdner Hospital', location: 'Nedlands', icon: Stethoscope, desc: 'Liaising with western suburbs discharge teams for orthopaedic and cardiac care.' },
-  { name: 'Royal Perth Hospital', location: 'Perth CBD', icon: Landmark, desc: 'Transition support for central and eastern Perth post-surgical recovery.' },
-  { name: 'Rockingham General Hospital', location: 'Rockingham', icon: HeartHandshake, desc: 'Home visits and wound care for discharged southern corridor patients.' },
+  { name: 'Fiona Stanley Hospital', location: 'Murdoch', icon: Building2, desc: 'Ask about home nursing after treatment in the south metro area.' },
+  { name: 'Sir Charles Gairdner Hospital', location: 'Nedlands', icon: Stethoscope, desc: 'Ask about home recovery support in the western suburbs.' },
+  { name: 'Royal Perth Hospital', location: 'Perth CBD', icon: Landmark, desc: 'Ask about planned post-hospital care in central and eastern Perth.' },
+  { name: 'Rockingham General Hospital', location: 'Rockingham', icon: HeartHandshake, desc: 'Ask about planned home nursing and wound care in the southern corridor.' },
 ]
 
 const locationFaqs = [
@@ -102,12 +102,12 @@ const locationFaqs = [
   {
     question: 'How fast can a Registered Nurse visit my Perth home?',
     answer:
-      'In our priority South-East Gosnells corridor (Gosnells, Thornlie, Harrisdale, Canning Vale, Piara Waters, Southern River, Armadale, and Byford), urgent same-day or next-day assessments are frequently available. Across wider Perth Metro, initial RN assessments and care typically begin within 24 to 48 hours.',
+      'Phone and nursing support is available 24/7. We discuss your suburb, care needs, staffing and requested date before agreeing a home assessment anywhere across Greater Perth. For a medical emergency, call 000.',
   },
   {
     question: 'Can I use Support at Home or Plan-Managed NDIS in any of these suburbs?',
     answer:
-      'Yes. For Support at Home, Care N Cure delivers Registered Nurse care as an associated provider through your registered aged care provider (both Partner/Provider-Managed and Self-Managed options like Trilogy Care) with 0% participant co-payment on clinical nursing. Plan-Managed and Self-Managed NDIS participants across Perth receive direct NDIS-compliant Plan Manager invoicing with $0 out-of-pocket gap fees.',
+      'Ask your registered aged care provider to confirm approved Support at Home clinical nursing and whether an associated-provider arrangement with Care N Cure can be agreed. We are not a registered Support at Home provider or an NDIS plan manager. Plan-managed and self-managed NDIS participants should confirm their plan coverage and billing terms before booking.',
   },
   {
     question: 'Do you service regional WA towns like Bunbury, Busselton, Albany and Geraldton?',
@@ -124,7 +124,7 @@ export default function LocationsPage() {
 
       <PageHeader
         title="Aged Care & Home Nursing Across Perth"
-        subtitle="A Gosnells-based practice providing home nursing and aged care across metropolitan Perth by arrangement."
+        subtitle="Home nursing and aged care visits across Greater Perth, including north, south, east and west, plus surrounding WA by arrangement."
         breadcrumbItems={[{ name: 'Locations', href: '/locations' }]}
         label="Perth Metropolitan & WA Coverage"
       />
@@ -139,7 +139,7 @@ export default function LocationsPage() {
               </span>
               <h3 className="text-lg md:text-xl font-bold text-white">Need an At-Home Nurse or Aged Care in Your Suburb?</h3>
               <p className="text-xs md:text-sm text-slate-300">
-                AHPRA Registered Nurses visit your home directly. No GP referral needed · RN visits starting $80* · 24–48h assessment.
+                AHPRA Registered Nurses visit your home directly. Private enquiries welcome · RN visits starting $80* · assessment by arrangement.
               </p>
             </div>
             <div className="flex items-center gap-3 shrink-0">
@@ -189,12 +189,12 @@ export default function LocationsPage() {
         <div className="section-container">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-bold uppercase tracking-wider mb-3">
-              <span>⚡ Priority Area 1 · Head Office Catchment</span>
+              <span>South-East Perth · Practice Base</span>
             </div>
-            <h2 className="text-navy font-bold text-2xl md:text-3xl">Immediate Care Corridor: Perth&apos;s South-East</h2>
+            <h2 className="text-navy font-bold text-2xl md:text-3xl">Home Nursing in Perth&apos;s South-East</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Based at <strong>2232B Albany Hwy, Gosnells</strong>, our Registered Nurses live and operate right in this corridor. Phone enquiries and nursing support are available <strong>24/7</strong>. Visit timing depends on assessment and availability.
+              Based at <strong>2232B Albany Hwy, Gosnells</strong>, we arrange nursing home visits in this corridor and throughout Greater Perth. Phone enquiries and nursing support are available <strong>24/7</strong>. Visit timing depends on assessment and availability.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -216,7 +216,7 @@ export default function LocationsPage() {
         <div className="section-container">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-900 text-xs font-bold uppercase tracking-wider mb-3">
-              <span>🌊 Priority Area 2 · South & Coastal Metro</span>
+              <span>South & Coastal Metro</span>
             </div>
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Southern Corridor & Fremantle Region</h2>
             <div className="section-divider mx-auto" />
@@ -244,7 +244,7 @@ export default function LocationsPage() {
         <div className="section-container">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold uppercase tracking-wider mb-3">
-              <span>🩺 Priority Area 3 · Western Suburbs & North Metro</span>
+              <span>🩺 North & West Perth · Western Suburbs & North Metro</span>
             </div>
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Northern Corridor & Western Suburbs</h2>
             <div className="section-divider mx-auto" />
@@ -281,7 +281,7 @@ export default function LocationsPage() {
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Regional Western Australia Enquiries</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Our service area is metropolitan Perth. These regional enquiry pages help you check whether a visit can be arranged. They do not represent staffed local offices or confirmed service availability.
+              Our primary service area is Greater Perth. We also discuss surrounding WA visits by arrangement. These regional enquiry pages help you check whether a visit can be arranged. They do not represent staffed local offices or confirmed service availability.
             </p>
           </div>
 
@@ -306,13 +306,13 @@ export default function LocationsPage() {
             
             <div className="lg:col-span-5 space-y-6">
               <p className="section-label mb-2">Hospital Integration</p>
-              <h2 className="text-navy text-3xl font-bold">Coordinating with Perth&apos;s leading hospitals</h2>
+              <h2 className="text-navy text-3xl font-bold">Home recovery after a Perth hospital stay</h2>
               <div className="section-divider" />
               <p className="text-body text-sm leading-relaxed">
-                A seamless discharge relies on clear communication. Jinu has spent over a decade working in hospital settings and knows exactly how to manage medical handovers. We speak directly to hospital coordinators to make sure everything is in place before you arrive home.
+                A seamless discharge relies on clear communication. Jinu has spent over a decade working in hospital settings and knows exactly how to manage medical handovers. Where appropriate and with consent, we can coordinate with your treating team to plan home support.
               </p>
               <p className="text-body text-sm font-semibold text-navy">
-                We coordinate transitions with all public and private Perth hospitals.
+                We can discuss discharge instructions and liaise with the treating team with consent. Hospital names indicate local geography, not formal partnerships.
               </p>
             </div>
 
@@ -350,7 +350,7 @@ export default function LocationsPage() {
                 How In-Home Nursing &amp; Funded Care Work Across Perth &amp; WA
               </h2>
               <p className="text-body text-sm leading-relaxed">
-                Every suburb in our care network receives one named AHPRA Registered Nurse Coordinator rather than rotating agency casuals. Whether your loved one lives 10 minutes from our Gosnells hub in <Link href="/locations/harrisdale" className="text-teal-text font-semibold underline">Harrisdale</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold underline">Canning Vale</Link>, <Link href="/locations/piara-waters" className="text-teal-text font-semibold underline">Piara Waters</Link>, or <Link href="/locations/southern-river" className="text-teal-text font-semibold underline">Southern River</Link>, coastal in Fremantle, Cottesloe, and Joondalup, or in surrounding outer metro and WA regions, you receive the same nurse-led clinical standard with transparent upfront written quotes.
+                We assign a dedicated registered nurse coordinator and discuss familiar backup cover across Greater Perth. Whether your loved one lives in <Link href="/locations/harrisdale" className="text-teal-text font-semibold underline">Harrisdale</Link>, <Link href="/locations/canning-vale" className="text-teal-text font-semibold underline">Canning Vale</Link>, <Link href="/locations/piara-waters" className="text-teal-text font-semibold underline">Piara Waters</Link>, or <Link href="/locations/southern-river" className="text-teal-text font-semibold underline">Southern River</Link>, coastal in Fremantle, Cottesloe, and Joondalup, or in surrounding outer metro and WA regions, we discuss your care needs, visit availability and written quote before booking.
               </p>
               <div className="flex flex-wrap gap-2 pt-1">
                 {[

@@ -7,13 +7,13 @@ export function WhySection() {
       <div className="section-container">
         {/* Header */}
         <div className="text-center mb-16">
-          <p className="section-label mb-3">Local Perth Comparison</p>
+          <p className="section-label mb-3">Choosing Home Care in Perth</p>
           <h2 id="why-heading" className="text-navy mb-4 font-bold text-2xl md:text-3xl">
-            Why Perth Families Choose Care N Cure Over Traditional Agencies
+            What To Ask When Choosing Home Nursing in Perth
           </h2>
           <div className="section-divider mx-auto" />
           <p className="text-body max-w-2xl mx-auto text-base md:text-lg">
-            Unlike large corporate agencies that rotate casual carers, our model provides one dedicated Registered Nurse coordinator who knows your loved one personally.
+            Discuss continuity, visit availability, clinical qualifications, and written pricing when arranging care for a family member.
           </p>
         </div>
 
@@ -23,22 +23,22 @@ export function WhySection() {
           <div className="card-base p-7 sm:p-8 bg-slate-50 border border-slate-200 rounded-2xl flex flex-col justify-between">
             <div>
               <div className="inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 bg-slate-200 text-slate-700">
-                Traditional Corporate Agencies
+                Questions To Ask
               </div>
               <h3 className="text-slate-700 font-bold text-xl mb-6 flex items-center gap-2">
-                What Most Families Experience
+                Compare Important Care Details
               </h3>
               <ul className="space-y-4">
                 {[
-                  'Rotating casual roster — a different stranger arrives every week',
-                  'Long 4–12 week waitlists while waiting for My Aged Care ACAT',
-                  'Support workers only — cannot dress sterile wounds or give injections',
-                  'Impersonal call center triage with long hold times',
-                  'Unclear pricing structures and rigid, unmovable booking windows',
+                  'Who coordinates your care and how is planned leave covered?',
+                  'What is the next available assessment and visit schedule?',
+                  'Which procedures require a registered nurse or clinician instructions?',
+                  'How do you contact the nursing team?',
+                  'Are fees, travel and visit terms confirmed in writing?',
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3 text-slate-600 text-sm sm:text-base">
-                    <span className="shrink-0 w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center font-bold text-xs mt-0.5">
-                      ✕
+                    <span className="shrink-0 w-6 h-6 rounded-full bg-teal-100 text-teal-800 flex items-center justify-center font-bold text-xs mt-0.5">
+                      ?
                     </span>
                     <span>{item}</span>
                   </li>
@@ -46,7 +46,7 @@ export function WhySection() {
               </ul>
             </div>
             <div className="mt-8 pt-4 border-t border-slate-200/80 text-xs text-slate-500 font-medium">
-              Common challenges with high-turnover agencies
+              Ask every provider these practical questions
             </div>
           </div>
 
@@ -63,8 +63,8 @@ export function WhySection() {
               </h3>
               <ul className="space-y-4">
                 {[
-                  'Same dedicated AHPRA Registered Nurse coordinator every visit',
-                  'Immediate start within 24–48 hours — no waitlist or GP referral needed',
+                  'Dedicated registered nurse coordinator with familiar backup cover',
+                  'Free initial clinical assessment; 24/7 phone and nursing support',
                   'Clinical-grade expertise — sterile dressings, injections, vitals & meds',
                   'Direct mobile & WhatsApp line directly to your nurse coordinator',
                   'Upfront written quotes across Greater Perth & surrounding WA regions',

@@ -106,9 +106,9 @@ export const fundedPages: LandingPage[] = [
     ],
     steps: [
       { title: 'Call or send an enquiry', text: 'Tell us about your plan type, the supports you need and your suburb.' },
-      { title: 'Free nursing assessment', text: 'A Registered Nurse visits to understand your needs and agree the care plan with you.' },
+      { title: 'Free initial clinical assessment', text: 'Discuss your needs with a Registered Nurse, subject to availability. Confirm any subsequent care and travel fees in writing.' },
       { title: 'Service agreement', text: 'We explain hours, costs and which budget each support is billed to — before care starts.' },
-      { title: 'Care begins', text: 'Visits can usually begin within 24–48 hours of the agreement being signed.' },
+      { title: 'Care begins', text: 'Visits can usually begin at the agreed time after the agreement is signed.' },
     ],
     faqs: [
       {
@@ -172,7 +172,7 @@ export const fundedPages: LandingPage[] = [
         heading: 'What you can expect from us',
         bullets: [
           'Referral acknowledged within one business day',
-          'Nursing assessment usually within 24–48 hours of consent',
+          'Nursing assessment usually by arrangement after consent',
           'Written quote and service agreement before care begins',
           'One named Registered Nurse per participant — no rotating strangers',
           'Clinical updates when needs change, and reports for plan reviews',
@@ -584,7 +584,7 @@ export const fundedPages: LandingPage[] = [
       { title: 'Talk to us', text: 'Tell us your provider, your classification (if known) and the nursing you need.' },
       { title: 'We contact your provider', text: 'With your consent, we arrange to be engaged for your clinical care.' },
       { title: 'Nursing assessment', text: 'A Registered Nurse visits to agree your care plan.' },
-      { title: 'Care begins', text: 'Usually within 24–48 hours of approval from your provider.' },
+      { title: 'Care begins', text: 'Usually by arrangement after your provider approves care.' },
     ],
     faqs: [
       {
@@ -651,7 +651,7 @@ export const fundedPages: LandingPage[] = [
         bullets: [
           'Tell your self-management provider you want Care N Cure for your nursing.',
           'We send the details they need to engage us.',
-          'A Registered Nurse visits for a free assessment and care plan.',
+          'A Registered Nurse visits for an assessment and care plan.',
         ],
       },
     ],

@@ -128,7 +128,7 @@ export function CTASection({
           <div className="flex flex-wrap justify-center gap-2 sm:gap-3 text-xs font-semibold text-white/90 mb-7 sm:mb-8">
             <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">RN Visits Starting $80* · Greater Perth &amp; WA</span>
             <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">Ask about funded care</span>
-            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">24–48h Home Start · No Referral Needed</span>
+            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15">24/7 phone support · Visits by arrangement</span>
           </div>
 
           <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-3.5 justify-center items-stretch sm:items-center">
@@ -161,13 +161,13 @@ export function CTASection({
               className="btn-outline-white text-[14px] sm:text-base w-full sm:w-auto justify-center inline-flex items-center gap-2 whitespace-nowrap px-4 sm:px-6"
               id="cta-book-btn"
             >
-              <span>{secondaryLink?.text || 'Book Free Assessment'}</span>
+              <span>{secondaryLink?.text || 'Request Free Initial Assessment'}</span>
               <ArrowRight className="w-5 h-5 shrink-0" />
             </Link>
           </div>
 
           <p className="mt-8 text-xs text-white/50">
-            Registered Nurse Coordinators · In-Home Care Across Perth Metro
+            Free initial clinical assessment subject to clinical suitability and availability. Subsequent nursing care and applicable travel fees are confirmed in writing.
           </p>
         </div>
 

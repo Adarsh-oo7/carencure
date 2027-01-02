@@ -128,7 +128,7 @@ export default function HomecarePackages() {
                     <ShieldCheck className="w-8 h-8 text-teal-accent flex-shrink-0" />
                     <div>
                       <h4 className="text-navy font-bold mb-1">Fee Transparency</h4>
-                      <p className="text-body text-sm">Clear, low package fees, no exit fees, and no hidden charges so that more of your funding goes to support.</p>
+                      <p className="text-body text-sm">Care N Cure does not manage your funded budget. Ask your registered provider to confirm any approved clinical service and all applicable costs.</p>
                     </div>
                   </div>
 
@@ -136,7 +136,7 @@ export default function HomecarePackages() {
                     <UserCheck className="w-8 h-8 text-teal-accent flex-shrink-0" />
                     <div>
                       <h4 className="text-navy font-bold mb-1">Care Continuity</h4>
-                      <p className="text-body text-sm">The same staff and nurses visiting your home, building long-term, trusted, and personal relationships.</p>
+                      <p className="text-body text-sm">Discuss care continuity, agreed visit schedules and cover arrangements with your provider and nursing team.</p>
                     </div>
                   </div>
                 </div>

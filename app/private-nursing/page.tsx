@@ -228,7 +228,7 @@ export default function PrivateNursing() {
                   <h2 className="text-navy text-2xl font-bold">The Dedicated Nurse Advantage: Why Roster Continuity Matters</h2>
                 </div>
                 <p className="text-body leading-relaxed">
-                  Standard nursing agencies in Perth often rely on rotating rosters, sending different temporary or casual nurses on every visit. When comparing options, ask who coordinates the care plan, how clinical records are maintained, and who covers planned leave.
+                  When comparing nursing options in Perth, ask who coordinates the care plan, how clinical records are maintained, and who covers planned leave.
                 </p>
                 <p className="text-body leading-relaxed">
                   Care N Cure operates under a strict <strong>One Dedicated Nurse Coordinator model</strong>. A primary Registered Nurse coordinates the initial assessment and planned visits, with suitable backup arrangements when required. This creates trust, enables early detection of subtle health changes, and provides a direct point of contact for your GP and family. Read more about how our <Link href="/your-dedicated-nurse" className="text-teal-text font-semibold hover:underline">dedicated Nurse Coordinator model</Link> sets us apart.
@@ -306,7 +306,7 @@ export default function PrivateNursing() {
                     </div>
                     <h3 className="font-bold text-navy text-base">Clear Upfront Plan</h3>
                     <p className="text-xs text-body leading-relaxed">
-                      Receive an itemised care schedule and transparent quote. Choose private self-funding, NDIS billing, or Home Care Package allocation. No lock-in contracts.
+                      Receive an itemised care schedule and transparent quote. Choose private self-funding, NDIS billing, or Home Care Package allocation. Ask about flexible visit arrangements.
                     </p>
                   </div>
 
@@ -316,7 +316,7 @@ export default function PrivateNursing() {
                     </div>
                     <h3 className="font-bold text-navy text-base">In-Home RN Visit</h3>
                     <p className="text-xs text-body leading-relaxed">
-                      Your dedicated AHPRA Registered Nurse arrives at your home within 24 to 48 hours with full clinical supplies, establishing care continuity.
+                      At the agreed appointment time, a registered nurse visits your home with supplies for the planned care.
                     </p>
                   </div>
                 </div>

@@ -190,9 +190,9 @@ export default function HospitalDischargeCarePage() {
             <ol className="space-y-4">
               {[
                 'Family, discharge planner, social worker or GP sends the referral (form or phone).',
-                'We acknowledge within 24 hours and confirm consent, address and funding pathway.',
+                'We review the referral and confirm consent, address, funding pathway and availability.',
                 'A Registered Nurse assessment may be arranged according to clinical needs and availability.',
-                'A written care plan is agreed, and the same dedicated nurse continues the visits.',
+                'A written care plan is agreed, and a dedicated nurse coordinator helps arrange follow-up visits and familiar cover.',
                 'With consent, updates are shared with the GP, surgeon or hospital team.',
               ].map((step, i) => (
                 <li key={i} className="flex gap-3 items-start">
@@ -249,7 +249,7 @@ export default function HospitalDischargeCarePage() {
             </div>
             <div>
               <h2 className="text-navy font-bold text-xl mb-1">Send a Discharge Referral</h2>
-              <p className="text-body text-sm">For families and health professionals. Acknowledged within 24 hours.</p>
+              <p className="text-body text-sm">For families and health professionals. Ask about appointment availability.</p>
             </div>
             <ReferralForm />
           </div>

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     absolute: 'Aged Care at Home in Perth | Care N Cure',
   },
   description:
-    'Arrange aged care at home in Perth: nurse visits, medication support and personal care for older people. Based in Gosnells. Ask about fees and availability.',
+    'Arrange aged care at home across Greater Perth: nursing visits, medication support and personal care for older people. Ask about fees and availability.',
   keywords: [
     'aged care agency perth',
     'elderly nursing care perth',
@@ -72,7 +72,7 @@ const faqs = [
       'Yes. Our practice is headquartered at 2232B Albany Hwy, Gosnells WA 6110. We provide in-home aged care across Gosnells, Thornlie, Maddington, Kenwick, Harrisdale, Piara Waters, Southern River, Forrestdale, Canning Vale, Armadale, Kelmscott, Byford, Willetton, Cockburn Central and Bull Creek, as well as Greater Perth (North & South of the River) and surrounding WA regions by arrangement.',
   },
   {
-    question: 'Can private nursing care start immediately while we wait for My Aged Care approval?',
+    question: 'Can private nursing care be arranged while we wait for My Aged Care approval?',
     answer:
       'Private nursing may be arranged while you wait for a funded care assessment. Ask about your suburb, clinical needs, next available visit and a written quote. A later funded arrangement must be agreed with your registered provider.',
   },
@@ -272,7 +272,7 @@ export default function AgedCareAtHomePerthPage() {
                 <div className="p-5 rounded-2xl bg-teal-50/60 border border-teal-200 text-xs text-navy space-y-2">
                   <div className="flex items-center gap-2 font-bold text-sm text-teal-900">
                     <Clock className="w-4 h-4 text-teal-600" />
-                    <span>Immediate Start Available</span>
+                    <span>Ask About Visit Availability</span>
                   </div>
                   <p className="text-body leading-relaxed">
                     Ask our Perth team about the next private nursing assessment and available home visits.

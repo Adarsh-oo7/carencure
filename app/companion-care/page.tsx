@@ -147,7 +147,7 @@ export default function CompanionCare() {
                 <ul className="space-y-3 text-body text-sm">
                   <li className="flex items-start gap-2">
                     <span className="text-teal-accent font-bold">•</span>
-                    <span><strong>Consistent friendly faces:</strong> No rotating doors. The same nurse visits each time, building a real friendship.</span>
+                    <span><strong>Consistent friendly faces:</strong> Dedicated nurse coordination, with familiar backup cover when needed.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-teal-accent font-bold">•</span>

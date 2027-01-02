@@ -13,7 +13,7 @@ const clinicalServices = [
   { label: 'Registered Nurses Clinical Care', href: '/registered-nurses-clinical-care-services', desc: 'Complex wound, injections, vitals & clinical reviews' },
   { label: 'Chronic Disease & Health Monitoring', href: '/registered-nurses-clinical-care-services', desc: 'Diabetes, cardiac, respiratory & ongoing RN oversight' },
   { label: 'Private Nursing at Home', href: '/private-nursing', desc: '1-on-1 dedicated clinical nursing visits' },
-  { label: 'Hospital Discharge Nursing', href: '/hospital-discharge-care-perth', desc: 'Urgent 24–48h nurse start after hospital discharge' },
+  { label: 'Hospital Discharge Nursing', href: '/hospital-discharge-care-perth', desc: 'Planned nursing support after hospital discharge' },
   { label: 'Wound Care & Complex Management', href: '/wound-care', desc: 'Sterile surgical & chronic wound dressings' },
   { label: 'Catheter & Continence Care', href: '/catheter-care-perth', desc: 'In-home IDC/SPC changes, flushes & stoma support' },
   { label: 'Medication Management', href: '/medication-management', desc: 'Administration, Webster-pak & safety reviews' },
@@ -449,7 +449,7 @@ export function Navigation() {
                   className="inline-flex items-center justify-center bg-navy hover:bg-navy-light text-white font-bold text-[12px] px-3 py-2 rounded-xl shadow-xs transition-all shrink-0 cursor-pointer whitespace-nowrap min-h-[38px]"
                   id="nav-book-cta"
                 >
-                  Free Assessment
+                  Free Initial Assessment
                 </Link>
                 <a
                   href={PHONE_HREF}

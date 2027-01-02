@@ -9,7 +9,7 @@ import { Brain, ShieldCheck, UserCheck, CheckCircle2, HeartHandshake, Pill } fro
 
 const PAGE_TITLE = 'Dementia Care at Home Perth | Nurse-Led Memory Support | Care N Cure'
 const PAGE_DESC =
-  'Calm, familiar dementia & Alzheimer’s nursing care at home in Perth. One Dedicated AHPRA Registered Nurse every visit — no rotating strangers. Medication safety, UTI/delirium screening & Support at Home. Call 1300 919 663.'
+  'Calm, familiar dementia & Alzheimer’s nursing care at home in Perth. Dedicated registered nurse coordinator with familiar backup cover. Medication safety, UTI/delirium screening & Support at Home. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -57,7 +57,7 @@ const faqs = [
   {
     question: 'How fast can you start dementia support visits in Perth?',
     answer:
-      'After a gentle phone triage on 1300 919 663, we arrange an in-home clinical assessment within 24–48 hours across Greater Perth and surrounding WA regions from our Gosnells headquarters.',
+      'After a gentle phone triage on 1300 919 663, we arrange an in-home clinical assessment subject to appointment availability across Greater Perth and surrounding WA regions from our Gosnells headquarters.',
   },
 ]
 
@@ -79,7 +79,7 @@ export default function DementiaCarePerthPage() {
 
       <PageHeader
         title="Dementia & Memory Support Nursing at Home in Perth"
-        subtitle="Consistent, reassuring care from One Dedicated Registered Nurse — avoiding the stress of rotating agency strangers."
+        subtitle="Consistent, reassuring care from a dedicated registered nurse coordinator, with familiar backup cover where needed."
         breadcrumbItems={[
           { name: 'Services', href: '/services' },
           { name: 'Dementia Care Perth', href: '/dementia-care-perth' },
@@ -110,7 +110,7 @@ export default function DementiaCarePerthPage() {
                   <div className="card-base p-5 flex gap-4">
                     <UserCheck className="w-7 h-7 text-teal-accent shrink-0" />
                     <div>
-                      <h4 className="text-navy font-bold text-sm mb-1">Same Dedicated Nurse</h4>
+                      <h4 className="text-navy font-bold text-sm mb-1">Dedicated Nurse Coordinator</h4>
                       <p className="text-body text-xs leading-relaxed">
                         Reduces anxiety, refusal of care, and confusion by building genuine familiarity visit after visit.
                       </p>
@@ -152,7 +152,7 @@ export default function DementiaCarePerthPage() {
                   <span>Flexible Private Care &amp; Support at Home Integration</span>
                 </div>
                 <p className="text-body text-sm leading-relaxed">
-                  Engage us immediately while waiting for My Aged Care (Registered Nursing visits starting $80* weekdays) or connect Care N Cure as an associated clinical nursing provider under your existing <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> arrangement, subject to your registered provider approving a written agreement.
+                  Ask about private nursing while waiting for My Aged Care (Registered Nursing visits starting $80* weekdays) or connect Care N Cure as an associated clinical nursing provider under your existing <Link href="/support-at-home" className="text-teal-text font-semibold hover:underline">Support at Home</Link> arrangement, subject to your registered provider approving a written agreement.
                 </p>
                 <ul className="space-y-2 text-xs text-navy font-medium pt-1">
                   <li className="flex items-center gap-2">
@@ -195,7 +195,7 @@ export default function DementiaCarePerthPage() {
 
       <CTASection
         title="One familiar nurse who knows your parent’s routine"
-        description="Call 1300 919 663 to arrange an in-home assessment across Perth within 24–48 hours — zero lock-in contracts."
+        description="Call 1300 919 663 to arrange an in-home assessment across Perth subject to appointment availability — flexible visit arrangements."
         secondaryLink={{ text: 'View Pricing & Rates', href: '/pricing', isPhone: false }}
       />
     </>

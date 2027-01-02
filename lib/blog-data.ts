@@ -344,7 +344,7 @@ Our nurses inspect diabetic feet at every visit — regardless of whether wound 
 
 Many Perth residents attempt to manage post-surgical wounds, chronic ulcers, or skin tears at home without professional support. In straightforward cases, this may be adequate. In complex cases — or where the patient is elderly, diabetic, immunocompromised, or has poor circulation — attempting home wound management without nursing support is risky.
 
-Care N Cure provides professional [In-Home Wound Care in Perth](/wound-care) and [Post-Hospital Nursing Care](/post-hospital-care) across Greater Perth and surrounding WA regions from our Gosnells hub (Registered Nursing visits starting $80* private, or $0 clinical co-pay under Support at Home via approved providers). Our registered nurses bring clinical-grade products, sterile technique, and the assessment skills to identify problems early. Call 1300 919 663 or [Book an RN Assessment](/contact) within 24–48 hours.`,
+Care N Cure provides professional [In-Home Wound Care in Perth](/wound-care) and [Post-Hospital Nursing Care](/post-hospital-care) across Greater Perth and surrounding WA regions from our Gosnells hub (Registered Nursing visits starting $80* private, or $0 clinical co-pay under Support at Home via approved providers). Our registered nurses bring clinical-grade products, sterile technique, and the assessment skills to identify problems early. Call 1300 919 663 or [Book an RN Assessment](/contact) subject to appointment availability.`,
     author: 'Jinu Maecheril Sukumaran, RN',
     date: '2026-05-30',
     category: 'Wound Care',
@@ -384,7 +384,7 @@ At Care N Cure, we believe you shouldn't have to explain your medical history to
 
 When a family member is discharged from a Perth hospital, or when a chronic condition suddenly flares up, you cannot afford to wait weeks for a government assessment.
 
-With private nurse hire, there is no waitlist. Because services are funded directly by you, your family, or your private health insurance extras, care can typically begin within 24 to 48 hours. The process is straightforward:
+When arranging privately funded nursing, confirm clinical suitability, the next available visit and costs before booking. Ask your insurer separately about any applicable cover. The process is straightforward:
 - You call us directly (no GP referral required, though hospital discharge coordinators often refer to us).
 - We coordinate a free, comprehensive clinical assessment in your home.
 - Your dedicated Nurse Coordinator designs a custom plan and schedules the first visit.
@@ -395,7 +395,7 @@ If you are waiting for a government-funded package, private nursing is also an e
 
 Financial transparency is vital when managing home care. In Perth, Registered Nursing visits start from $80* depending on visit duration, complexity of care, frequency of visits, and timing.
 
-Because we are a locally owned nursing practice and don't carry the heavy overheads of large call-centre agencies, we are able to provide premium, consistent care at some of the most competitive rates in Western Australia. We always quote you the exact cost upfront, in writing, with no hidden fees or exit charges.
+Our locally based nursing practice confirms the proposed clinical care, visit schedule and fees in a written quote. We always quote you the exact cost upfront, in writing, with no hidden fees or exit charges.
 
 ## How Care N Cure Can Help
 
@@ -520,179 +520,45 @@ If you or a loved one has an upcoming procedure at Hollywood Private, Bethesda, 
   {
     id: '9',
     slug: 'best-home-care-providers-perth',
-    title: 'Best Home Care Providers Perth (2026 Rates & Guide)',
+    title: 'How to Choose a Home Care Provider in Perth: Nursing & Aged Care Guide',
     excerpt:
-      'Compare Perth’s top home care & nursing providers (2026): private nurse rates (starting $80* vs $180+/hr), Support at Home 0% co-pay & 24–48h start.',
-    content: `Choosing an in-home care provider for an ageing parent, post-hospital recovery, or complex disability support in Perth is one of the most consequential decisions a family will make. With the Australian Government's Support at Home program now in effect and shifting NDIS quality standards, families are faced with an overwhelming mix of hospital conglomerates, faith-based aged care organisations, national carer brokers, and specialized nurse-led practices.
+      'Questions to ask when comparing home care providers across Perth: nursing qualifications, home visit availability, written fees, Support at Home and NDIS arrangements.',
+    content: `Choosing a home nursing or aged care provider in Greater Perth starts with understanding what care your family actually needs. Some people need clinical visits from a registered nurse; others need assistance with personal care, routines or companionship. The right provider depends on those needs, location, staff availability and your funding arrangements.
 
-However, many online directories publish misleading "price comparisons" that conflate regulated government funding caps with private hourly nursing rates, or confuse a national corporate head office with actual on-the-ground nurse availability in Perth suburbs.
+## 1. Identify the type of home care you need
 
-This comprehensive 2026 guide provides an objective, verified analysis of Perth’s leading home care, aged care, and clinical nursing providers — keeping rate types clearly separated and verifying local WA service delivery.
+If your loved one needs wound dressings, medication support, catheter care or clinical monitoring after hospital, ask a registered nurse about the proposed care and any treating clinician instructions. If the need is help with meals, dressing or daily routines, discuss the appropriate level of personal care. Our [home nursing and aged care page](/aged-care-at-home-perth) explains the difference.
 
----
+## 2. Compare written quotes on the same basis
 
-## 1. Rate Type Clarity: Government-Funded vs. Private-Pay Markets
+Ask providers to explain visit duration, staff qualifications, clinical complexity, supplies, travel, weekend or after-hours charges and cancellation terms. A starting visit price is not necessarily an hourly charge. Care N Cure offers a free initial clinical assessment, subject to clinical suitability and availability. Eligible scheduled weekday registered nursing visits start at $80*, with no hidden administration or exit fees and no lock-in contracts. Subsequent care and any travel terms are confirmed in writing before booking. See our [private nursing pricing](/pricing).
 
-When evaluating providers in Western Australia, it is vital to keep rate structures separate rather than comparing them under a single misleading price tag:
+## 3. Confirm actual availability in your suburb
 
-### A. Government-Funded Care (Support at Home / Home Care Packages / NDIS)
-- **Support at Home (formerly HCP Levels 1–4)**: Australian Government-subsidised care. Clinical nursing visits delivered under Support at Home incur **zero participant co-payment contribution** for eligible recipients. You can read our detailed [Support at Home Family Guide](/support-at-home-guide) for full budget rules and provider evaluation questions. Your registered provider must approve and arrange funded services.
-- **NDIS Registered & Unregistered (Plan-Managed & Self-Managed)**: Billed strictly against the official **NDIS Pricing Arrangements and Price Limits** (Disability Support Worker vs. Registered Nurse line items).
-- **Key Consideration**: Government approval and package assignment often involve significant waiting lists (often 3 to 9 months through My Aged Care).
+Care N Cure arranges visits across Greater Perth, including north and south of the river, western, eastern and outer suburbs, and surrounding WA by arrangement. Our base is in Gosnells; it is not a walk-in clinic. Check the available assessment and appointment time with the nursing team before booking. For regional enquiries, visit our [service areas](/locations).
 
-### B. Private Fee-for-Service Nursing
-- Directly self-funded by the family or client.
-- **Why It Matters**: Ideal for immediate hospital discharge (from Fiona Stanley, Hollywood, or Sir Charles Gairdner), rapid clinical wound dressing, medication stabilisations, or interim care while awaiting government approvals.
-- **What to Look For**: Clear, transparent rates published upfront (Registered Nursing visits starting $80*, up to $160/hr depending on visit duration and complexity at Care N Cure, compared to $180–$225/hr typical Perth agency rates), and zero hidden establishment or exit penalties.
+## 4. Check funding separately from private care
 
----
+Under the Australian Government Support at Home program, approved clinical nursing and (from 1 October 2026) approved personal care have no participant contribution when covered by your support plan and available funding. Your registered provider must confirm eligibility and approve any associated-provider arrangement. Care N Cure is not a registered Support at Home provider and does not manage government budgets. For NDIS, confirm that the service is covered by your plan and agree billing with your plan manager or self-managed arrangement. Read the [Support at Home guide](/support-at-home-guide) and [NDIS nursing information](/ndis-nursing).
 
-## 2. WA-Wide Coverage vs. Verified Local Service Locations
+## 5. Questions to ask every provider
 
-A company listing "Western Australia" or having a registered office in Perth CBD does not guarantee timely care in your suburb. Many national providers manage rosters from interstate contact centres (e.g., Adelaide or Melbourne) and rely on casual agency pools who reject shifts south or north of the river due to travel time.
+- Who coordinates your care, and how is cover arranged if a nurse is unavailable?
+- Is the care clinically suitable at home, and what instructions are required?
+- What is the next available assessment and proposed visit schedule?
+- Which fees, supplies and travel terms are included in the written quote?
+- If funding is involved, who approves the service and invoices?
+- How are adjustments, cancellations, feedback and complaints handled?
 
-Families should verify:
-1. **Physical Dispatch Hub**: Where are the nurses based?
-2. **Upfront Travel & Visit Terms**: Does the provider confirm any applicable travel terms in writing upfront before care begins? (Care N Cure provides written itemised quotes upfront across **Greater Perth & surrounding WA regions** from its Gosnells HQ).
-3. **Turnaround Time**: Can a nurse visit within 24 to 48 hours, or is there a multi-week triage backlog?
+## Speak with Care N Cure
 
----
-
-## 3. In-Depth Analysis of Perth's Top Providers
-
-### 1. Care N Cure Nursing Care Services — Ranked #1 Nurse-Led Practice
-- **Primary Focus**: Nurse-Led In-Home Clinical Nursing & Personalised Aged Care
-- **Headquarters**: 2232B Albany Hwy, Gosnells WA 6110 (Services Greater Perth & surrounding WA regions)
-- **Funding Models**: Private-Pay Nursing, Support at Home enquiries through a registered provider, and eligible NDIS plan-managed or self-managed nursing enquiries.
-- **Key Differentiator — "One Client. One Dedicated Nurse Coordinator"**:
-  Unlike traditional agency rosters that cycle different carers through the home every week, Care N Cure pairs every client with a named, AHPRA Registered Nurse Coordinator. The same nurse oversees wound dressings, coordinates with the client’s local GP, manages medications, and performs home assessments.
-- **Assessment Speed**: Free in-home clinical assessments conducted within **24 to 48 hours**.
-- **Pricing & Transparency**: Clear private Registered Nursing visits starting from $80* across Greater Perth & surrounding WA regions. Zero participant contribution for clinical nursing under Support at Home.
-- **Contact**: 1300 919 663 | [carencure.com.au](/)
-
----
-
-### 2. St John of God Healthcare at Home
-- **Primary Focus**: Acute Hospital-in-the-Home & Post-Surgical Transitional Care
-- **Headquarters**: Subiaco & Murdoch hospital campuses, WA
-- **Funding Models**: Private health insurance hospital-substitute agreements, DVA, and public hospital discharge contracts.
-- **Strengths**: Direct clinical integration with St John of God Subiaco and Murdoch hospitals; ideal for acute home IV antibiotic infusions and post-operative orthopaedic wound checks.
-- **Considerations**: Primarily focused on acute medical episodes (2–6 weeks post-discharge) rather than ongoing, relationship-driven aged care or lifestyle companionship. High private out-of-pocket costs if not covered by a participating health fund agreement.
-
----
-
-### 3. BaptistCare WA — Support at Home
-- **Primary Focus**: Large Faith-Based Aged Care, Retirement Villages & Community Support
-- **Headquarters**: Belmont & Statewide WA
-- **Funding Models**: Support at Home, Home Care Packages, Commonwealth Home Support Programme (CHSP), Residential Aged Care.
-- **Strengths**: Extensive legacy non-profit infrastructure across WA; excellent for seniors wanting a continuum of care from community social day clubs to residential facility placement.
-- **Considerations**: Large bureaucratic administrative structure; care is predominantly delivered by rotating Cert III support workers rather than clinical nurses. New client onboarding and initial assessments typically take 2 to 3 weeks.
-
----
-
-### 4. HenderCare
-- **Primary Focus**: National NDIS & Home Care Provider
-- **Headquarters**: Perth office in Victoria Park (National HQ in Adelaide, SA)
-- **Funding Models**: NDIS Registered Provider, Home Care Packages, DVA, TAC.
-- **Strengths**: Broad national coverage; capacity to supply high volumes of disability support workers and nursing shifts across allied health disciplines.
-- **Considerations**: National agency model operating across multiple states. Client families frequently report rotating support rosters with limited caregiver consistency.
-
----
-
-### 5. St Jude’s Disability Services / Assign Services
-- **Primary Focus**: NDIS Disability Accommodation (SIL), Psychosocial Support & Continence Assessments
-- **Headquarters**: Bellevue & Balcatta WA
-- **Funding Models**: NDIS Registered Provider, Supported Independent Living (SIL), Aged Care.
-- **Strengths**: Established reputation in Western Australia for specialised continence nurse assessments and comprehensive supported independent living for complex psychosocial and intellectual disability.
-- **Considerations**: Heavy operational emphasis on disability group homes (SIL) rather than private in-home nursing or intimate aged care recovery for seniors.
-
----
-
-### 6. At Home Care Pty Ltd
-- **Primary Focus**: High-Intensity Spinal & Neurological In-Home Nursing
-- **Headquarters**: Osborne Park WA
-- **Funding Models**: NDIS Registered Provider, Insurance Commission of WA (ICWA).
-- **Strengths**: Exceptional clinical expertise in 24/7 high-intensity complex care — tracheostomy management, invasive mechanical ventilation, and catastrophic spinal cord injury rehabilitation.
-- **Considerations**: Highly specialized clinical model designed for catastrophic 24/7 care. Not designed or cost-optimized for families seeking standard elderly home visits, simple wound care, or non-acute aged care.
-
----
-
-### 7. Myrtle Nursing Services
-- **Primary Focus**: Community Nursing & Disability Support Agency
-- **Headquarters**: Perth Metropolitan Area, WA
-- **Funding Models**: NDIS Provider, Community Nursing.
-- **Strengths**: Local nurse-founded practice providing core clinical nursing visits, catheter changes, and personal care.
-- **Considerations**: Smaller agency footprint; availability can be constrained in outer metropolitan corridors during peak morning medication rounds.
-
----
-
-### 8. Kimberley Care Group
-- **Primary Focus**: NDIS Daily Personal Activities & Community Access
-- **Headquarters**: Cannington & Perth South Corridor
-- **Funding Models**: NDIS Registered Provider.
-- **Strengths**: Strong community focus on social inclusion, recreational outings, life skills development, and daily domestic assistance for NDIS participants.
-- **Considerations**: Primarily a social and domestic support worker provider. Does not specialize in clinical registered nursing, surgical wound management, or elderly post-hospital clinical monitoring.
-
----
-
-### 9. LifeLift
-- **Primary Focus**: NDIS Community Nursing & Complex Disability
-- **Headquarters**: Servicing Perth Metro & South West (Bunbury)
-- **Funding Models**: NDIS Registered Provider.
-- **Strengths**: Dedicated clinical nursing focus for NDIS participants with coverage spanning both Perth and regional Bunbury.
-- **Considerations**: Focus is strictly NDIS disability nursing; does not manage Support at Home aged care packages. Regional dispatch across the South West can involve regional travel considerations.
-
----
-
-## 4. Comprehensive Provider Comparison Matrix (2026)
-
-| Provider | Primary Specialisation | Staffing Model | Clinical Assessment Speed | Funding Types | Travel Fees |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Care N Cure** | **Nurse-Led In-Home Clinical & Aged Care** | **One Dedicated Nurse Coordinator** | **24–48 Hours** | **Private, Support at Home, NDIS** | **Confirmed upfront in written quote** |
-| **St John of God at Home** | Hospital-in-the-Home & Acute IV | Clinical Nursing Team | 2–5 Days | Private Health, DVA, Hospital | Hospital zone based |
-| **BaptistCare WA** | Aged Care & Community Support | Rotating Support Workers | 2–3 Weeks | Support at Home, CHSP, HCP | Standard WA bounds |
-| **HenderCare** | National NDIS & Home Care | Agency Roster | 1–2 Weeks | NDIS Registered, HCP | Varies by branch |
-| **St Jude's** | Disability Accommodation & Continence | Multidisciplinary Staff | 1–2 Weeks | NDIS Registered, SIL | Metro covered |
-| **At Home Care** | High-Intensity Spinal & Ventilation | 24/7 Clinical Carer Teams | 1–2 Weeks | NDIS, ICWA | Specialist rates |
-| **Myrtle Nursing** | Disability & Nursing Agency | Nurse & Carer Agency | 3–7 Days | NDIS, Community | Standard Metro |
-| **Kimberley Care Group** | NDIS Daily Living & Community | Support Workers | 3–7 Days | NDIS Registered | South Corridor |
-| **LifeLift** | NDIS Community Nursing | Community Nurses | 3–7 Days | NDIS Registered | Perth & Bunbury |
-
----
-
-## 5. How to Select the Right Provider for Your Family
-
-1. **Assess the Clinical vs. Domestic Need:**
-   - If your parent or family member has medical needs ([sterile wound care](/wound-care), [catheter & continence care](/catheter-care-perth), injections, [post-hospital discharge recovery](/post-hospital-care), [dementia clinical support](/dementia-care-perth), or [palliative home nursing](/palliative-care-perth)), you need an **AHPRA Registered Nurse**. Choose a nurse-led service like [Care N Cure](/aged-care-at-home-perth).
-   - If the requirement is solely gardening and social outings, a broad community provider like BaptistCare or Kimberley Care Group may be appropriate.
-2. **Prioritise Staff Continuity:**
-   - Ask: *"Will the same nurse visit every time?"* Rotating agency carers can miss early warning signs of clinical deterioration and cause severe anxiety for elderly seniors with dementia.
-3. **Verify Local Response Times:**
-   - If hospital discharge is happening tomorrow from Fiona Stanley or SCGH, you cannot afford a 2-week waiting list. Choose a provider offering **24–48 hour in-home intake**.
-4. **Demand Transparent Rate Separation:**
-   - Confirm whether quotes reflect private hourly nursing rates or government Support at Home / NDIS caps. Ensure travel surcharges are clearly stated upfront.
-
----
-
-## Speak with a Registered Nurse Coordinator in Perth
-
-If you need professional in-home nursing, post-hospital recovery, or advice navigating your Support at Home or NDIS funding, contact Care N Cure on **1300 919 663** or [request a consultation online](/contact). One of our experienced AHPRA Registered Nurses will speak with your family directly.`,
+For planned home nursing, aged care support or recovery after hospital, call **1300 919 663**. Phone and nursing support are available 24/7; home visits are by arrangement. [Request a nursing enquiry](/contact). This is not an emergency service; in a medical emergency call **000**.`,
     author: 'Jinu Maecheril Sukumaran, RN',
     date: '2026-10-16',
     category: 'Senior Care',
     image: '/blog/home-nursing-seniors.webp',
-    readTime: 11,
-    tags: [
-      'best home care providers perth',
-      'aged care agency perth',
-      'ndis nursing perth',
-      'st john of god at home',
-      'baptistcare wa',
-      'hendercare',
-      'st judes disability',
-      'support at home perth',
-      'private nurse perth',
-    ],
+    readTime: 5,
+    tags: ['home care providers perth', 'aged care at home perth', 'private nurse perth', 'support at home perth', 'ndis nursing perth'],
   },
 ]
 

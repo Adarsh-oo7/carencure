@@ -43,7 +43,7 @@ function getLocalText(data: SuburbData): string {
   };
 
   const basePhrase = regionPhrases[data.region] || `Our clinical home nursing services are available to residents across the Perth metropolitan area.`;
-  return `At Care N Cure, we are committed to delivering honest, professional nursing care. ${basePhrase} Specifically servicing the ${data.name} area, we support patients in nearby areas like ${data.surroundingSuburbs}. Our care is tailored around ${data.localHealthcareFocus}, working in cooperation with local general practitioners, specialists, and regional healthcare hubs like ${data.nearestHospital} to support your ongoing recovery.`;
+  return `At Care N Cure, we are committed to delivering honest, professional nursing care. ${basePhrase} Specifically servicing the ${data.name} area, we support patients in nearby areas like ${data.surroundingSuburbs}. Our care is tailored around ${data.localHealthcareFocus}, liaising with your treating team with consent when appropriate. ${data.nearestHospital} is a nearby healthcare landmark, not an affiliated provider.`;
 }
 
 const suburbsMap: Record<string, SuburbData> = {
@@ -55,7 +55,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Serving Nedlands, Dalkeith, and Crawley with professional in-home clinical nursing. Ideal for post-surgical recovery, wound care, and medication management.',
     surroundingSuburbs: 'Dalkeith, Crawley, and Shenton Park',
     localHealthcareFocus: 'post-operative surgical recovery, clinical assessments, and GP communication',
-    localSpecificText: 'Nedlands sits right beside the Queen Elizabeth II Medical Centre, home to Sir Charles Gairdner Hospital and Hollywood Private Hospital — two of the hospitals our Nedlands clients are most often discharged from. That proximity means faster handovers and closer coordination with your treating team. We actively cover Nedlands and are ready to visit within 24–48 hours.',
+    localSpecificText: 'In Nedlands, Dalkeith or Crawley, plan wound dressing and medication support before returning from treatment near the QEII Medical Centre. Ask about a visit around your discharge date.',
   },
   subiaco: {
     id: 'subiaco',
@@ -65,7 +65,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Providing in-home registered nurse visits across Subiaco, Jolimont, and Shenton Park. Sterile wound dressing changes and GP clinical coordination.',
     surroundingSuburbs: 'Jolimont, West Perth, and Daglish',
     localHealthcareFocus: 'sterile wound care, catheter changes, and medication reconciliation',
-    localSpecificText: 'Subiaco is centrally located near some of Perth\'s leading medical clinics and hospitals. Our Registered Nurses frequently coordinate post-discharge plans with specialists along Subiaco\'s medical strips. Whether you are returning home from an ortho procedure at SJOG Subiaco or SCGH, we provide expert clinical nursing visits within 24–48 hours of your call.',
+    localSpecificText: 'For a Subiaco or Jolimont home visit, tell us the type of dressing, medication instructions or catheter care required. With your consent we can discuss instructions with the treating clinician.',
   },
   cottesloe: {
     id: 'cottesloe',
@@ -75,18 +75,18 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Delivering companion care, medication management, and mobility support for seniors in Cottesloe, Swanbourne, and Peppermint Grove.',
     surroundingSuburbs: 'Swanbourne, Peppermint Grove, and Mosman Park',
     localHealthcareFocus: 'elderly clinical support, mobility assistance, and dedicated nurse checks',
-    localSpecificText: 'For our Cottesloe clients, we offer specialized geriatric support and post-hospital nursing visits. Our founder Jinu supervises all clinical assessments in the coastal suburbs, working closely with local GP clinics to maintain your safety, independence, and comfort at home. We actively cover Cottesloe and are ready to visit within 24–48 hours.',
+    localSpecificText: 'If travelling from Cottesloe or Swanbourne for repeated clinic visits is difficult, ask whether clinical monitoring, mobility support or wound care can be provided at home.',
   },
   gosnells: {
     id: 'gosnells',
     name: 'Gosnells',
     region: 'Perth South-East',
     nearestHospital: 'Armadale Kelmscott Memorial Hospital & Fiona Stanley Hospital',
-    description: 'Care N Cure headquarters & clinical practice at 2232B Albany Hwy, Gosnells WA 6110. Rapid in-home registered nurse visits, complex wound care, aged care at home, medication management, and NDIS clinical nursing with immediate same-day/24-hour intake across Gosnells, Maddington, Kenwick, Thornlie, Southern River, and all Perth metro suburbs.',
+    description: 'Gosnells home nursing, wound care, aged care and medication support by arrangement. Our practice base is at 2232B Albany Hwy; no walk-ins. We visit across Greater Perth.',
     surroundingSuburbs: 'Maddington, Kenwick, Thornlie, Huntingdale, and Southern River',
     localHealthcareFocus: 'practice headquarters, in-home aged care, sterile wound dressings, subcutaneous injections, catheter care, and Armadale Hospital discharge coordination',
-    localSpecificText: 'Care N Cure is proudly headquartered at 2232B Albany Hwy, Gosnells WA 6110. As our central clinical base in South-East Perth, Gosnells and City of Gosnells residents receive priority same-day and 24-hour clinical nurse intake with Registered Nursing visits starting from $80*. Our AHPRA Registered Nurses deliver sterile wound dressing changes, chronic disease management, insulin/subcutaneous injections, catheter care, and coordinated Support at Home / HCP care. With your consent, we coordinate with your own GP and with hospital discharge teams from Armadale Kelmscott Memorial Hospital and Fiona Stanley Hospital to support a safe, dignified recovery at home.',
-    fromBase: 'Practice Headquarters & Clinic Hub',
+    localSpecificText: 'Our practice base is at 2232B Albany Hwy, Gosnells WA 6110; it is not a walk-in clinic. Ask about registered nurse visits in Gosnells, Thornlie and nearby suburbs or anywhere across Greater Perth, subject to clinical assessment and availability.',
+    fromBase: 'Practice base · no walk-ins',
   },
   armadale: {
     id: 'armadale',
@@ -96,8 +96,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Professional in-home nursing care, community nursing, and aged care at home across Armadale, Kelmscott, Seville Grove, Mount Nasura, Mount Richon, Roleystone, Bedfordale, Wungong, and Champion Lakes.',
     surroundingSuburbs: 'Kelmscott, Seville Grove, Mount Nasura, Mount Richon, and Roleystone',
     localHealthcareFocus: 'post-hospital recovery, sterile wound dressings, medication safety, and community nursing',
-    localSpecificText: 'Care N Cure delivers dedicated in-home registered nursing care across Armadale and surrounding south-east Perth suburbs. Operating from our Gosnells headquarters (2232B Albany Hwy), our registered nurses visit clients across Armadale, Kelmscott, Seville Grove, and nearby suburbs. We accept referrals from hospital discharge planners, GPs, and families, providing structured in-home clinical assessments within 24 to 48 hours of enquiry.',
-    fromBase: 'approx. 12 minutes',
+    localSpecificText: 'Ask about nursing in Armadale, Kelmscott and Seville Grove for planned wound care or support after hospital. Share your discharge instructions so the nurse can discuss the required visit.',
+    fromBase: 'Perth metro home visits',
   },
   rockingham: {
     id: 'rockingham',
@@ -107,7 +107,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Professional in-home nursing care, community nursing care Baldivis, sterile wound dressings, and medication management across Rockingham, Baldivis, and the surrounding southern corridor.',
     surroundingSuburbs: 'Safety Bay, Shoalwater, Waikiki, and Baldivis',
     localHealthcareFocus: 'community nursing care Baldivis, hospital discharge coordination, vital signs tracking, and at home nurse support',
-    localSpecificText: 'We actively support families across Rockingham and Baldivis with trusted community nursing care. For clients returning home from facilities like Rockingham General Hospital or looking for an at home nurse near me in Rockingham or Baldivis, our registered nurses accept referrals and liaise with treating doctors to ensure wound care supplies and medication safety measures are established safely at home within 24–48 hours.',
+    localSpecificText: 'If you are arranging care in Rockingham or Safety Bay after a procedure, let us know the wound or medication care required and your proposed return-home date.',
   },
   applecross: {
     id: 'applecross',
@@ -117,7 +117,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Providing in-home private nursing visits, sterile wound care, and post-operative recovery around Applecross, Mount Pleasant, Ardross, and Booragoon across Greater Perth.',
     surroundingSuburbs: 'Mount Pleasant, Ardross, and Alfred Cove',
     localHealthcareFocus: 'private nursing care, post-surgical rehabilitation, dementia nursing, and specialist handovers',
-    localSpecificText: 'Our Registered Nurses support Applecross, Mount Pleasant, and Ardross residents returning home from St John of God Murdoch, Fiona Stanley Hospital, or private clinics along Canning Highway. Whether you require sequential post-surgical wound care, subcutaneous injections, dementia clinical support, or ongoing aged care coordination for an elderly parent, your dedicated AHPRA Registered Nurse visits within 24–48 hours with transparent upfront written quotes.',
+    localSpecificText: 'For residents in Applecross, Ardross or Mount Pleasant, ask about a registered nurse checking treatment instructions and wound dressings at home. Confirm the timing and quote before booking.',
   },
   'mount-lawley': {
     id: 'mount-lawley',
@@ -127,7 +127,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Registered nurse visits, blood pressure monitoring, subcutaneous injections, and complex medication safety in Mount Lawley, Highgate, and Inglewood.',
     surroundingSuburbs: 'Highgate, Inglewood, Menora, and North Perth',
     localHealthcareFocus: 'subcutaneous injections, blood pressure monitoring, and complex medication safety',
-    localSpecificText: 'Our nursing team serves Mount Lawley and surrounding inner-north areas. We accept referrals for clients returning home from facilities like Royal Perth Hospital, coordinating clinical nursing care at home alongside your treating doctor. We can visit Mount Lawley clients within 24–48 hours.',
+    localSpecificText: 'For Mount Lawley and nearby inner-north suburbs, let us know whether your family needs regular clinical monitoring, injections with treating clinician instructions or wound care after a hospital stay.',
   },
   fremantle: {
     id: 'fremantle',
@@ -137,7 +137,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Post-hospital recovery care, wound management, and nursing-led Support at Home care in Fremantle, East Fremantle, Beaconsfield, and White Gum Valley.',
     surroundingSuburbs: 'East Fremantle, South Fremantle, and Beaconsfield',
     localHealthcareFocus: 'respite nursing, post-hospital recovery, dementia support, and medical care planning',
-    localSpecificText: 'Across Fremantle, South Fremantle, White Gum Valley, and Beaconsfield, heritage homes and steps make travelling to outpatient wound or dressing clinics exhausting after surgery. Care N Cure sends one dedicated AHPRA Registered Nurse directly to your Fremantle residence within 24–48 hours — coordinating with Fiona Stanley Hospital, Fremantle Hospital, and local port-city GPs for sterile wound dressings, catheter care, medication safety, and Support at Home clinical nursing.',
+    localSpecificText: 'If steps or transport make travelling to a community dressing clinic difficult in Fremantle or South Fremantle, ask about suitable home visits and whether clinical procedures can be undertaken safely at home.',
   },
   'south-perth': {
     id: 'south-perth',
@@ -147,17 +147,17 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home Registered Nurse visits, companion care, respite nursing, and active medication reconciliation across South Perth, Como, Manning, and Kensington.',
     surroundingSuburbs: 'Como, Kensington, and Manning',
     localHealthcareFocus: 'South Perth home nursing visits, medication management, dementia care, and GP clinical coordination',
-    localSpecificText: 'We support families across South Perth, Como, Manning, Salter Point, and Kensington with dedicated one-on-one Registered Nurse home visits. For seniors ageing independently in apartments or family homes near Angelo Street and Mends Street, or returning from Royal Perth Hospital or St John of God Murdoch, Care N Cure puts consistent clinical nursing and Support at Home care in place within 24–48 hours with transparent upfront written quotes.',
+    localSpecificText: 'For an older adult in South Perth, Como or Manning, discuss clinical visits, medication support and personal care needs separately so the written quote and care plan are clear.',
   },
   claremont: {
     id: 'claremont',
     name: 'Claremont',
     region: 'Western Suburbs',
     nearestHospital: 'Sir Charles Gairdner Hospital & Hollywood Private',
-    description: 'Sterile wound care, post-surgical dressing changes, and registered nurse home visits in Claremont, Karrakatta, and Mount Claremont. Wound infections caught early. Medication checks on every visit.',
+    description: 'Sterile wound care, post-surgical dressing changes, and registered nurse home visits in Claremont, Karrakatta, and Mount Claremont. Ask about planned wound care. Medication checks on every visit.',
     surroundingSuburbs: 'Karrakatta, Mount Claremont, and Swanbourne',
     localHealthcareFocus: 'sterile wound dressing changes, post-operative care, and clinical home nursing assessments',
-    localSpecificText: 'Many Claremont residents recovering from surgery at Hollywood Private Hospital or Bethesda Hospital need professional wound care at home before they can safely manage independently. Care N Cure provides sterile wound dressing changes in Claremont — our Registered Nurses use clinical-grade technique and document wound healing progress after every visit, sharing updates directly with your surgeon or GP. We cover Claremont, Swanbourne, Cottesloe, and Mosman Park, and can arrange a nursing visit within 24–48 hours of your call.',
+    localSpecificText: 'Claremont and Mount Claremont residents recovering after surgery can ask about wound dressing schedules, stitch or staple removal if prescribed, and what supplies should be ready for a home visit.',
   },
   inglewood: {
     id: 'inglewood',
@@ -167,7 +167,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Registered nurse visits, sterile dressings, injections, and blood pressure monitoring in Inglewood, Maylands, and Bedford.',
     surroundingSuburbs: 'Maylands, Bedford, and Bayswater',
     localHealthcareFocus: 'wound care management, vital signs tracking, and medication safety support',
-    localSpecificText: 'We provide home nursing across Inglewood, Mount Lawley, and Bedford, working alongside GPs and specialists along the Beaufort Street medical precinct. We actively cover Inglewood and can visit within 24–48 hours, coordinating with Royal Perth and Sir Charles Gairdner Hospitals for post-hospital care.',
+    localSpecificText: 'Inglewood, Bedford and Mount Lawley residents can ask about planned wound care, clinical monitoring or support following hospital discharge. We discuss arrangements and consent before liaising with treating professionals.',
   },
   booragoon: {
     id: 'booragoon',
@@ -177,7 +177,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home registered nurse visits across Booragoon, Myaree, and Kardinya. Post-surgical recovery, wound care, and medication management close to Garden City.',
     surroundingSuburbs: 'Myaree, Kardinya, and Alfred Cove',
     localHealthcareFocus: 'post-surgical wound dressings, mobility support, and medication checks',
-    localSpecificText: 'We provide clinical home visits in Booragoon and neighboring southern suburbs. Our Registered Nurses coordinate care with Fiona Stanley Hospital and medical centers near Westfield Booragoon, ensuring safe medication administration and wound management at home. We actively cover Booragoon and can arrange a visit within 24–48 hours.',
+    localSpecificText: 'If you live in Booragoon, Brentwood or nearby southern suburbs, discuss nursing requirements, medication instructions and appointment availability before arranging a home visit.',
   },
   'canning-vale': {
     id: 'canning-vale',
@@ -187,8 +187,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Home nursing care in Canning Vale, Willetton, and Riverton. Registered nurses providing post-hospital support, wound dressings, and chronic disease monitoring.',
     surroundingSuburbs: 'Willetton, Riverton, and Southern River',
     localHealthcareFocus: 'chronic disease management, registered nurse assessments, and home care package support',
-    localSpecificText: 'We support families across Canning Vale, Willetton, and Riverton. We actively cover Canning Vale and are ready to visit within 24–48 hours. Patients transitioning back home after procedures at Fiona Stanley Hospital or St John of God Murdoch can expect prompt care coordination and clinical handovers before discharge.',
-    fromBase: 'approx. 10 minutes',
+    localSpecificText: 'Families in Canning Vale, Willetton and Riverton can enquire about wound dressings, chronic condition monitoring and the practical arrangements for a returning family member.',
+    fromBase: 'Perth metro home visits',
   },
   wembley: {
     id: 'wembley',
@@ -198,7 +198,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Private home nursing care across Wembley, Jolimont, and Wembley Downs. Wound care, health assessments, and medication coordination.',
     surroundingSuburbs: 'Jolimont, Wembley Downs, and West Leederville',
     localHealthcareFocus: 'private home nursing, clinical wound care, and GP communications',
-    localSpecificText: 'Our Wembley home nursing services are tailored for seniors and post-surgical patients. We maintain regular contact with general practitioners in Wembley and the Western Suburbs, helping coordinate clinical handovers from Sir Charles Gairdner Hospital. Wembley is actively covered, with nursing assessments scheduled within 24–48 hours.',
+    localSpecificText: 'Wembley and Wembley Downs residents can discuss home nursing after a hospital stay or recurring clinical support when travelling to appointments is difficult.',
   },
   floreat: {
     id: 'floreat',
@@ -208,7 +208,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Clinical nursing and home care in Floreat and Perry Lakes. Post-hospital support, companion care, and mobility supervision by registered nurses.',
     surroundingSuburbs: 'Wembley, Jolimont, and Churchlands',
     localHealthcareFocus: 'post-hospital recovery support, companion care, and mobility supervision',
-    localSpecificText: 'Serving Floreat, City Beach, and Wembley Downs, our nurses actively cover Floreat and are ready to visit within 24–48 hours. We are familiar with the western suburbs and coordinate closely with Hollywood Private Hospital and Bethesda Hospital for post-hospital and chronic care support.',
+    localSpecificText: 'In Floreat or City Beach, ask about the proposed home visit, clinical assessment, and what discharge or medication instructions are needed.',
   },
   'mount-pleasant': {
     id: 'mount-pleasant',
@@ -218,7 +218,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Professional in-home registered nurse visits in Mount Pleasant and Brentwood. Medication management, wound dressings, and chronic condition monitoring.',
     surroundingSuburbs: 'Brentwood, Applecross, and Bateman',
     localHealthcareFocus: 'registered nurse home visits, medication administration, and chronic condition monitoring',
-    localSpecificText: 'In Mount Pleasant and Brentwood, our Registered Nurses deliver dedicated in-home clinical care. We coordinate closely with St John of God Murdoch and Fiona Stanley Hospital to ensure patients have medication management and wound dressing schedules in place immediately after discharge. We can visit within 24–48 hours.',
+    localSpecificText: 'Mount Pleasant or Brentwood residents can ask about post-hospital nursing, wound dressings and medication support with a quote agreed before care begins.',
   },
   leederville: {
     id: 'leederville',
@@ -228,7 +228,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Clinical nursing services, post-operative support, and medication checks in Leederville, West Leederville, and North Perth.',
     surroundingSuburbs: 'West Leederville, North Perth, and Wembley',
     localHealthcareFocus: 'clinical nursing services, post-operative assessments, and injection support',
-    localSpecificText: 'Covering Leederville, West Leederville, and North Perth, our nurses actively cover Leederville and are ready to visit within 24–48 hours. We coordinate with Sir Charles Gairdner Hospital and QEII Medical Centre for clients transitioning home after a hospital stay.',
+    localSpecificText: 'If you live in Leederville, West Leederville or North Perth, ask about nursing after a hospital stay and whether recurring visits can fit your preferred care schedule.',
   },
   'victoria-park': {
     id: 'victoria-park',
@@ -238,7 +238,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home nursing services across Victoria Park, Lathlain, and East Victoria Park. Private nursing, wound care, and medication management by registered nurses.',
     surroundingSuburbs: 'Lathlain, East Victoria Park, and Carlisle',
     localHealthcareFocus: 'private nursing, sterile dressings, and medication reconciliation',
-    localSpecificText: 'We service Victoria Park, East Victoria Park, and Carlisle with qualified Registered Nurses. Our team coordinates with Royal Perth Hospital to facilitate smooth transitions home, providing medication reconciliation and wound care reviews. We actively cover Victoria Park and are ready to visit within 24–48 hours.',
+    localSpecificText: 'For Victoria Park or East Victoria Park home visits, discuss wound care, medication reconciliation or support with the planned return home.',
   },
   joondalup: {
     id: 'joondalup',
@@ -248,7 +248,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Professional in-home nursing care across Joondalup, Edgewater, and Currambine. Post-hospital recovery and clinical nursing from the registered nurse team at Care N Cure.',
     surroundingSuburbs: 'Edgewater, Currambine, and Connolly',
     localHealthcareFocus: 'home nursing care, post-surgical transition, and professional clinical oversight',
-    localSpecificText: 'For our Joondalup and northern corridor clients, we coordinate closely with Joondalup Health Campus to manage safe discharges. Our Registered Nurses support you with sterile dressing changes, subcutaneous injections, and post-surgical recovery monitoring. We actively cover Joondalup and can arrange a visit within 24–48 hours.',
+    localSpecificText: 'For Joondalup and the northern corridor, ask about dressing changes, medication support or post-hospital home monitoring and confirm the visit time with our team.',
   },
   midland: {
     id: 'midland',
@@ -258,7 +258,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Registered nurse home visits in Midland, Middle Swan, and Guildford. Wound care, medication management, and post-hospital recovery support in the eastern corridor.',
     surroundingSuburbs: 'Middle Swan, Guildford, and Bellevue',
     localHealthcareFocus: 'wound dressings, medication administration, and discharge coordination in the eastern corridor',
-    localSpecificText: 'Our Midland nursing team coordinates directly with St John of God Midland Public & Private Hospital. We provide expert clinical care at home, focusing on wound management and medication safety to prevent readmissions. We cover Midland and the eastern suburbs, and can arrange an assessment within 24–48 hours.',
+    localSpecificText: 'Families in Midland and the eastern suburbs can discuss clinical needs, nursing instructions and the timing of visits after returning home from treatment.',
   },
   scarborough: {
     id: 'scarborough',
@@ -268,7 +268,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home registered nurse visits in Scarborough, Trigg, and Wembley Downs. Sterile wound care, post-surgical recovery, and dedicated clinical nursing.',
     surroundingSuburbs: 'Trigg, Doubleview, and Wembley Downs',
     localHealthcareFocus: 'post-operative wound care, mobility support, and medication checks',
-    localSpecificText: 'Our Registered Nurses support Scarborough and coastal residents returning home after surgery or hospital stay. We liaise with SCGH and local health centers to ensure continuous clinical care. We can schedule a nursing assessment in Scarborough within 24–48 hours.',
+    localSpecificText: 'Scarborough and coastal suburb residents can discuss wound care schedules and whether an assessment at home is suitable for the planned recovery.',
   },
   sorrento: {
     id: 'sorrento',
@@ -308,7 +308,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home registered nurse visits in Como, Manning, and Salter Point. Private nursing, medication administration, and post-hospital support.',
     surroundingSuburbs: 'Manning, Salter Point, and South Perth',
     localHealthcareFocus: 'medication management, companion care, and clinical health tracking',
-    localSpecificText: 'Our nursing team provides dedicated clinical home visits across Como and Manning. We accept referrals for clients discharged from facilities like Royal Perth Hospital or SJOG Murdoch to establish in-home nursing support within 24–48 hours.',
+    localSpecificText: 'For Como and Manning, ask about home nursing, clinical support after treatment or planned assistance for an ageing parent.',
   },
   bicton: {
     id: 'bicton',
@@ -328,7 +328,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Private nursing, Support at Home clinical care, and post-hospital recovery in East Fremantle, Bicton, and Palmyra with a dedicated RN.',
     surroundingSuburbs: 'Fremantle, Bicton, and Palmyra',
     localHealthcareFocus: 'post-hospital recovery, surgical wound care, catheter care, and GP coordination',
-    localSpecificText: 'East Fremantle and Bicton families value privacy, discretion, and seeing the exact same nurse rather than a rotation of agency casuals. Our AHPRA Registered Nurses coordinate directly with Kaleeya/Fremantle specialists, St John of God Murdoch, and Fiona Stanley Hospital to deliver post-operative wound care, staple removal, subcutaneous injections, and palliative or dementia home nursing across East Fremantle within 24–48 hours.',
+    localSpecificText: 'For East Fremantle or Bicton, discuss the preferred nursing schedule and whether recurring clinical home visits are suitable after assessment.',
   },
   'shenton-park': {
     id: 'shenton-park',
@@ -368,8 +368,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Care N Cure provides rapid in-home registered nurse visits, complex wound care, medication management, and aged care nursing across Harrisdale, Piara Waters, and Southern River.',
     surroundingSuburbs: 'Piara Waters, Southern River, and Canning Vale',
     localHealthcareFocus: 'dedicated nurse coordination, elderly home care, sterile wound management, and rapid intake assessments',
-    localSpecificText: 'Harrisdale is in our primary immediate service corridor. Our Registered Nurses provide immediate local availability with priority 24-hour intake response, upfront written quotes, and continuous, familiar clinical care for Harrisdale families, coordinating directly with Armadale Health Service and local GPs.',
-    fromBase: 'approx. 10 minutes',
+    localSpecificText: 'For Harrisdale and nearby suburbs, tell us the clinical and daily living support required so that nursing visits and other assistance can be arranged appropriately.',
+    fromBase: 'Perth metro home visits',
   },
   byford: {
     id: 'byford',
@@ -380,7 +380,7 @@ const suburbsMap: Record<string, SuburbData> = {
     surroundingSuburbs: 'Armadale, Cardup, and Darling Downs',
     localHealthcareFocus: 'in-home aged care nursing, post-hospital recovery, chronic condition monitoring, and medication management',
     localSpecificText: 'Byford is one of Perth\'s fastest-growing communities, and local families deserve high-quality clinical nursing without traveling to distant clinics. Care N Cure provides qualified Registered Nurse visits directly to Byford homes with transparent upfront quotes, coordinating closely with Armadale Health Service and local GPs.',
-    fromBase: 'approx. 20 minutes',
+    fromBase: 'Perth metro home visits',
   },
   'piara-waters': {
     id: 'piara-waters',
@@ -390,8 +390,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Professional in-home registered nurse visits across Piara Waters and Harrisdale. Clinical wound dressing, elderly care coordination, and post-discharge recovery.',
     surroundingSuburbs: 'Harrisdale, Southern River, and Cockburn Central',
     localHealthcareFocus: 'sterile wound care, medication reconciliation, elderly support, and vital sign monitoring',
-    localSpecificText: 'Minutes from our Gosnells headquarters, Piara Waters clients receive rapid clinical assessment and dedicated Registered Nurse coordination within 24 hours. Whether recovering from surgery at Fiona Stanley or needing ongoing elderly care at home, we deliver trusted 1-on-1 nursing starting from $80*.',
-    fromBase: 'approx. 5 minutes',
+    localSpecificText: 'For Piara Waters, ask about home wound care, medication management or nursing support for an older family member. Confirm the written quote, timing and clinical suitability in advance.',
+    fromBase: 'Perth metro home visits',
   },
   thornlie: {
     id: 'thornlie',
@@ -402,7 +402,7 @@ const suburbsMap: Record<string, SuburbData> = {
     surroundingSuburbs: 'Langford, Canning Vale, and Gosnells',
     localHealthcareFocus: 'community nursing care, elderly home care, post-surgical dressing changes, and chronic condition management',
     localSpecificText: 'Thornlie residents are just minutes from our primary South-East Perth nursing team. We work closely with local medical centres along Spencer Road and Thornlie Square, as well as Armadale Health Service. Whether your loved one needs sterile wound management, daily medication checks, or Home Care Package coordination, we provide registered nurse visits with transparent upfront quotes.',
-    fromBase: 'approx. 5–10 minutes',
+    fromBase: 'Perth metro home visits',
   },
   'southern-river': {
     id: 'southern-river',
@@ -413,7 +413,7 @@ const suburbsMap: Record<string, SuburbData> = {
     surroundingSuburbs: 'Harrisdale, Huntingdale, and Gosnells',
     localHealthcareFocus: 'aged care at home, medication safety, chronic condition monitoring, and family respite',
     localSpecificText: 'Southern River is minutes from our Gosnells headquarters, so our Registered Nurses are genuinely local — not driving in from across the city. Many Southern River families care for parents who have moved in with them or live nearby; we provide reliable nurse visits, medication oversight, and wound care so family carers get real support and peace of mind.',
-    fromBase: 'approx. 5–10 minutes',
+    fromBase: 'Perth metro home visits',
   },
   forrestdale: {
     id: 'forrestdale',
@@ -423,8 +423,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home aged care and registered nurse visits in Forrestdale, Hilbert, and Piara Waters. Wound dressings, medication management, and elderly health monitoring close to home.',
     surroundingSuburbs: 'Piara Waters, Harrisdale, and Hilbert',
     localHealthcareFocus: 'elderly home nursing, wound care, and medication reconciliation',
-    localSpecificText: 'Forrestdale is just minutes from our Gosnells headquarters. For semi-rural properties where larger providers struggle to roster consistent staff, Care N Cure provides the same dedicated Registered Nurse every visit, coordinating with Armadale Health Service and your local GP.',
-    fromBase: 'approx. 10–12 minutes',
+    localSpecificText: 'Forrestdale residents can ask about dedicated nurse coordination, clinical care needs and visit arrangements. With consent, we can liaise with your treating team.',
+    fromBase: 'Perth metro home visits',
   },
   willetton: {
     id: 'willetton',
@@ -435,7 +435,7 @@ const suburbsMap: Record<string, SuburbData> = {
     surroundingSuburbs: 'Riverton, Rossmoyne, and Bull Creek',
     localHealthcareFocus: 'aged care in-home support, medication management, and post-surgical recovery',
     localSpecificText: 'Willetton has one of Perth\'s most established older communities, with many long-time residents choosing to age in the family home. Our Registered Nurses support Willetton, Riverton, and Rossmoyne seniors with medication checks, wound care, and health monitoring, coordinating with Fiona Stanley Hospital and local GPs near Southlands.',
-    fromBase: 'approx. 15 minutes',
+    fromBase: 'Perth metro home visits',
   },
   kelmscott: {
     id: 'kelmscott',
@@ -445,8 +445,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Community nursing and aged care at home across Kelmscott, Camillo, Champion Lakes, and Roleystone. Registered nurse visits for wound care, medications, and post-hospital support.',
     surroundingSuburbs: 'Armadale, Camillo, Champion Lakes, and Roleystone',
     localHealthcareFocus: 'community nursing, post-hospital recovery, wound care, and elderly support',
-    localSpecificText: 'Armadale Kelmscott Memorial Hospital is the local hospital for most of our Kelmscott clients. We accept referrals from its discharge teams and local GPs, and provide registered nurse visits for wound care, injections, and medication safety, usually within 24–48 hours.',
-    fromBase: 'approx. 15 minutes',
+    localSpecificText: 'For Kelmscott or Camillo home visits, the nurse can review proposed wound care, prescribed injections and medication safety instructions with you.',
+    fromBase: 'Perth metro home visits',
   },
   'cockburn-central': {
     id: 'cockburn-central',
@@ -456,8 +456,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Aged care at home and registered nurse visits across Cockburn Central, Success, Atwell, Aubin Grove, and Jandakot. Wound care, medication support, and post-discharge nursing.',
     surroundingSuburbs: 'Success, Atwell, Aubin Grove, and Jandakot',
     localHealthcareFocus: 'post-discharge nursing, wound care, medication safety, and aged care support',
-    localSpecificText: 'Cockburn Central sits minutes from Fiona Stanley Hospital, Perth\'s largest southern hospital. Many of our Cockburn, Success, and Atwell clients come to us straight after discharge — we review the discharge summary, check medications against the hospital list, and set up wound care at home within 24–48 hours.',
-    fromBase: 'approx. 10–15 minutes',
+    localSpecificText: 'For Cockburn Central, Success or Atwell, let us know the expected discharge date and any written nursing instructions to discuss arrangements for coming home.',
+    fromBase: 'Perth metro home visits',
   },
   'bull-creek': {
     id: 'bull-creek',
@@ -468,7 +468,7 @@ const suburbsMap: Record<string, SuburbData> = {
     surroundingSuburbs: 'Leeming, Bateman, and Murdoch',
     localHealthcareFocus: 'aged care at home, chronic disease monitoring, and post-surgical wound care',
     localSpecificText: 'Bull Creek and Leeming families are close to both Fiona Stanley Hospital and St John of God Murdoch. Our Registered Nurses coordinate closely with both hospitals and local GPs so ageing parents can recover and stay well at home.',
-    fromBase: 'approx. 15–20 minutes',
+    fromBase: 'Perth metro home visits',
   },
   melville: {
     id: 'melville',
@@ -498,7 +498,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Community nursing care, AHPRA Registered Nurse home visits, and Support at Home care in Joondanna, Tuart Hill, Yokine, and Osborne Park across Greater Perth.',
     surroundingSuburbs: 'Tuart Hill, Yokine, Osborne Park, and Coolbinia',
     localHealthcareFocus: 'community nursing care Joondanna, wound dressings, catheter care, medication safety, and post-hospital recovery',
-    localSpecificText: 'Joondanna, Tuart Hill, Yokine, and Coolbinia have a large community of long-term residents and seniors wanting to stay independent at home rather than enter residential care. Care N Cure provides consistent 1-on-1 community nursing care in Joondanna — dispatching one dedicated AHPRA Registered Nurse within 24–48 hours for sterile wound care, subcutaneous injections, catheter changes, dementia support, and Support at Home clinical visits across Greater Perth.',
+    localSpecificText: 'In Joondanna, Tuart Hill or Yokine, families can enquire about a planned registered nurse visit for an older person who wishes to remain at home.',
   },
   // ── Albany Highway corridor — immediate neighbours of the Gosnells HQ ──
   maddington: {
@@ -510,7 +510,7 @@ const suburbsMap: Record<string, SuburbData> = {
     surroundingSuburbs: 'Orange Grove, Martin, Kenwick, and Gosnells',
     localHealthcareFocus: 'aged care at home, sterile wound dressings, medication checks, and post-hospital recovery',
     localSpecificText: 'Maddington sits directly along Albany Highway from our Gosnells headquarters, so our Registered Nurses are genuinely local. Many Maddington families support an older parent at home — we provide reliable nurse visits for wound care, medication oversight, diabetes and blood pressure monitoring, and recovery after a hospital stay, with upfront written quotes and the same dedicated nurse each visit.',
-    fromBase: 'approx. 5 minutes',
+    fromBase: 'Perth metro home visits',
   },
   kenwick: {
     id: 'kenwick',
@@ -520,8 +520,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Registered nurse home visits, community nursing, and aged care at home across Kenwick, Wattle Grove, and Maddington. Wound care, injections, and medication support.',
     surroundingSuburbs: 'Wattle Grove, Maddington, and Beckenham',
     localHealthcareFocus: 'community nursing care, injections, wound care, and chronic condition monitoring',
-    localSpecificText: 'Kenwick is a short drive from our Gosnells headquarters via Albany Highway. Our Registered Nurses visit Kenwick and Wattle Grove homes for sterile wound dressings, subcutaneous and insulin injections, catheter care, and medication reviews — privately, through Support at Home via your provider, or for plan- or self-managed NDIS participants — with no GP referral needed to start.',
-    fromBase: 'approx. 8–10 minutes',
+    localSpecificText: 'Kenwick is a short drive from our Gosnells headquarters via Albany Highway. Our Registered Nurses visit Kenwick and Wattle Grove homes for sterile wound dressings, subcutaneous and insulin injections, catheter care, and medication reviews — privately, through Support at Home via your provider, or for plan- or self-managed NDIS participants — with private enquiries welcome to start.',
+    fromBase: 'Perth metro home visits',
   },
   huntingdale: {
     id: 'huntingdale',
@@ -531,8 +531,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Aged care at home and registered nurse visits in Huntingdale, Southern River, and Gosnells. Medication checks, wound care, and post-hospital nursing close to home.',
     surroundingSuburbs: 'Southern River, Gosnells, and Thornlie',
     localHealthcareFocus: 'aged care at home, medication safety, post-surgical wound care, and family respite',
-    localSpecificText: 'Huntingdale borders Gosnells, placing it inside our immediate care corridor. Families in Huntingdale receive priority intake, flexible visit times, and the same dedicated Registered Nurse every visit — whether a parent needs weekly medication checks, wound dressings after surgery, or extra clinical support while waiting for a Support at Home budget.',
-    fromBase: 'approx. 5–8 minutes',
+    localSpecificText: 'Families in Huntingdale and Southern River can ask about medication checks, wound dressings after surgery or planned home nursing while waiting for funded care. Confirm clinical suitability, fees and visit availability first.',
+    fromBase: 'Perth metro home visits',
   },
   beckenham: {
     id: 'beckenham',
@@ -542,8 +542,8 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'In-home nursing care and aged care at home across Beckenham, Cannington, and Kenwick. Registered nurse visits for wound care, medication management, and hospital discharge support.',
     surroundingSuburbs: 'Cannington, Kenwick, and Langford',
     localHealthcareFocus: 'hospital discharge nursing, wound care, medication management, and elderly health monitoring',
-    localSpecificText: 'Beckenham and Cannington are on the Albany Highway corridor between our Gosnells headquarters and the city. Our Registered Nurses support older residents returning home from Bentley, Fiona Stanley, and Royal Perth hospitals with medication reconciliation against the discharge summary, wound checks, and early warning-sign monitoring — so recovery stays at home rather than back in hospital.',
-    fromBase: 'approx. 10–12 minutes',
+    localSpecificText: 'Beckenham and Cannington are on the Albany Highway corridor between our Gosnells headquarters and the city. Our Registered Nurses support older residents returning home from Bentley, Fiona Stanley, and Royal Perth hospitals with medication reconciliation against the discharge summary, wound checks, and early warning-sign monitoring — according to the agreed treatment plan.',
+    fromBase: 'Perth metro home visits',
   },
   langford: {
     id: 'langford',
@@ -554,7 +554,7 @@ const suburbsMap: Record<string, SuburbData> = {
     surroundingSuburbs: 'Thornlie, Beckenham, and Kenwick',
     localHealthcareFocus: 'elderly home nursing, medication reconciliation, wound care, and chronic disease support',
     localSpecificText: 'Langford is close to our Gosnells headquarters, between Thornlie and Beckenham. Many Langford residents have lived in the area for decades and want to stay in the family home — our Registered Nurses make that safer with regular health checks, medication management, wound care, and clear updates to family members and the treating GP.',
-    fromBase: 'approx. 10 minutes',
+    fromBase: 'Perth metro home visits',
   },
   // ── Regional Western Australia Key Hubs ──
   bunbury: {
@@ -1168,8 +1168,8 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                   <div className="flex gap-3 items-start">
                     <CheckCircle2 className="w-5 h-5 text-teal-text flex-shrink-0 mt-1" />
                     <div>
-                      <h4 className="text-navy font-bold text-sm">Same Nurse, Every Visit</h4>
-                      <p className="text-body text-xs mt-1">Building deep, consistent clinical relationships with zero roster surprises.</p>
+                      <h4 className="text-navy font-bold text-sm">Dedicated Nurse Coordination</h4>
+                      <p className="text-body text-xs mt-1">We aim for continuity and discuss staffing and cover in your care plan.</p>
                     </div>
                   </div>
 
@@ -1199,11 +1199,11 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                   Seamless hospital discharge
                 </h3>
                 <p className="text-body text-xs leading-relaxed">
-                  If your loved one is returning to <strong>{data.name}</strong> from <strong>{data.nearestHospital}</strong>, early professional planning is critical. We coordinate directly with local ward teams and discharge coordinators, performing immediate medication checks and setting up dressing routines to prevent costly readmissions.
+                  If your loved one is returning to <strong>{data.name}</strong> from <strong>{data.nearestHospital}</strong>, ask about home nursing before the proposed discharge date. With consent, we can review your treating clinician instructions and discuss suitable wound care, medication support and monitoring.
                 </p>
                 <div className="flex items-center gap-2 text-xs font-semibold" style={{ color: 'var(--teal-text)' }}>
                   <ShieldCheck className="w-4 h-4" />
-                  Supporting Sir Charles Gairdner, Fiona Stanley, Royal Perth, and SJOG clients.
+                  Hospital names are local reference points, not formal affiliations.
                 </div>
               </div>
 

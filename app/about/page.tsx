@@ -17,7 +17,7 @@ const values = [
   { id: 'value-dignity', icon: Heart, title: 'Patient dignity', description: 'We enter every home as guests. We treat every client with the same respect we would want for our own parents.', colour: '#FDE8EF', iconColour: '#C0392B' },
   { id: 'value-clinical', icon: ClipboardCheck, title: 'Clinical accuracy', description: 'Nursing decisions are made on clinical evidence. We do not cut corners on assessments, documentation, or escalation.', colour: '#E8F4FD', iconColour: '#2980B9' },
   { id: 'value-family', icon: Users, title: 'Family communication', description: 'The whole family deserves to know what is happening. We communicate clearly, without jargon, after every visit.', colour: '#EAF6F0', iconColour: '#27AE60' },
-  { id: 'value-continuity', icon: Shield, title: 'Continuity of care', description: 'The same nurse, building a real relationship. Not a rotating roster. Not a stranger at the door each visit.', colour: '#F5EEF8', iconColour: '#8E44AD' },
+  { id: 'value-continuity', icon: Shield, title: 'Continuity of care', description: 'A dedicated nurse coordinator who gets to know your needs, with familiar backup cover when needed.', colour: '#F5EEF8', iconColour: '#8E44AD' },
 ]
 
 const founders = [

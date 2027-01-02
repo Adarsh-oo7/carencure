@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     absolute: 'Home Nursing Perth | In-Home Aged Care | CARE N CURE',
   },
   description:
-    'Arrange registered nurse home visits in Perth for aged care, wound dressings and hospital recovery. Based in Gosnells. Call 1300 919 663; enquiries 24/7.',
+    'Registered nurse home visits across Greater Perth for aged care, wound dressings and hospital recovery. Call 1300 919 663 for 24/7 phone and nursing support.',
   keywords: [
     'home care services wa',
     'home care providers perth',
@@ -79,7 +79,7 @@ const homeFaqs = [
     id: 'faq-aged-care-agency',
     question: 'Are you an aged care agency in Perth?',
     answer:
-      'Care N Cure is a registered nurse-led in-home aged care practice headquartered at 2232B Albany Hwy, Gosnells, Perth. Unlike traditional aged care agencies that dispatch rotating support workers, every Care N Cure client is assigned a dedicated Registered Nurse Coordinator, with a small, familiar back-up team for planned leave. We are AHPRA-registered and provide clinical nursing — not just personal care or domestic support.',
+      'Care N Cure is a registered nurse-led in-home aged care practice headquartered at 2232B Albany Hwy, Gosnells, Perth. We assign a dedicated registered nurse coordinator and discuss familiar backup cover for leave or roster changes. Our university-trained registered nurses are registered with Ahpra and provide clinical nursing — not just personal care or domestic support.',
   },
   {
     id: 'faq-what-private-nurse',
@@ -97,7 +97,7 @@ const homeFaqs = [
     id: 'faq-how-quickly',
     question: 'How quickly can a nurse visit?',
     answer:
-      'Call 1300 919 663 to discuss the care needed, suburb and visit availability. For planned discharge, contact us in advance with your proposed discharge date. For a medical emergency, call 000.',
+      'We aim to arrange an initial assessment within 24–48 hours, subject to clinical suitability and availability. Same-day assessments may be available. The initial clinical assessment is free; subsequent care and any visit or travel fees are confirmed in writing before booking. Call 1300 919 663 to discuss your suburb and care needs. For a medical emergency, call 000.',
   },
   {
     id: 'faq-suburb',
@@ -109,13 +109,13 @@ const homeFaqs = [
     id: 'faq-cost',
     question: 'What does it cost?',
     answer:
-      'Registered Nursing visits start from $80* depending on visit duration, clinical complexity, timing, and suburb. We provide clear, itemised pricing during your initial assessment with zero hidden administrative fees. Services can be privately funded or supported through Home Care Packages and NDIS plans.',
+      'Registered Nursing visits start from $80* depending on visit duration, clinical complexity, timing, and suburb. Eligible scheduled weekday visits start at $80; the written quote confirms clinical care, timing, duration and travel. No hidden administration or exit fees, and no lock-in contract. For funded care, ask your registered aged-care provider or plan manager about eligibility and arrangements before booking.',
   },
   {
     id: 'faq-aged-care',
     question: 'Is this different from residential aged care?',
     answer:
-      'Yes. Care N Cure provides in-home nursing care, not residential aged care. You remain in the comfort of your own home — our nurses come to you. We provide clinical nursing care by registered nurses, which differs from general personal care or domestic support.',
+      'Yes. Care N Cure does not operate a residential aged-care facility. We arrange nursing visits to your own home or to a residential aged-care facility with the resident and facility by agreement. We provide clinical nursing care by registered nurses, which differs from general personal care or domestic support.',
   },
 ]
 
@@ -134,21 +134,21 @@ export default function HomePage() {
         subheadline={
           <div className="space-y-1.5 sm:space-y-2">
             <p className="text-teal-accent text-sm sm:text-lg font-bold tracking-tight">
-              One Dedicated Nurse Coordinator. Home visits by arrangement.
+              One Dedicated Nurse Coordinator. Free initial clinical assessment.
             </p>
             <p className="text-white/90 text-xs sm:text-base leading-relaxed">
-              Nurse-led aged care, wound dressings, medication support and recovery after hospital. Based in Gosnells, we visit across Perth. Phone enquiries and nursing support are available 24/7; this is not an emergency service.
+              Nurse-led home care services, aged care, wound dressings, medication support and recovery after hospital. We arrange home visits throughout Greater Perth and surrounding WA. Our Gosnells base is not a walk-in clinic. Phone and nursing support are available 24/7; this is not an emergency service. The free assessment is subject to availability; subsequent care is quoted in writing.
             </p>
           </div>
         }
         ctaPrimary={{ text: 'Call Nurse Desk: 1300 919 663', href: 'tel:1300919663', isPhone: true }}
-        ctaSecondary={{ text: 'Request a Nursing Assessment', href: '/contact' }}
+        ctaSecondary={{ text: 'Request Free Initial Assessment', href: '/contact' }}
         locationAddress={{
           street: '2232B Albany Hwy',
           locality: 'Gosnells',
           region: 'WA',
           postalCode: '6110',
-          areaNote: 'Greater Perth & WA',
+          areaNote: 'Practice base · no walk-ins · Greater Perth home visits',
           href: '/locations/gosnells',
         }}
         abn="87 152 479 362"
@@ -235,7 +235,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
             {[
               { title: 'Support at Home Nursing Perth', desc: 'Ask your registered provider about approved clinical nursing at home.', href: '/support-at-home' },
-              { title: 'Plan & Partner-Managed Support at Home', desc: 'Keep your existing registered provider & add dedicated Care N Cure nursing', href: '/support-at-home/plan-managed' },
+              { title: 'Plan & Partner-Managed Support at Home', desc: 'Ask your registered provider about approved Care N Cure nursing arrangements', href: '/support-at-home/plan-managed' },
               { title: 'Plan-Managed & Self-Managed NDIS', desc: 'Check whether your NDIS plan can cover the requested clinical support', href: '/ndis-nursing/plan-managed' },
               { title: 'Wound Care at Home Perth', desc: 'Discuss wound dressings, ulcer care and stitch removal at home', href: '/wound-care' },
               { title: 'Medication Management at Home', desc: 'Safe Webster-pak oversight, injections & chronic condition monitoring', href: '/medication-management' },
@@ -257,7 +257,7 @@ export default function HomePage() {
 
           <div className="max-w-5xl mx-auto pt-2 text-center">
             <p className="text-xs font-bold uppercase tracking-wider text-muted-brand mb-3">
-              Priority South-East Perth &amp; Gosnells Hub Suburbs
+              Home Nursing Across Greater Perth
             </p>
             <div className="flex flex-wrap justify-center gap-2">
               {[
@@ -271,7 +271,7 @@ export default function HomePage() {
                 { label: 'Aged Care Fremantle WA', href: '/locations/fremantle' },
                 { label: 'Aged Care at Home Melville', href: '/locations/melville' },
                 { label: 'North of the River Perth', href: '/home-care-north-of-the-river' },
-                { label: 'All 52+ Perth Suburbs', href: '/locations' },
+                { label: 'Explore Perth Service Areas', href: '/locations' },
               ].map((loc) => (
                 <Link
                   key={loc.href}
@@ -300,7 +300,7 @@ export default function HomePage() {
                 Request an Assessment With a Perth Registered Nurse
               </h2>
               <p className="text-body text-sm sm:text-base leading-relaxed">
-                Leave your details or call <a href="tel:1300919663" className="text-navy font-bold underline">1300 919 663</a> to speak directly with an AHPRA Registered Nurse Coordinator — no call centres, no GP referral required, and no lock-in contracts.
+                Leave your details or call <a href="tel:1300919663" className="text-navy font-bold underline">1300 919 663</a> to speak directly with an AHPRA Registered Nurse Coordinator — no GP referral needed for private enquiries, with clinician instructions required for applicable procedures. No lock-in contracts.
               </p>
               <ul className="space-y-3 text-sm text-navy font-medium pt-1">
                 <li className="flex items-start gap-2.5">
@@ -358,7 +358,7 @@ export default function HomePage() {
       <CTASection
         title="Ready to discuss in-home nursing for your family?"
         description="Call 1300 919 663 to speak directly with our nursing intake team. Ask about an in-home clinical assessment and the next available appointment in your suburb."
-        secondaryLink={{ text: 'Book a free nurse consultation', href: '/contact' }}
+        secondaryLink={{ text: 'Request a free initial assessment', href: '/contact' }}
       />
     </>
   )

@@ -581,7 +581,7 @@ export function HowToSchema() {
         '@type': 'HowToStep',
         position: 4,
         name: 'Start In-Home Nursing Visits',
-        text: 'Your dedicated Registered Nurse commences regular home visits within 24 to 48 hours.',
+        text: 'Your registered nurse commences planned home visits according to your agreed care schedule.',
         url: `${SITE_URL}/private-nursing`,
       },
     ],

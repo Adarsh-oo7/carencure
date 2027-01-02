@@ -111,7 +111,7 @@ export default function PersonalCare() {
               {/* Intent match CTA */}
               <div className="bg-teal-subtle/40 p-5 rounded-xl border border-teal-border">
                 <p className="text-navy font-semibold text-sm leading-relaxed">
-                  <strong>Need personal care at home in Perth?</strong> Call <a href="tel:1300919663" className="text-teal-text font-bold hover:underline">1300 919 663</a>. We arrange in-home personal care services within 24–48 hours. NDIS, Home Care Package & private clients welcome.
+                  <strong>Need personal care at home in Perth?</strong> Call <a href="tel:1300919663" className="text-teal-text font-bold hover:underline">1300 919 663</a>. We arrange in-home personal care services subject to appointment availability. NDIS, Home Care Package & private clients welcome.
                 </p>
               </div>
 
@@ -160,7 +160,7 @@ export default function PersonalCare() {
                   {[
                     { title: 'NDIS', desc: 'Core Supports – Daily Activities for eligible NDIS participants.' },
                     { title: 'Home Care Packages', desc: 'Personal care under HCP Levels 1–4 and the Support at Home program.' },
-                    { title: 'Private Self-Funded', desc: 'No waiting lists — immediate access to nurse-supervised personal care.' },
+                    { title: 'Private Self-Funded', desc: 'Nurse-supervised personal care subject to availability.' },
                   ].map((f, i) => (
                     <div key={i} className="p-4 bg-surface rounded-xl border border-border space-y-1">
                       <h3 className="font-bold text-navy text-sm">{f.title}</h3>
@@ -226,7 +226,7 @@ export default function PersonalCare() {
 
       <CTASection
         title="Arrange Personal Care at Home in Perth"
-        description="Professional in-home personal care under Registered Nurse supervision. NDIS, Home Care Package & private clients. Call 1300 919 663 for a 24–48h intake."
+        description="Professional in-home personal care under Registered Nurse supervision. NDIS, Home Care Package & private clients. Call 1300 919 663 for a intake by arrangement."
         secondaryLink={{ text: 'Enquire About Personal Care', href: '/contact' }}
       />
     </>

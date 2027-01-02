@@ -93,7 +93,7 @@ export default async function Image() {
 
             {/* Trust badges row */}
             <div style={{ display: 'flex', gap: 24, flexWrap: 'wrap' }}>
-              {['✓ Fully Registered Nurses', '✓ Same Nurse Every Visit', '✓ Perth Metro'].map(
+              {['✓ Fully Registered Nurses', '✓ Dedicated Nurse Coordination', '✓ Perth Metro'].map(
                 (badge) => (
                   <div
                     key={badge}

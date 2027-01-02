@@ -4,8 +4,8 @@ import { Star, HeartHandshake, ShieldCheck, Handshake, Heart, Clock } from 'luci
 const trustItems = [
   {
     icon: Star,
-    label: 'Google Business Profile',
-    sub: 'Gosnells location and contact details',
+    label: '5.0 / 5 Google Rating',
+    sub: '22 reviews · 2 Jan 2027',
     id: 'trust-rating',
     iconColor: '#CA8A04',
     href: 'https://share.google/TWCuyt9lv2XjOgTxH',
@@ -13,7 +13,7 @@ const trustItems = [
   {
     icon: Heart,
     label: 'Dedicated Nurse Coordinator',
-    sub: 'The same nurse who knows your parent',
+    sub: 'Dedicated RN · familiar backup cover',
     id: 'trust-dedicated',
     iconColor: '#0D9488',
   },
@@ -28,21 +28,21 @@ const trustItems = [
   {
     icon: Clock,
     label: 'Phone Enquiries 24/7',
-    sub: 'Ask about the next available assessment',
+    sub: 'Free initial clinical assessment',
     id: 'trust-intake',
     iconColor: '#0D9488',
   },
   {
     icon: ShieldCheck,
     label: 'Greater Perth & WA Coverage',
-    sub: 'Home visits North to South Perth & beyond',
+    sub: 'Home visits by arrangement',
     id: 'trust-travel',
     iconColor: '#0D9488',
   },
   {
     icon: HeartHandshake,
     label: 'RN Visits Starting $80*',
-    sub: 'Written quote upfront · No lock-in contracts',
+    sub: 'Written quote · no hidden admin fees',
     id: 'trust-pricing',
     iconColor: '#0D9488',
   },

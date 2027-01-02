@@ -9,7 +9,7 @@ import { Heart, ShieldCheck, HeartPulse, CheckCircle2, Phone, Stethoscope, Clock
 
 const PAGE_TITLE = 'Palliative Care at Home Perth | Private End-of-Life Nursing | Care N Cure'
 const PAGE_DESC =
-  'Compassionate palliative & end-of-life nursing care at home in Perth. AHPRA Registered Nurses for pain & symptom monitoring, syringe driver checks, family respite & Support at Home. Start in 24–48h. Call 1300 919 663.'
+  'Compassionate palliative & end-of-life nursing care at home in Perth. AHPRA Registered Nurses for pain & symptom monitoring, syringe driver checks, family respite & Support at Home. Visits by arrangement. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -99,7 +99,7 @@ export default function PalliativeCarePerthPage() {
                 <div className="section-divider" />
                 <div className="bg-teal-subtle/40 p-6 rounded-2xl border border-teal-border mt-4">
                   <p className="text-navy font-semibold text-base leading-relaxed">
-                    When someone you love wishes to remain in their own bed surrounded by family, steady clinical nursing makes all the difference. Care N Cure assigns <strong>One Dedicated AHPRA Registered Nurse Coordinator</strong> who visits within 24–48 hours across Perth and coordinates directly with your GP and palliative specialist.
+                    When someone you love wishes to remain in their own bed surrounded by family, steady clinical nursing makes all the difference. Care N Cure assigns <strong>One Dedicated AHPRA Registered Nurse Coordinator</strong> who visits subject to appointment availability across Perth and coordinates directly with your GP and palliative specialist.
                   </p>
                 </div>
                 <p className="text-xs text-amber-900 bg-amber-50 p-3 rounded-lg border border-amber-200/80 leading-relaxed mt-4">
@@ -140,7 +140,7 @@ export default function PalliativeCarePerthPage() {
                   <div className="card-base p-5 flex gap-4">
                     <Clock className="w-7 h-7 text-teal-accent shrink-0" />
                     <div>
-                      <h4 className="text-navy font-bold text-sm mb-1">24–48h Priority Intake</h4>
+                      <h4 className="text-navy font-bold text-sm mb-1">Appointment Scheduling</h4>
                       <p className="text-body text-xs leading-relaxed">
                         Speak directly with a Registered Nurse coordinator on <a href="tel:1300919663" className="text-teal-text font-semibold hover:underline">1300 919 663</a> for Greater Perth &amp; WA coverage.
                       </p>
@@ -198,7 +198,7 @@ export default function PalliativeCarePerthPage() {
 
       <CTASection
         title="Compassionate clinical nursing in your family home"
-        description="Call 1300 919 663 to speak directly with a caring Registered Nurse coordinator — priority assessments within 24–48 hours across Perth."
+        description="Call 1300 919 663 to speak directly with a caring Registered Nurse coordinator — assessments by arrangement across Perth."
         secondaryLink={{ text: 'View Pricing & Funding', href: '/pricing', isPhone: false }}
       />
     </>

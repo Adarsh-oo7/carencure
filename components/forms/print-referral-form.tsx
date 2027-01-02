@@ -579,7 +579,7 @@ export function PrintReferralForm() {
                 to confirm the secure referral method and consent requirements.
               </p>
               <p className="text-[10px] text-slate-500 mt-1">
-                Clinical intake is acknowledged within 24 hours. Emergency: Call 000.
+                Clinical intake is reviewed by the nursing team. Emergency: Call 000.
               </p>
             </div>
           </div>

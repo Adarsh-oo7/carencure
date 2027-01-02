@@ -20,10 +20,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Community Nursing & Home RNs Perth | Care N Cure',
+    absolute: 'Community Nursing Perth | Registered Nurses at Home | Care N Cure',
   },
   description:
-    'Community nursing & clinical nursing at home in Perth by AHPRA Registered Nurses. Wound care, medication support, catheter care & chronic monitoring (RN visits starting $80* private or check funded eligibility). Call 1300 919 663.',
+    'Community nursing across Greater Perth: registered nurse home visits for wound care, medication support, catheter care and monitoring. Call 1300 919 663.',
   keywords: [
     'clinical nursing at home perth',
     'community nursing perth',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Community Nursing at Home in Perth | Care N Cure',
     description:
-      'Clinical and community nursing at home in Perth: wound care, medication support, chronic monitoring & post-hospital recovery. Ask about 24–48h availability.',
+      'Clinical and community nursing at home in Perth: wound care, medication support, chronic monitoring & post-hospital recovery. Ask about appointment availability.',
     url: 'https://carencure.com.au/community-nursing',
   },
 }
@@ -293,8 +293,8 @@ export default function CommunityNursingPage() {
 
       <CTASection
         title="Need community nursing support at home?"
-        description="Speak with our registered nursing intake team today. We coordinate in-home clinical assessments within 24–48 hours across metropolitan Perth."
-        secondaryLink={{ text: 'Book a free nurse consultation', href: '/contact' }}
+        description="Speak with our registered nursing intake team today. We coordinate in-home clinical assessments subject to appointment availability across metropolitan Perth."
+        secondaryLink={{ text: 'Request a free initial assessment', href: '/contact' }}
       />
     </>
   )

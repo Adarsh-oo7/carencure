@@ -36,13 +36,13 @@ export const metadata: Metadata = {
 
 const northSuburbs = [
   { name: 'Joondalup & Edgewater (6027)', href: '/locations/joondalup', note: 'Near Joondalup Health Campus' },
-  { name: 'Joondanna & Tuart Hill (6060)', href: '/locations/joondanna', note: 'Inner-North Hub · 24–48h Start' },
+  { name: 'Joondanna & Tuart Hill (6060)', href: '/locations/joondanna', note: 'Inner-North Hub · Visits by Arrangement' },
   { name: 'Scarborough & Trigg (6019)', href: '/locations/scarborough', note: 'Coastal North Metro' },
   { name: 'Duncraig & Carine (6023)', href: '/locations/duncraig', note: 'Senior Support & Wound Care' },
   { name: 'Karrinyup & Innaloo (6018)', href: '/locations/karrinyup', note: 'Post-Hospital & Aged Care' },
   { name: 'Sorrento & Hillarys (6020)', href: '/locations/sorrento', note: 'Private & Support at Home RNs' },
   { name: 'Inglewood & Maylands (6052)', href: '/locations/inglewood', note: 'Beaufort St Medical Corridor' },
-  { name: 'Mount Lawley & Highgate (6050)', href: '/locations/mount-lawley', note: 'Inner North · 24–48h Start' },
+  { name: 'Mount Lawley & Highgate (6050)', href: '/locations/mount-lawley', note: 'Inner North · Visits by Arrangement' },
   { name: 'Leederville (6007) & North Perth (6006)', href: '/locations/leederville', note: 'Clinical Nursing Visits' },
   { name: 'Wembley & Floreat (6014)', href: '/locations/floreat', note: 'SCGH & Hollywood Recovery' },
 ]
@@ -88,7 +88,7 @@ export default function HomeCareNorthOfTheRiverPage() {
 
       <PageHeader
         title="Home Care & In-Home Nursing North of the River Perth"
-        subtitle="Dedicated AHPRA Registered Nurses visiting Joondalup, Joondanna, Scarborough, Duncraig, Karrinyup, Inglewood & Mount Lawley — Registered Nursing visits starting $80* with 24–48h intake."
+        subtitle="Dedicated AHPRA Registered Nurses visiting Joondalup, Joondanna, Scarborough, Duncraig, Karrinyup, Inglewood & Mount Lawley — Registered Nursing visits starting $80* with intake by arrangement."
         breadcrumbItems={[
           { name: 'Locations', href: '/locations' },
           { name: 'North of the River Perth', href: '/home-care-north-of-the-river' },
@@ -108,7 +108,7 @@ export default function HomeCareNorthOfTheRiverPage() {
                 <div className="section-divider" />
                 <div className="bg-teal-subtle/40 p-6 rounded-2xl border border-teal-border mt-4 space-y-3">
                   <p className="text-navy font-semibold text-base leading-relaxed">
-                    Families looking for <strong>home care north of the river</strong> often face multi-week waitlists or rotating casual agency staff across northern corridors. Care N Cure assigns <strong>One Dedicated AHPRA Registered Nurse Coordinator</strong> who visits your home reliably within <strong>24–48 hours</strong> across northern Perth and surrounding suburbs, with written quotes confirmed upfront.
+                    Families looking for <strong>home care north of the river</strong> can discuss nursing needs and a planned visit schedule. Care N Cure assigns <strong>one dedicated registered nurse coordinator</strong>, with familiar backup cover as needed, and confirms visit terms in writing.
                   </p>
                   <div className="flex flex-wrap gap-2 pt-1">
                     <a
@@ -157,7 +157,7 @@ export default function HomeCareNorthOfTheRiverPage() {
                     <Stethoscope className="w-6 h-6 text-teal-accent shrink-0" />
                     <div>
                       <h4 className="text-navy font-bold text-sm">Post-Hospital Discharge Nursing</h4>
-                      <p className="text-body text-xs mt-1">Fast 24–48h home transitions from Joondalup Health Campus, Osborne Park Hospital &amp; SCGH for <Link href="/wound-care" className="text-teal-text font-semibold hover:underline">sterile wound dressings</Link> and staple removal.</p>
+                      <p className="text-body text-xs mt-1">Planned home transitions from Joondalup Health Campus, Osborne Park Hospital &amp; SCGH for <Link href="/wound-care" className="text-teal-text font-semibold hover:underline">sterile wound dressings</Link> and staple removal.</p>
                     </div>
                   </div>
                   <div className="card-base p-5 flex gap-3.5">
@@ -178,7 +178,7 @@ export default function HomeCareNorthOfTheRiverPage() {
                     <Clock className="w-6 h-6 text-teal-accent shrink-0" />
                     <div>
                       <h4 className="text-navy font-bold text-sm">Transparent Private Rates</h4>
-                      <p className="text-body text-xs mt-1">Weekday clinical Registered Nursing visits <Link href="/pricing" className="text-teal-text font-semibold hover:underline">starting $80*</Link> with zero lock-in contracts and transparent quotes upfront.</p>
+                      <p className="text-body text-xs mt-1">Weekday clinical Registered Nursing visits <Link href="/pricing" className="text-teal-text font-semibold hover:underline">starting $80*</Link> with flexible visit arrangements and transparent quotes upfront.</p>
                     </div>
                   </div>
                 </div>
@@ -213,7 +213,7 @@ export default function HomeCareNorthOfTheRiverPage() {
 
       <CTASection
         title="Ready for reliable home care north of the river?"
-        description="Call 1300 919 663 to arrange a free clinical intake assessment across Joondalup, Joondanna, Scarborough, Duncraig & Inner North Perth within 24–48 hours."
+        description="Call 1300 919 663 to arrange a free initial clinical assessment across Joondalup, Joondanna, Scarborough, Duncraig & Inner North Perth subject to appointment availability."
       />
     </>
   )

@@ -51,7 +51,7 @@ const faqs = [
   {
     question: 'How quickly can a home physio visit be arranged?',
     answer:
-      'We aim to arrange your first physiotherapy home visit within 48–72 hours of your enquiry. For urgent post-hospital discharge situations, call 1300 919 663 and we will prioritise your intake.',
+      'We aim to arrange your first physiotherapy home visit after your enquiry, subject to availability. For urgent post-hospital discharge situations, call 1300 919 663 and we will prioritise your intake.',
   },
 ]
 
@@ -100,7 +100,7 @@ export default function Physiotherapy() {
               {/* Direct CTA */}
               <div className="bg-teal-subtle/40 p-5 rounded-xl border border-teal-border">
                 <p className="text-navy font-semibold text-sm leading-relaxed">
-                  <strong>Need a physiotherapist at home in Perth?</strong> Call <a href="tel:1300919663" className="text-teal-text font-bold hover:underline">1300 919 663</a> to arrange a home physio visit within 48–72 hours. NDIS, Home Care Package & private clients welcome.
+                  <strong>Need a physiotherapist at home in Perth?</strong> Call <a href="tel:1300919663" className="text-teal-text font-bold hover:underline">1300 919 663</a> to arrange a home physio visit subject to appointment availability. NDIS, Home Care Package & private clients welcome.
                 </p>
               </div>
 
@@ -220,7 +220,7 @@ export default function Physiotherapy() {
 
       <CTASection
         title="Book a Home Physiotherapist in Perth Today"
-        description="Our mobile physiotherapists cover the entire Perth metro area. NDIS, Home Care Package and private clients welcome. Call 1300 919 663 to arrange your first visit within 48–72 hours."
+        description="Our mobile physiotherapists cover the entire Perth metro area. NDIS, Home Care Package and private clients welcome. Call 1300 919 663 to arrange your first visit subject to appointment availability."
         secondaryLink={{ text: 'Enquire Online', href: '/contact' }}
       />
     </>

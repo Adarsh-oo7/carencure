@@ -33,7 +33,7 @@ export function CtaUncertaintyReducer() {
           <div>
             <p className="text-navy font-bold text-sm">What happens next?</p>
             <p className="text-body text-xs leading-relaxed mt-1">
-              We arrange an initial clinical assessment within 24–48 hours across Perth. We review history, medications, and set up your ongoing care plan.
+              We offer a free initial clinical assessment across Perth, subject to clinical suitability and availability. We review history and medications and discuss the care plan. Subsequent care and applicable travel fees are confirmed in writing.
             </p>
           </div>
         </div>
