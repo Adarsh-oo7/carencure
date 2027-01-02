@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
+import { buildSocialMeta } from '@/lib/seo'
 import { FundedLanding } from '@/components/funded-landing'
 import { getFundedPage, getFundedPagesByHub } from '@/lib/funded-pages'
 
@@ -21,7 +22,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: page.metaTitle },
     description: page.metaDescription,
     alternates: { canonical: `${BASE}/${page.slug}` },
-    openGraph: { title: page.metaTitle, description: page.metaDescription, url: `${BASE}/${page.slug}`, type: 'website' },
+    ...buildSocialMeta({
+      title: page.metaTitle,
+      description: page.metaDescription,
+      path: `/support-at-home/${page.slug}`,
+    }),
   }
 }
 

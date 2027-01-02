@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -20,6 +21,12 @@ export const metadata: Metadata = {
     'support at home medication management perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/medication-management' },
+  ...buildSocialMeta({
+    title: 'Medication Management at Home in Perth | Care N Cure',
+    description:
+      'Ask about medication administration and registered nurse visits at home in Perth. Confirm suitability, availability and any funded arrangement before booking.',
+    path: '/medication-management',
+  }),
 }
 
 

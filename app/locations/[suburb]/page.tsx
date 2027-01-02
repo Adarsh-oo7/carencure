@@ -6,6 +6,7 @@ import { ContactForm } from '@/components/contact-form'
 import { CTASection } from '@/components/sections/cta'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { SuburbPageSchema, FAQPageSchema, BreadcrumbSchema } from '@/components/schema'
+import { buildSocialMeta } from '@/lib/seo'
 import { CheckCircle2, ShieldCheck, Phone, Stethoscope, HeartPulse, MapPin } from 'lucide-react'
 import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-reducer'
 
@@ -851,19 +852,11 @@ export async function generateMetadata({ params }: { params: Promise<{ suburb: s
     description: pageDesc,
     alternates: { canonical: `https://carencure.com.au/locations/${suburb}` },
     keywords: customKeywords,
-    openGraph: {
+    ...buildSocialMeta({
       title: pageTitle,
       description: pageDesc,
-      url: `https://carencure.com.au/locations/${suburb}`,
-      type: 'website',
-      siteName: 'Care N Cure Nursing Care Services',
-      locale: 'en_AU',
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: pageTitle,
-      description: pageDesc,
-    },
+      path: `/locations/${suburb}`,
+    }),
   }
 }
 

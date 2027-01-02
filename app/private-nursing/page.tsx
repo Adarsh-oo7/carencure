@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -27,20 +28,12 @@ export const metadata: Metadata = {
     'mobile nurse perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/private-nursing' },
-  openGraph: {
+  ...buildSocialMeta({
     title: 'Private Nurse at Home Perth | Care N Cure',
     description:
-      'Discuss private home nursing in Perth, including wound care, catheter care and post-hospital visits. Ask about fees and visit availability.',
-    url: 'https://carencure.com.au/private-nursing',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Private Nurse Perth | AHPRA Registered In-Home Nursing | Care N Cure',
-    description: 'Ask about private registered nurse home visits in Perth. Call 1300 919 663 or request a callback.',
-  },
+      'Book a private nursing enquiry in Perth for wound dressings, medication and post-hospital care. Ask a registered nurse about visit availability and fees.',
+    path: '/private-nursing',
+  }),
 }
 
 const faqs = [

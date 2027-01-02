@@ -377,7 +377,7 @@ export const fundedPages: LandingPage[] = [
   {
     slug: 'diabetes-insulin',
     hub: 'ndis',
-    metaTitle: 'NDIS Diabetes & Insulin Nurse Perth | Home Care | Care N Cure',
+    metaTitle: 'NDIS Diabetes & Insulin Nurse Perth | Care N Cure',
     metaDescription:
       'In-home diabetes and insulin nursing for NDIS participants in Perth by Registered Nurses: insulin doses, glucose checks & carer training.',
     label: 'NDIS Clinical Support',

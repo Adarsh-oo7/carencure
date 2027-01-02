@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { PageHeader } from '@/components/page-header'
+import { buildSocialMeta } from '@/lib/seo'
 import { CTASection } from '@/components/sections/cta'
 import { ShieldCheck, HeartPulse, FileText, ClipboardList, HelpCircle, MessageSquare } from 'lucide-react'
 import { BreadcrumbSchema } from '@/components/schema'
@@ -10,6 +11,12 @@ export const metadata: Metadata = {
   },
   description: 'Our clinical quality framework, AHPRA regulatory compliance, feedback procedures, and healthcare governance for in-home nursing care across Perth.',
   alternates: { canonical: 'https://carencure.com.au/testimonials' },
+  ...buildSocialMeta({
+    title: 'Clinical Quality & Governance Perth | Care N Cure',
+    description:
+      'Our clinical quality framework, AHPRA regulatory compliance, feedback procedures, and healthcare governance for in-home nursing care across Perth.',
+    path: '/testimonials',
+  }),
 }
 
 export default function QualityFeedbackPage() {

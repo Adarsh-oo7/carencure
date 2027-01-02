@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { ContactForm } from '@/components/contact-form'
 import { Phone, Mail, MapPin, ShieldCheck, Navigation, MessageCircle, Send, Star, Instagram, Clock, ArrowRight, Stethoscope } from 'lucide-react'
@@ -18,20 +19,12 @@ export const metadata: Metadata = {
     'enquire home nursing perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/contact' },
-  openGraph: {
-    title: 'Contact Care N Cure Perth | 1300 919 663 | Nurse Intake & Enquiries',
+  ...buildSocialMeta({
+    title: 'Contact Home Nursing Perth | 1300 919 663 | Care N Cure',
     description:
-      'Contact Care N Cure directly by phone, WhatsApp, or online enquiry. 2232B Albany Hwy, Gosnells WA. In-home assessments arranged subject to appointment availability across Perth.',
-    url: 'https://carencure.com.au/contact',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Contact Care N Cure Perth | 1300 919 663',
-    description: 'Phone and nursing support 24/7; home assessments across Perth by arrangement.',
-  },
+      'Contact Care N Cure for 24/7 phone and nursing support across Greater Perth. Home visits by arrangement. ABN 87 152 479 362; Gosnells base, no walk-ins.',
+    path: '/contact',
+  }),
 }
 
 const EMAIL = 'hello@carencure.com.au'

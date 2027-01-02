@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { HeroSection } from '@/components/sections/hero'
 import { TrustBar } from '@/components/sections/trust-bar'
 import { ServicesGrid } from '@/components/sections/services-grid'
@@ -41,21 +42,12 @@ export const metadata: Metadata = {
     'home care services perth',
   ],
   alternates: { canonical: 'https://carencure.com.au' },
-  openGraph: {
-    title: 'Home Care Services WA & Private Home Nurse Perth | Care N Cure',
+  ...buildSocialMeta({
+    title: 'Home Nursing Gosnells & Perth | Aged Care | Care N Cure',
     description:
-      'Nurse-led home care in Perth, including aged care nursing, wound care and support after hospital. Read our guide to NDIS and Support at Home.',
-    url: 'https://carencure.com.au',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Home Nursing Perth | Aged Care Support & Dedicated RNs | Care N Cure',
-    description:
-      'Perth nurse-led home care & clinical visits for seniors. AHPRA Registered Nurses for wound care, medication & recovery. Ask about private nursing and check funded options with the relevant provider.',
-  },
+      'Registered nurse home visits from our Gosnells HQ across Greater Perth for aged care & wound care. Visits from $80*; call 1300 919 663 (24/7 support).',
+    path: '/',
+  }),
 }
 
 const homeFaqs = [

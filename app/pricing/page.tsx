@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -25,6 +26,12 @@ export const metadata: Metadata = {
     'home care package fees perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/pricing' },
+  ...buildSocialMeta({
+    title: 'Home Nursing & Hire a Nurse Cost Perth ($80*) | Care N Cure',
+    description:
+      'Private home nurse & hire-a-nurse-for-a-day cost in Perth: RN visits from $80*, upfront quotes, Support at Home 0% co-pay & NDIS billing. Call 1300 919 663.',
+    path: '/pricing',
+  }),
 }
 
 const faqs = [

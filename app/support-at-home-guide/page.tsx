@@ -1,14 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
 import { GuideLeadForm } from '@/components/forms/guide-lead-form'
 import { BookOpen, CheckCircle, AlertTriangle, ArrowRight, Phone } from 'lucide-react'
 
-const PAGE_TITLE = 'Support at Home Guide for Perth Families (2027) | Care N Cure'
+const PAGE_TITLE = 'Support at Home Guide Perth Families (2027) | Care N Cure'
 const PAGE_DESC =
-  'Plain-English 2027 guide to Support at Home in Perth: assessments, classifications, quarterly budgets, what clinical nursing costs, and getting care while you wait. Free from Care N Cure.'
+  'Plain-English 2027 Support at Home Perth guide: assessments, quarterly budgets, clinical nursing costs & private care options. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -23,13 +24,12 @@ export const metadata: Metadata = {
     'support at home nursing contribution',
   ],
   alternates: { canonical: 'https://carencure.com.au/support-at-home-guide' },
-  openGraph: {
+  ...buildSocialMeta({
     title: PAGE_TITLE,
     description: PAGE_DESC,
-    url: 'https://carencure.com.au/support-at-home-guide',
+    path: '/support-at-home-guide',
     type: 'article',
-    locale: 'en_AU',
-  },
+  }),
 }
 
 const steps = [

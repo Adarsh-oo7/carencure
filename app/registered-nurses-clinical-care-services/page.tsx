@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -22,6 +23,12 @@ export const metadata: Metadata = {
     'elderly nursing care perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/registered-nurses-clinical-care-services' },
+  ...buildSocialMeta({
+    title: 'Registered Nurse Home Visits in Perth | Care N Cure',
+    description:
+      'Registered nurse home visits in Perth for wound dressing, medication, injections and catheter care. Ask about clinical suitability, availability and fees.',
+    path: '/registered-nurses-clinical-care-services',
+  }),
 }
 
 

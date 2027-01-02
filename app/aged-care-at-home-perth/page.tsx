@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -37,12 +38,12 @@ export const metadata: Metadata = {
     'elderly care at home perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/aged-care-at-home-perth' },
-  openGraph: {
-    title: 'Aged Care at Home Perth | Care N Cure',
+  ...buildSocialMeta({
+    title: 'Aged Care at Home in Perth | Care N Cure',
     description:
-      'Explore nurse-led care at home in Perth and ask about private nursing availability and fees.',
-    url: 'https://carencure.com.au/aged-care-at-home-perth',
-  },
+      'Arrange aged care at home across Greater Perth: nursing visits, medication support and personal care for older people. Ask about fees and availability.',
+    path: '/aged-care-at-home-perth',
+  }),
 }
 
 const faqs = [

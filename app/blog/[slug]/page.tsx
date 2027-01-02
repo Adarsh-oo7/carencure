@@ -8,6 +8,7 @@ import { Calendar, User, Clock, Tag, ArrowLeft, ArrowRight } from 'lucide-react'
 import { BreadcrumbSchema } from '@/components/schema'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
 import { ContactForm } from '@/components/contact-form'
+import { buildSocialMeta } from '@/lib/seo'
 
 // Pre-build all blog post pages at build time (SSG)
 export function generateStaticParams() {
@@ -38,27 +39,20 @@ export async function generateMetadata({
     alternates: {
       canonical: `https://carencure.com.au/blog/${post.slug}`,
     },
-    openGraph: {
+    ...buildSocialMeta({
       title: post.title,
       description: post.excerpt,
+      path: `/blog/${post.slug}`,
       type: 'article',
-      url: `https://carencure.com.au/blog/${post.slug}`,
       publishedTime: post.date,
       authors: [post.author],
-      images: [
-        {
-          url: post.image,
-          width: 800,
-          height: 400,
-          alt: post.title,
-        },
-      ],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: post.title,
-      description: post.excerpt,
-    },
+      image: {
+        url: post.image,
+        width: 800,
+        height: 400,
+        alt: post.title,
+      },
+    }),
   }
 }
 

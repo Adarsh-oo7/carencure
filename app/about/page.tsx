@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { PageHeader } from '@/components/page-header'
+import { buildSocialMeta } from '@/lib/seo'
 import { CTASection } from '@/components/sections/cta'
 import { MedicalBusinessSchema, PersonSchema, BreadcrumbSchema } from '@/components/schema'
 import { Shield, Heart, Users, ClipboardCheck, BadgeCheck } from 'lucide-react'
@@ -11,6 +12,12 @@ export const metadata: Metadata = {
   description:
     'Founded by two Perth RNs with 25+ years combined experience. Learn about our nurse-led model, AHPRA credentials & commitment to personalised home care.',
   alternates: { canonical: 'https://carencure.com.au/about' },
+  ...buildSocialMeta({
+    title: 'About Care N Cure | Perth Registered Nurses | Our Story',
+    description:
+      'Founded by two Perth RNs with 25+ years combined experience. Learn about our nurse-led model, AHPRA credentials & commitment to personalised home care.',
+    path: '/about',
+  }),
 }
 
 const values = [

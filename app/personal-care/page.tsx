@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -27,6 +28,12 @@ export const metadata: Metadata = {
     'personal care for elderly perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/personal-care' },
+  ...buildSocialMeta({
+    title: 'Personal Care at Home Perth | RN-Led Support | Care N Cure',
+    description:
+      'Nurse-supervised personal care at home in Perth: showering, grooming, dressing & continence care for elderly & NDIS clients. Call 1300 919 663.',
+    path: '/personal-care',
+  }),
 }
 
 const faqs = [

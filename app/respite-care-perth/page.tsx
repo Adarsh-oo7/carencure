@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -24,14 +25,11 @@ export const metadata: Metadata = {
     'emergency in home respite perth wa',
   ],
   alternates: { canonical: 'https://carencure.com.au/respite-care-perth' },
-  openGraph: {
+  ...buildSocialMeta({
     title: PAGE_TITLE,
     description: PAGE_DESC,
-    url: 'https://carencure.com.au/respite-care-perth',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
+    path: '/respite-care-perth',
+  }),
 }
 
 const faqs = [

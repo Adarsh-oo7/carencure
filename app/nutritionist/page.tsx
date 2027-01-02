@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema, FAQPageSchema } from '@/components/schema'
@@ -27,6 +28,12 @@ export const metadata: Metadata = {
     'aged care dietitian perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/nutritionist' },
+  ...buildSocialMeta({
+    title: 'Accredited Dietitian & Nutritionist Perth | Care N Cure',
+    description:
+      'Accredited Practising Dietitians & aged care nutritionists visiting Greater Perth homes for diabetes, malnutrition & NDIS plans. Call 1300 919 663.',
+    path: '/nutritionist',
+  }),
 }
 
 const faqs = [

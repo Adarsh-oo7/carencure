@@ -451,7 +451,7 @@ If you are ready to transition your care to a provider that prioritizes clinical
     id: '7',
     slug: 'signs-your-parent-needs-in-home-nursing',
     title: 'Signs Your Parent Needs In-Home Nursing, Not Aged Care',
-    excerpt: 'A practical clinical checklist for adult children to recognize when an ageing parent needs professional in-home nursing rather than moving to residential aged care.',
+    excerpt: 'Practical clinical checklist for adult children to recognise when an ageing parent needs in-home RN nursing instead of residential care.',
     content: `It is one of the hardest realizations an adult child can face: seeing that a parent is no longer managing safely at home. Often, the immediate reaction is to search in a panic for 'aged care near me' or look into residential nursing facilities. However, moving a parent out of their home is a major transition that can cause significant distress. For many Perth families, **in home aged care** and nurse-led support is an effective, compassionate alternative that preserves personal independence and familiar comfort.
 
 ## Practical Checklist: Signs Your Parent Needs Support

@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { PageHeader } from '@/components/page-header'
 import { ServicePageSchema } from '@/components/schema'
 import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-strip'
+import { buildSocialMeta } from '@/lib/seo'
 import { Moon, CalendarClock, HeartPulse, Phone, ArrowRight } from 'lucide-react'
 
 const path = '/after-hours-nursing-perth'
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: 'https://carencure.com.au' + path },
-  openGraph: { title, description, url: 'https://carencure.com.au' + path, type: 'website', locale: 'en_AU' },
+  ...buildSocialMeta({ title, description, path }),
 }
 
 const faqs = [

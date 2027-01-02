@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Navigation } from '@/components/navigation'
 import { Footer } from '@/components/footer'
 import { PersistentUI } from '@/components/persistent-ui'
@@ -13,13 +13,27 @@ const inter = Inter({
   weight: ['300', '400', '500', '600', '700', '800'],
 })
 
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#091E30',
+}
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://carencure.com.au'),
   title: {
-    default: 'Home Nurse Perth | In-Home Nursing Care | Care N Cure',
+    default: 'Home Nursing Gosnells & Perth | Aged Care | Care N Cure',
     template: '%s | Care N Cure',
   },
-  description: "Perth's trusted in-home nursing care & private home nurses. AHPRA-registered nurse coordinators for wound care, post-hospital recovery & aged care. Call 1300 919 663.",
+  description:
+    'Registered nurse home visits from our Gosnells HQ across Greater Perth for aged care & wound care. Visits from $80*; call 1300 919 663 (24/7 support).',
+  category: 'healthcare',
+  referrer: 'strict-origin-when-cross-origin',
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
   keywords: [
     'home nurse Perth',
     'in home nursing care Perth',
@@ -44,8 +58,9 @@ export const metadata: Metadata = {
     locale: 'en_AU',
     url: 'https://carencure.com.au',
     siteName: 'CARE N CURE NURSING CARE SERVICES',
-    title: 'Care N Cure Nursing Care Services | At Home Nurse Perth & Aged Care Support',
-    description: "Perth's trusted in-home nursing care & private home nurses headquartered at 2232B Albany Hwy, Gosnells. AHPRA-registered nurse coordinators for wound care, post-hospital recovery & aged care. Call 1300 919 663.",
+    title: 'Home Nursing Gosnells & Perth | Aged Care | Care N Cure',
+    description:
+      'Registered nurse home visits from our Gosnells HQ across Greater Perth for aged care & wound care. Visits from $80*; call 1300 919 663 (24/7 support).',
     images: [
       {
         url: 'https://carencure.com.au/opengraph-image',
@@ -57,8 +72,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Care N Cure Nursing Care Services | At Home Nurse Perth & Aged Care Support',
-    description: "Perth's trusted in-home nursing care & private home nurses headquartered at 2232B Albany Hwy, Gosnells. AHPRA-registered nurse coordinators for wound care, post-hospital recovery & aged care. Call 1300 919 663.",
+    title: 'Home Nursing Gosnells & Perth | Aged Care | Care N Cure',
+    description:
+      'Registered nurse home visits from our Gosnells HQ across Greater Perth for aged care & wound care. Visits from $80*; call 1300 919 663 (24/7 support).',
+    images: ['https://carencure.com.au/opengraph-image'],
   },
   robots: {
     index: true,
@@ -71,13 +88,15 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+  manifest: '/manifest.webmanifest',
   icons: {
     icon: [
-      { url: '/logo.png', sizes: '32x32', type: 'image/png' },
-      { url: '/logo.png', sizes: '192x192', type: 'image/png' },
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/icon-light-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/logo.png', sizes: '512x512', type: 'image/png' },
     ],
-    shortcut: '/logo.png',
-    apple: '/logo.png',
+    shortcut: '/favicon.ico',
+    apple: '/apple-icon.png',
   },
   alternates: {
     canonical: './',
@@ -103,13 +122,6 @@ export default function RootLayout({
   return (
     <html lang="en-AU" className="scroll-smooth">
       <head>
-        <link rel="preload" as="image" href="/herobg-mobile.webp" media="(max-width: 639px)" fetchPriority="high" />
-        <link rel="preload" as="image" href="/herobg.webp" media="(min-width: 640px)" fetchPriority="high" />
-        <meta name="geo.region" content="AU-WA" />
-        <meta name="geo.placename" content="Gosnells, Perth, WA" />
-        <meta name="geo.position" content="-32.0713;116.0021" />
-        <meta name="ICBM" content="-32.0713, 116.0021" />
-        <meta name="msvalidate.01" content="DA5104495A63BDB0DC26BCB169A94A40" />
         <meta
           httpEquiv="Content-Security-Policy"
           content="default-src 'self'; frame-src 'self' https://www.google.com https://*.google.com https://bid.g.doubleclick.net; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://va.vercel-scripts.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; connect-src 'self' https://formsubmit.co https://vitals.vercel-insights.com https://*.vercel-analytics.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://www.google.com https://*.google.com https://www.google.com.au https://cloudflareinsights.com; font-src 'self' data: https://fonts.gstatic.com; form-action 'self' https://formsubmit.co;"

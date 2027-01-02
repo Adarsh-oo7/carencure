@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import Image from 'next/image'
 import { getAllBlogPosts, getCategories } from '@/lib/blog-data'
 import { Button } from '@/components/ui/button'
@@ -23,13 +24,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://carencure.com.au/blog',
   },
-  openGraph: {
+  ...buildSocialMeta({
     title: 'Home Care Blog | Nursing Tips & Advice | Care N Cure Perth',
     description:
       'Expert advice from Perth registered nurses. Articles on home care, wound management, chronic disease support & navigating aged care funding in Australia.',
-    type: 'website',
-    url: 'https://carencure.com.au/blog',
-  },
+    path: '/blog',
+  }),
 }
 
 

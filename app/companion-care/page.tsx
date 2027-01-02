@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -24,20 +25,12 @@ export const metadata: Metadata = {
     'elderly social engagement perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/companion-care' },
-  openGraph: {
-    title: 'Companion Care Perth | Nurse-Led In-Home Companionship | Care N Cure',
+  ...buildSocialMeta({
+    title: 'Companion Care for Older Adults in Perth | Care N Cure',
     description:
-      'Perth\'s nurse-supervised companion care service. Social engagement, wellbeing checks & meal support for seniors at home. Call 1300 919 663.',
-    url: 'https://carencure.com.au/companion-care',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Companion Care Perth | Nurse-Led In-Home Companionship | Care N Cure',
-    description: 'Nurse-supervised companion care for seniors across Perth. Social engagement, wellbeing checks & meal support. Call 1300 919 663.',
-  },
+      'Nurse-supervised companion care across Greater Perth: social support, wellbeing checks, medication reminders & family updates. Call 1300 919 663.',
+    path: '/companion-care',
+  }),
 }
 
 

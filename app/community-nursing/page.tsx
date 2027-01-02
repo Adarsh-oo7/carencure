@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -31,12 +32,12 @@ export const metadata: Metadata = {
     'elderly nursing care perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/community-nursing' },
-  openGraph: {
-    title: 'Community Nursing at Home in Perth | Care N Cure',
+  ...buildSocialMeta({
+    title: 'Clinical & Community Nursing Services Perth | Care N Cure',
     description:
-      'Clinical and community nursing at home in Perth: wound care, medication support, chronic monitoring & post-hospital recovery. Ask about appointment availability.',
-    url: 'https://carencure.com.au/community-nursing',
-  },
+      'Clinical & community nursing services at home across Greater Perth: wound care, meds, catheters & monitoring by AHPRA RNs. From $80*. Call 1300 919 663.',
+    path: '/community-nursing',
+  }),
 }
 
 const faqs = [

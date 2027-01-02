@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -24,14 +25,11 @@ export const metadata: Metadata = {
     'private nurse northern suburbs perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/home-care-north-of-the-river' },
-  openGraph: {
+  ...buildSocialMeta({
     title: PAGE_TITLE,
     description: PAGE_DESC,
-    url: 'https://carencure.com.au/home-care-north-of-the-river',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
+    path: '/home-care-north-of-the-river',
+  }),
 }
 
 const northSuburbs = [

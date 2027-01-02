@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -9,7 +10,7 @@ import { Brain, ShieldCheck, UserCheck, CheckCircle2, HeartHandshake, Pill } fro
 
 const PAGE_TITLE = 'Dementia Care at Home Perth | Nursing | Care N Cure'
 const PAGE_DESC =
-  'Calm, familiar dementia & Alzheimer’s home nursing across Greater Perth. Dedicated RN coordinator for medication safety, UTI checks & respite. Call 1300 919 663.'
+  'Calm dementia & Alzheimer’s home nursing across Greater Perth. Dedicated RN coordinator for medication safety, UTI checks & respite. Call 1300 919 663.'
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -23,19 +24,11 @@ export const metadata: Metadata = {
     'respite dementia care at home perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/dementia-care-perth' },
-  openGraph: {
+  ...buildSocialMeta({
     title: PAGE_TITLE,
     description: PAGE_DESC,
-    url: 'https://carencure.com.au/dementia-care-perth',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: PAGE_TITLE,
-    description: PAGE_DESC,
-  },
+    path: '/dementia-care-perth',
+  }),
 }
 
 const faqs = [

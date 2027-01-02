@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -31,20 +32,12 @@ export const metadata: Metadata = {
     'post surgical wound care perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/wound-care' },
-  openGraph: {
-    title: 'Wound Care Nurse Perth | In-Home Wound Dressing & Stitch Removal | Care N Cure',
+  ...buildSocialMeta({
+    title: 'Wound Care at Home Perth | Wound Dressing Nurse',
     description:
-      'AHPRA Registered Nurses for sterile wound dressing changes, removal of stitches & staples, diabetic ulcer care & pressure injury management at home across Perth. RN visits starting $80*.',
-    url: 'https://carencure.com.au/wound-care',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Wound Care Nurse Perth | In-Home Wound Dressing | Care N Cure',
-    description: 'AHPRA Registered Nurses for sterile wound dressing, stitch removal & wound management at home across Perth starting $80*.',
-  },
+      'Arrange wound dressing and stitch or staple removal at home in Perth with a registered nurse, subject to clinical instructions. Call 1300 919 663.',
+    path: '/wound-care',
+  }),
 }
 
 

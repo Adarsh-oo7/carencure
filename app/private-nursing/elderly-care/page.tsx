@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -35,20 +36,12 @@ export const metadata: Metadata = {
     'private nursing elderly care perth wa',
   ],
   alternates: { canonical: 'https://carencure.com.au/private-nursing/elderly-care' },
-  openGraph: {
-    title: 'Elderly Nursing Care at Home Perth | Care N Cure',
+  ...buildSocialMeta({
+    title: 'Elderly Nursing Care at Home in Perth | Care N Cure',
     description:
-      'Dedicated AHPRA Registered Nurses for in-home elderly care across Perth starting $80*. Medication safety, wound dressing & Support at Home. Call 1300 919 663.',
-    url: 'https://carencure.com.au/private-nursing/elderly-care',
-    type: 'website',
-    siteName: 'Care N Cure Nursing Care Services',
-    locale: 'en_AU',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Elderly Nursing Care at Home Perth | Care N Cure',
-    description: 'AHPRA Registered Nurses for in-home elderly care across Perth starting $80*. Private enquiries welcome.',
-  },
+      'In-home elderly nursing care in Perth with Registered Nursing visits starting $80*. Dedicated AHPRA RN for parents, dementia & aged care. Call 1300 919 663.',
+    path: '/private-nursing/elderly-care',
+  }),
 }
 
 const faqs = [

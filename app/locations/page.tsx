@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { SuburbCard } from '@/components/suburb-card'
 import { CTASection } from '@/components/sections/cta'
@@ -18,12 +19,12 @@ export const metadata: Metadata = {
     'regional wa home nursing bunbury busselton albany geraldton',
   ],
   alternates: { canonical: 'https://carencure.com.au/locations' },
-  openGraph: {
+  ...buildSocialMeta({
     title: 'Perth Home Nursing Service Areas | Care N Cure',
-    description: 'Check Perth metropolitan nursing service areas and ask about visits by arrangement. Our practice is based in Gosnells.',
-    url: 'https://carencure.com.au/locations',
-    type: 'website',
-  },
+    description:
+      'Arrange registered nurse home visits across north, south, east and west Greater Perth, and enquire about surrounding WA. Call 1300 919 663 for availability.',
+    path: '/locations',
+  }),
 }
 
 // Home-base corridor — closest to 2232B Albany Hwy, Gosnells (strongest local relevance & fastest intake)

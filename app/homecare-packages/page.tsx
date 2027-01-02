@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
     absolute: 'Home Care Packages Perth | Self-Managed · 0% Co-Pay',
   },
   description:
-    'What Perth families need to know as Home Care Packages transition to Support at Home. Learn what your registered provider can arrange and ask about private nursing.',
+    'Perth guide as Home Care Packages transition to Support at Home. See what registered providers can arrange or enquire on 1300 919 663.',
   keywords: [
     'home care packages perth',
     'best in-home nursing care providers for support at home',
@@ -27,6 +28,12 @@ export const metadata: Metadata = {
     'funded nursing care wa',
   ],
   alternates: { canonical: 'https://carencure.com.au/homecare-packages' },
+  ...buildSocialMeta({
+    title: 'Home Care Packages Perth | Self-Managed · 0% Co-Pay',
+    description:
+      'Perth guide as Home Care Packages transition to Support at Home. See what registered providers can arrange or enquire on 1300 919 663.',
+    path: '/homecare-packages',
+  }),
 }
 
 

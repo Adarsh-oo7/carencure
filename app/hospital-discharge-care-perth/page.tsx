@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -24,13 +25,11 @@ export const metadata: Metadata = {
     'home nurse after surgery perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/hospital-discharge-care-perth' },
-  openGraph: {
+  ...buildSocialMeta({
     title: PAGE_TITLE,
     description: PAGE_DESC,
-    url: 'https://carencure.com.au/hospital-discharge-care-perth',
-    type: 'website',
-    locale: 'en_AU',
-  },
+    path: '/hospital-discharge-care-perth',
+  }),
 }
 
 const hospitals = [

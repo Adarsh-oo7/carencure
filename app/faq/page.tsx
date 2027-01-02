@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { PageHeader } from '@/components/page-header'
+import { buildSocialMeta } from '@/lib/seo'
 import { CTASection } from '@/components/sections/cta'
 import { FAQPageSchema } from '@/components/schema'
 import { FAQSection } from '@/components/sections/faq-section'
@@ -10,6 +11,12 @@ export const metadata: Metadata = {
   },
   description: 'Answers on private nursing rates (from $80*), Support at Home clinical care, NDIS billing & in-home nurse visits across Greater Perth. Call 1300 919 663.',
   alternates: { canonical: 'https://carencure.com.au/faq' },
+  ...buildSocialMeta({
+    title: 'Care N Cure FAQ | Home Nursing Rates & SaH Perth',
+    description:
+      'Answers on private nursing rates (from $80*), Support at Home clinical care, NDIS billing & in-home nurse visits across Greater Perth. Call 1300 919 663.',
+    path: '/faq',
+  }),
 }
 
 const allFaqs = [

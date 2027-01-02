@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -26,6 +27,12 @@ export const metadata: Metadata = {
     'support at home southern river',
   ],
   alternates: { canonical: 'https://carencure.com.au/support-at-home' },
+  ...buildSocialMeta({
+    title: 'Support at Home Nursing in Perth | Care N Cure',
+    description:
+      'Ask about nursing at home in Perth, private visits and how a registered Support at Home provider can arrange approved clinical care. Call 1300 919 663.',
+    path: '/support-at-home',
+  }),
 }
 
 

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { CheckCircle2 } from 'lucide-react'
 
 const pageUrl = 'https://carencure.com.au/your-dedicated-nurse'
@@ -43,13 +44,17 @@ export const metadata: Metadata = {
   },
   description,
   alternates: { canonical: pageUrl },
-  openGraph: {
-    type: 'website',
+  ...buildSocialMeta({
     title: 'Private Care Planning & Coordination Perth | Care N Cure',
     description,
-    url: pageUrl,
-    images: [{ url: '/nurse-home-visit.webp', alt: 'Illustration of a nurse discussing care during a home visit' }],
-  },
+    path: '/your-dedicated-nurse',
+    image: {
+      url: '/nurse-home-visit.webp',
+      width: 1200,
+      height: 630,
+      alt: 'Illustration of a nurse discussing care during a home visit',
+    },
+  }),
 }
 
 

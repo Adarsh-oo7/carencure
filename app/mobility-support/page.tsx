@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -12,6 +13,12 @@ export const metadata: Metadata = {
   },
   description: 'Safe mobility support at home with clinical oversight: fall prevention, transfer assistance & equipment guidance from RNs across Perth.',
   alternates: { canonical: 'https://carencure.com.au/mobility-support' },
+  ...buildSocialMeta({
+    title: 'Mobility Support at Home Perth | Care N Cure',
+    description:
+      'Safe mobility support at home with clinical oversight: fall prevention, transfer assistance & equipment guidance from RNs across Perth.',
+    path: '/mobility-support',
+  }),
 }
 
 

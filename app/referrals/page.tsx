@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema, FAQPageSchema } from '@/components/schema'
@@ -20,12 +21,12 @@ export const metadata: Metadata = {
     'refer patient in home nursing perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/referrals' },
-  openGraph: {
+  ...buildSocialMeta({
     title: 'GP & Hospital Nursing Referrals Perth | Care N Cure',
     description:
-      'Streamlined clinician referral pathway for Perth hospital discharge teams, GPs & allied health professionals. Ask about home assessment availability.',
-    url: 'https://carencure.com.au/referrals',
-  },
+      'Clinician referral pathway for Perth hospital discharge planners, GPs & allied health teams: post-surgical wound care & RN home visits. Call 1300 919 663.',
+    path: '/referrals',
+  }),
 }
 
 

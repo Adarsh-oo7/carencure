@@ -1,11 +1,21 @@
 import type { Metadata } from 'next'
 import { PageHeader } from '@/components/page-header'
 import { Shield } from 'lucide-react'
+import { buildSocialMeta } from '@/lib/seo'
+
+const PAGE_TITLE = 'Privacy Policy | Care N Cure Nursing Care Perth'
+const PAGE_DESC =
+  'How Care N Cure collects, stores, and protects your personal and clinical medical information under the Australian Privacy Act 1988.'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | The Nurse Who Knows You Perth WA',
-  description: 'Confidentiality and Privacy Policy. How we collect, store, protect, and handle your personal and clinical medical information under the Australian Privacy Act 1988.',
+  title: { absolute: PAGE_TITLE },
+  description: PAGE_DESC,
   alternates: { canonical: 'https://carencure.com.au/privacy' },
+  ...buildSocialMeta({
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    path: '/privacy',
+  }),
 }
 
 export default function PrivacyPage() {

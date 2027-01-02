@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -13,8 +14,15 @@ export const metadata: Metadata = {
   title: {
     absolute: 'NDIS Community Nursing Perth | Care N Cure',
   },
-  description: 'Ask Care N Cure about in-home community nursing in Perth, including wound, catheter and PEG care. Check your NDIS funding and service eligibility before booking.',
+  description:
+    'Ask Care N Cure about NDIS home nursing in Perth: wound, catheter & PEG care. Confirm funding eligibility with your plan manager. Call 1300 919 663.',
   alternates: { canonical: 'https://carencure.com.au/ndis-nursing' },
+  ...buildSocialMeta({
+    title: 'NDIS Community Nursing Perth | Care N Cure',
+    description:
+      'Ask Care N Cure about NDIS home nursing in Perth: wound, catheter & PEG care. Confirm funding eligibility with your plan manager. Call 1300 919 663.',
+    path: '/ndis-nursing',
+  }),
 }
 
 const faqs = [

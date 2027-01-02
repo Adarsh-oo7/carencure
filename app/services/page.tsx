@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema, BreadcrumbSchema } from '@/components/schema'
@@ -30,12 +31,12 @@ export const metadata: Metadata = {
   description:
     'Browse Perth home nursing, aged care, NDIS nursing, wound care, post-hospital care, physiotherapy and dietitian services. Ask about care at home.',
   alternates: { canonical: 'https://carencure.com.au/services' },
-  openGraph: {
-    title: 'Our Nursing & Aged Care Services | Home Care Perth | Care N Cure',
+  ...buildSocialMeta({
+    title: 'Perth Home Nursing & Aged Care Services | Care N Cure',
     description:
-      'Explore private nursing, home aged care, NDIS nursing, wound care and allied health across Perth. Check what can be arranged in your suburb.',
-    url: 'https://carencure.com.au/services',
-  },
+      'Browse Perth home nursing, aged care, NDIS nursing, wound care, post-hospital care, physiotherapy and dietitian services. Ask about care at home.',
+    path: '/services',
+  }),
 }
 
 const services = [

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema, FAQPageSchema } from '@/components/schema'
@@ -25,6 +26,12 @@ export const metadata: Metadata = {
     'physio home visit perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/physiotherapy' },
+  ...buildSocialMeta({
+    title: 'Home Physiotherapist Perth | Mobile Rehab | Care N Cure',
+    description:
+      'Mobile physiotherapists visiting your home across Greater Perth for post-surgery rehab, mobility, falls prevention & NDIS or aged care. Call 1300 919 663.',
+    path: '/physiotherapy',
+  }),
 }
 
 const faqs = [

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { NDIS_STATUS_LINE } from '@/lib/registration'
 
 const url = 'https://carencure.com.au/funded-care'
@@ -10,7 +11,17 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'website', url, title, description, images: [{ url: '/nurse-home-visit.webp', alt: 'Illustration of a nurse discussing care at home' }] },
+  ...buildSocialMeta({
+    title,
+    description,
+    path: '/funded-care',
+    image: {
+      url: '/nurse-home-visit.webp',
+      width: 1200,
+      height: 630,
+      alt: 'Illustration of a nurse discussing care at home',
+    },
+  }),
 }
 
 export default function FundedCarePage() {

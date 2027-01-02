@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildSocialMeta } from '@/lib/seo'
 import { PageHeader } from '@/components/page-header'
 import { CTASection } from '@/components/sections/cta'
 import { ServicePageSchema } from '@/components/schema'
@@ -19,6 +20,12 @@ export const metadata: Metadata = {
     'registered nurse home visit perth',
   ],
   alternates: { canonical: 'https://carencure.com.au/post-hospital-care' },
+  ...buildSocialMeta({
+    title: 'Post-Hospital Recovery Nursing at Home | Perth',
+    description:
+      'Post-hospital nursing care at home across Greater Perth: sterile wound dressings, medication checks & recovery by AHPRA RNs. Call 1300 919 663.',
+    path: '/post-hospital-care',
+  }),
 }
 
 
