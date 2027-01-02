@@ -402,19 +402,32 @@ export default function AgedCareAtHomePerthPage() {
               </tbody>
             </table>
           </div>
-          <div className="max-w-4xl mx-auto mt-8 p-6 rounded-2xl bg-teal-50/60 border border-teal-200 text-sm text-body leading-relaxed">
-            <h3 className="text-navy font-bold text-base mb-2">Support at Home in plain English (WA, 2026)</h3>
-            <ul className="space-y-1.5 list-disc pl-5">
-              <li>Home Care Packages were replaced by <strong>Support at Home</strong> on 1 November 2025.</li>
-              <li>Funding is now one of <strong>eight classifications</strong>, managed as <strong>quarterly budgets</strong>.</li>
-              <li><strong>Clinical care</strong> (such as registered nursing) has <strong>no participant contribution</strong>.</li>
-              <li>CHSP is separate from Support at Home. Ask My Aged Care which programme applies to you.</li>
-              <li>Start with <strong>My Aged Care: 1800 200 422</strong>. Ask us about private nursing while you wait.</li>
-            </ul>
-            <Link href="/support-at-home" className="inline-flex items-center gap-1 mt-3 text-teal-text font-bold hover:underline">
-              Full Support at Home guide <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-            <Link href="/your-dedicated-nurse#private-care-planning" className="block mt-3 font-bold text-teal-text hover:underline">Private care planning and coordination</Link>
+          <div className="max-w-4xl mx-auto mt-8 p-6 rounded-2xl bg-teal-50/60 border border-teal-200 text-sm text-body leading-relaxed space-y-4">
+            <div>
+              <h3 className="text-navy font-bold text-base mb-2">Support at Home in plain English (WA, 2027)</h3>
+              <ul className="space-y-1.5 list-disc pl-5">
+                <li>Home Care Packages were replaced by <strong>Support at Home</strong> on 1 November 2025, introducing <strong>eight classifications</strong> managed as <strong>quarterly budgets</strong> plus restorative and <strong>End-of-Life Pathway</strong> support.</li>
+                <li><strong>Clinical care</strong> (such as registered nursing) has <strong>no participant contribution</strong> when approved and arranged through your registered Support at Home provider.</li>
+                <li>Care N Cure is not a registered Support at Home provider; your registered provider must confirm any funded arrangement in writing. Private nursing visits start from <strong>$80*</strong> while you wait.</li>
+                <li>CHSP is separate from Support at Home. Start with <strong>My Aged Care: 1800 200 422</strong> or ask our team how aged care and nursing fit together.</li>
+              </ul>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-teal-200/70 text-xs">
+              <div className="bg-white/80 p-4 rounded-xl border border-teal-200/60">
+                <p className="font-bold text-navy mb-1.5">Clinical Aged Care &amp; Deterioration Prevention</p>
+                <p className="m-0">Wound and pressure-area care, urinary catheter monitoring, authorised oral/subcutaneous/transdermal medication management, and urgent GP/hospital communication to prevent avoidable emergency trips.</p>
+              </div>
+              <div className="bg-white/80 p-4 rounded-xl border border-teal-200/60">
+                <p className="font-bold text-navy mb-1.5">Carer Respite, Overnight &amp; End-of-Life Support</p>
+                <p className="m-0">Dignified showering, bed bathing, continence care, safe mobility/transfers, overnight &amp; after-hours nursing by arrangement, and coordination with pharmacies, allied health &amp; equipment providers.</p>
+              </div>
+            </div>
+            <div>
+              <Link href="/support-at-home" className="inline-flex items-center gap-1 mt-1 text-teal-text font-bold hover:underline">
+                Full Support at Home guide <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+              <Link href="/your-dedicated-nurse#private-care-planning" className="block mt-2 font-bold text-teal-text hover:underline">Private care planning and coordination</Link>
+            </div>
           </div>
         </div>
       </section>

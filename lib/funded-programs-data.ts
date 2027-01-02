@@ -128,10 +128,21 @@ export const FUNDED_LEVEL_SLIDES: FundedLevelSlide[] = [
     badge: 'Support at Home · Levels 7–8',
     title: 'Classifications 7 & 8 — High-Acuity Coordination',
     summary:
-      'Dedicated Registered Nurse oversight for intensive daily health needs, restorative care, and end-of-life comfort.',
-    highlights: ['End-of-life & dementia clinical support', 'Restorative & falls-prevention nursing', 'Self-managed & partner provider checks'],
+      'Dedicated Registered Nurse oversight for intensive daily health needs, restorative care, and high-needs home living.',
+    highlights: ['Dementia & complex aged care nursing', 'Restorative & falls-prevention nursing', 'Self-managed & partner provider checks'],
     href: '/support-at-home/self-managed',
     ctaLabel: 'Levels 7–8 Pathways',
+  },
+  {
+    id: 'slide-sah-eol',
+    category: 'sah',
+    badge: 'Support at Home · End-of-Life Pathway',
+    title: 'Palliative Care & Carer Respite at Home',
+    summary:
+      'Registered Nurse symptom monitoring, pressure & catheter care, overnight respite by arrangement, and family comfort support.',
+    highlights: ['Authorised pain & symptom medication support', 'Daytime, overnight & after-hours respite by arrangement', 'Ask your registered provider about End-of-Life Pathway approval'],
+    href: '/palliative-care-perth',
+    ctaLabel: 'Palliative & Respite Care',
   },
   {
     id: 'slide-ndis-plan',

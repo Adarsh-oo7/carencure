@@ -149,6 +149,45 @@ export default function PalliativeCarePerthPage() {
                 </div>
               </div>
 
+              <div className="space-y-6">
+                <div className="bg-surface p-6 rounded-2xl border border-border space-y-3">
+                  <h3 className="text-navy text-xl font-bold">
+                    Clinical Palliative Nursing &amp; Symptom Management
+                  </h3>
+                  <p className="text-body text-xs leading-relaxed">
+                    Dedicated Registered Nurse support (phone enquiries 24/7; scheduled daytime, after-hours &amp; overnight visits by arrangement):
+                  </p>
+                  <ul className="space-y-2 text-body text-xs leading-relaxed">
+                    <li>• Regular monitoring for clinical deterioration or changing comfort needs</li>
+                    <li>• Pain assessment, monitoring, and symptom comfort management</li>
+                    <li>• Medication administration in accordance with <strong>authorised medication orders</strong> (in consultation with the person&apos;s GP)</li>
+                    <li>• Administration of prescribed oral, subcutaneous, transdermal, breakthrough/PRN, and anticipatory end-of-life medications where authorised</li>
+                    <li>• Medication effectiveness monitoring and prompt communication with the prescribing clinician</li>
+                  </ul>
+                </div>
+
+                <div className="bg-surface p-6 rounded-2xl border border-border space-y-3">
+                  <h3 className="text-navy text-xl font-bold">
+                    Palliative In-Home Respite &amp; End-of-Life Family Support
+                  </h3>
+                  <p className="text-body text-xs leading-relaxed">
+                    Flexible in-home respite allows family carers to rest, attend appointments, or take time for themselves while knowing their loved one is safely cared for at home:
+                  </p>
+                  <ul className="space-y-2 text-body text-xs leading-relaxed">
+                    <li>• Wound care, pressure injury management, pressure-area assessment &amp; gentle repositioning</li>
+                    <li>• Urinary catheter care, monitoring, and replacement where clinically appropriate</li>
+                    <li>• Safe mobility, transfers, repositioning, and manual handling support</li>
+                    <li>• Dignified personal care including showering, dressing, grooming, continence care, and bed bathing</li>
+                    <li>• Overnight nursing, continuous bedside support &amp; after-hours visits when symptoms change (by arrangement)</li>
+                    <li>• Coordination with GPs, specialists, community palliative care teams, hospitals, pharmacies &amp; allied health</li>
+                    <li>• Support to reduce avoidable emergency department presentations where safe and consistent with the person&apos;s wishes</li>
+                    <li>• Guidance on equipment coordination (hospital beds, pressure-relieving mattresses, commodes, wheelchairs &amp; lifters)</li>
+                    <li>• Practical guidance for accessing the <strong>My Aged Care End-of-Life Pathway</strong> via an approved Support at Home provider or privately</li>
+                    <li>• Recognition of caregiver fatigue, family education on symptom changes, calm comfort support during the active dying phase &amp; compassionate family follow-up</li>
+                  </ul>
+                </div>
+              </div>
+
               <div className="bg-surface p-6 rounded-2xl border border-border space-y-3">
                 <div className="flex items-center gap-2 text-navy font-bold text-lg">
                   <ShieldCheck className="w-5 h-5 text-teal-accent shrink-0" />

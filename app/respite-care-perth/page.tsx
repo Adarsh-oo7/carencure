@@ -157,6 +157,27 @@ export default function RespiteCarePerthPage() {
               </div>
 
               <div className="bg-surface p-6 rounded-2xl border border-border space-y-3">
+                <h3 className="text-navy text-xl font-bold">What In-Home Nursing Respite Can Include</h3>
+                <p className="text-body text-xs leading-relaxed">
+                  Flexible support delivered in your loved one&apos;s own home so family carers can rest, attend appointments, or recharge with confidence:
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-body leading-relaxed">
+                  <ul className="space-y-1.5">
+                    <li>• Complete personal care (showering, dressing, grooming, continence care &amp; bed bathing)</li>
+                    <li>• Wound care, pressure-area assessment &amp; safe repositioning</li>
+                    <li>• Urinary catheter care, monitoring &amp; routine changes where appropriate</li>
+                    <li>• Safe mobility, transfers &amp; manual handling support</li>
+                  </ul>
+                  <ul className="space-y-1.5">
+                    <li>• Overnight bedside nursing &amp; after-hours visits when needs change (by arrangement)</li>
+                    <li>• Authorised medication support &amp; clinical deterioration monitoring</li>
+                    <li>• Prompt communication with GPs, specialists &amp; community health teams</li>
+                    <li>• Caregiver fatigue recognition &amp; coordination of ongoing respite</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="bg-surface p-6 rounded-2xl border border-border space-y-3">
                 <div className="flex items-center gap-2 text-navy font-bold text-lg">
                   <ShieldCheck className="w-5 h-5 text-teal-accent shrink-0" />
                   <span>Respite Rates &amp; Funding Compatibility</span>

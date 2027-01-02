@@ -55,6 +55,14 @@ const faqs = [
     answer: "Ask your registered provider to confirm any approved nursing arrangement. Visit timing depends on the suburb, care needs and nurse availability.",
   },
   {
+    question: "Does Support at Home include the My Aged Care End-of-Life Pathway and respite?",
+    answer: "Yes — Support at Home includes clinical nursing, restorative care, carer respite, and the End-of-Life Pathway for eligible participants. Because Care N Cure is not a registered Support at Home provider, ask your registered provider to approve and arrange Care N Cure clinical or palliative nursing in writing, or enquire about private visits starting $80*.",
+  },
+  {
+    question: "Can Care N Cure arrange overnight or after-hours aged care respite at home?",
+    answer: "Phone enquiries and nursing support are available 24/7 on 1300 919 663. Scheduled daytime, after-hours, and overnight bedside nursing or respite visits across Greater Perth are available by arrangement subject to clinician availability and upfront written quotes.",
+  },
+  {
     question: "How do I switch Home Care Package / Support at Home providers to use Care N Cure nursing?",
     answer: 'Speak with your current registered provider first about nursing options and your service agreement. If you are considering a change, My Aged Care explains how to choose or switch providers.',
   },
@@ -175,6 +183,38 @@ export default function SupportAtHome() {
                       <h4 className="text-navy font-bold mb-1">Respite Support</h4>
                       <p className="text-body text-sm">Giving primary family members and carers a regular break, knowing their loved one is in safe hands.</p>
                     </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Comprehensive Clinical, Respite & End-of-Life Pathway Scope */}
+              <div className="space-y-4">
+                <h3 className="text-navy text-2xl font-bold">
+                  Support at Home Clinical Nursing, Respite &amp; End-of-Life Pathway Support
+                </h3>
+                <p className="text-body text-sm leading-relaxed">
+                  Whether arranged through your registered Support at Home provider (where clinical care attracts <strong>0% client contribution</strong>) or accessed privately while awaiting approvals, Care N Cure Registered Nurses deliver thorough clinical and aged-care support across Greater Perth:
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  <div className="bg-surface p-5 rounded-2xl border border-border space-y-2.5">
+                    <h4 className="text-navy font-bold text-base">Clinical Nursing &amp; Symptom Oversight</h4>
+                    <ul className="space-y-2 text-body text-xs leading-relaxed">
+                      <li>• Wound care, pressure injury care, skin integrity checks &amp; repositioning</li>
+                      <li>• Urinary catheter monitoring, flushing &amp; aseptic replacement where clinically appropriate</li>
+                      <li>• Pain assessment, clinical deterioration monitoring &amp; prompt escalation to your GP or palliative team</li>
+                      <li>• Authorised medication administration (oral, subcutaneous, transdermal &amp; PRN orders) with prescribing-clinician liaison</li>
+                      <li>• Support to reduce avoidable emergency department trips when safe and consistent with the person&apos;s wishes</li>
+                    </ul>
+                  </div>
+                  <div className="bg-surface p-5 rounded-2xl border border-border space-y-2.5">
+                    <h4 className="text-navy font-bold text-base">Personal Care, Respite &amp; End-of-Life Pathway</h4>
+                    <ul className="space-y-2 text-body text-xs leading-relaxed">
+                      <li>• Dignified showering, dressing, grooming, continence support &amp; bed bathing</li>
+                      <li>• Safe mobility, transfers, repositioning &amp; manual handling at home</li>
+                      <li>• Flexible daytime, after-hours &amp; overnight respite care by arrangement so family carers can rest</li>
+                      <li>• Coordination awareness for hospital beds, pressure-relieving mattresses, lifters, commodes &amp; mobility aids</li>
+                      <li>• Family education, caregiver-fatigue support &amp; clinical care compatible with My Aged Care End-of-Life Pathway goals (via registered provider approval or private care)</li>
+                    </ul>
                   </div>
                 </div>
               </div>
