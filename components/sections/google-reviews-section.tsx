@@ -69,7 +69,7 @@ export function GoogleReviewsSection() {
                   className="inline-flex items-center gap-1.5 bg-white hover:bg-teal-50 text-navy font-bold text-xs px-4 py-2.5 rounded-xl border border-border transition-colors"
                 >
                   <MapPin className="w-3.5 h-3.5 text-teal-accent shrink-0" aria-hidden="true" />
-                  <span>Directions (2232B Albany Hwy)</span>
+                  <span>Office address (no walk-ins)</span>
                 </a>
                 <a
                   href="tel:1300919663"

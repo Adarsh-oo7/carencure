@@ -212,21 +212,23 @@ export default function HomePage() {
               Home Nursing Near You – Based in Gosnells, Serving Greater Perth
             </h2>
             <p className="text-body text-sm sm:text-base mt-2 leading-relaxed">
-              Operating from <strong>2232B Albany Hwy, Gosnells WA 6110</strong> (visits by arrangement; no walk-ins), our AHPRA Registered Nurses visit families across our local South-East corridor first and across Greater Perth and surrounding WA regions.
+              Operating from <strong>2232B Albany Hwy, Gosnells WA 6110</strong> (office; no walk-ins), our AHPRA Registered Nurses arrange home visits in the nearby South-East corridor and across Greater Perth. Ask about surrounding Western Australian regions, with availability confirmed before booking.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
             {[
               { name: 'Gosnells', tag: 'Headquarters · 2232B Albany Hwy', cta: 'Explore Gosnells home nursing', href: '/locations/gosnells', highlight: true },
-              { name: 'Maddington', tag: 'Nearby · approx. 5 mins via Albany Hwy', cta: 'Explore Maddington nursing care', href: '/locations/maddington' },
-              { name: 'Thornlie', tag: 'Nearby · approx. 5–10 mins', cta: 'Explore Thornlie home care', href: '/locations/thornlie' },
-              { name: 'Kenwick', tag: 'Nearby · approx. 8–10 mins', cta: 'Explore Kenwick home nursing', href: '/locations/kenwick' },
-              { name: 'Southern River', tag: 'Nearby · approx. 5–10 mins', cta: 'Explore Southern River aged care', href: '/locations/southern-river' },
-              { name: 'Huntingdale', tag: 'Nearby · approx. 5–8 mins', cta: 'Explore Huntingdale nursing care', href: '/locations/huntingdale' },
+              { name: 'Maddington', tag: 'Nearby · Albany Highway corridor', cta: 'Explore Maddington nursing care', href: '/locations/maddington' },
+              { name: 'Thornlie', tag: 'Nearby · South-East Perth', cta: 'Explore Thornlie home care', href: '/locations/thornlie' },
+              { name: 'Kenwick', tag: 'Nearby · Albany Highway corridor', cta: 'Explore Kenwick home nursing', href: '/locations/kenwick' },
+              { name: 'Southern River', tag: 'Nearby · South-East Perth', cta: 'Explore Southern River aged care', href: '/locations/southern-river' },
+              { name: 'Huntingdale', tag: 'Nearby · South-East Perth', cta: 'Explore Huntingdale nursing care', href: '/locations/huntingdale' },
               { name: 'Canning Vale', tag: 'South-East Corridor', cta: 'Explore Canning Vale nursing & respite', href: '/locations/canning-vale' },
-              { name: 'Harrisdale & Piara Waters', tag: 'South-East Corridor · approx. 5–10 mins', cta: 'Explore Harrisdale nursing care', href: '/locations/harrisdale' },
-              { name: 'Armadale & Kelmscott', tag: 'South-East Hospital Corridor', cta: 'Explore Armadale community nursing', href: '/locations/armadale' },
+              { name: 'Harrisdale', tag: 'South-East Corridor', cta: 'Explore Harrisdale nursing care', href: '/locations/harrisdale' },
+              { name: 'Piara Waters', tag: 'South-East Corridor', cta: 'Explore Piara Waters home nursing', href: '/locations/piara-waters' },
+              { name: 'Armadale', tag: 'South-East Hospital Corridor', cta: 'Explore Armadale community nursing', href: '/locations/armadale' },
+              { name: 'Kelmscott', tag: 'South-East Hospital Corridor', cta: 'Explore Kelmscott home nursing', href: '/locations/kelmscott' },
             ].map((area) => (
               <Link
                 key={area.href}
@@ -252,7 +254,6 @@ export default function HomePage() {
 
           <div className="text-center flex flex-wrap justify-center gap-2 pt-1">
             {[
-              { label: 'Piara Waters', href: '/locations/piara-waters' },
               { label: 'Beckenham', href: '/locations/beckenham' },
               { label: 'Langford', href: '/locations/langford' },
               { label: 'Byford', href: '/locations/byford' },

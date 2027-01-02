@@ -9,7 +9,7 @@ import { TrustCredibilityStrip } from '@/components/sections/trust-credibility-s
 
 export const metadata: Metadata = {
   title: { absolute: 'Perth Home Nursing Service Areas | Care N Cure' },
-  description: 'Arrange registered nurse home visits across Greater Perth, north and south of the river, and enquire about surrounding WA. Call 1300 919 663 for availability.',
+  description: 'Arrange registered nurse home visits across north, south, east and west Greater Perth, and enquire about surrounding WA. Call 1300 919 663 for availability.',
   keywords: [
     'care n cure service areas',
     'aged care service areas perth',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 // Home-base corridor — closest to 2232B Albany Hwy, Gosnells (strongest local relevance & fastest intake)
 const homeBaseSuburbs = [
-  { name: 'City of Gosnells', href: '/locations/gosnells', description: 'Our practice is based at 2232B Albany Hwy. Ask about home nursing, wound care and aged care visits by arrangement.', distance: 'Home Base / HQ' },
+  { name: 'City of Gosnells', href: '/locations/gosnells', description: 'Our nursing office and headquarters are at 2232B Albany Hwy, Gosnells WA 6110. The office is not a walk-in clinic; contact us to arrange home nursing.', distance: 'Home Base / HQ' },
   { name: 'Thornlie', href: '/locations/thornlie', description: 'Community nursing care and elderly home care in Thornlie, Langford and Crestwood.', distance: 'Perth Metro' },
   { name: 'Maddington', href: '/locations/maddington', description: 'Aged care at home, wound care and medication checks along Albany Hwy in Maddington, Orange Grove and Martin.', distance: 'Perth Metro' },
   { name: 'Huntingdale', href: '/locations/huntingdale', description: 'Registered nurse visits and aged care at home for Huntingdale families, bordering Gosnells.', distance: 'Perth Metro' },
@@ -57,13 +57,18 @@ const priorityMetroHubs = [
   { name: 'Booragoon', href: '/locations/booragoon', description: 'Post-surgical recovery and wound care near Garden City, Booragoon and Brentwood.', distance: 'Melville Area' },
   { name: 'Fremantle', href: '/locations/fremantle', description: 'Post-hospital transitions and chronic condition management for the Fremantle harbour region.', distance: 'Fremantle Area' },
   { name: 'East Fremantle', href: '/locations/east-fremantle', description: 'Private nursing and post-hospital care in East Fremantle and Bicton. Dedicated RN.', distance: 'Fremantle Area' },
+  { name: 'Mount Pleasant', href: '/locations/mount-pleasant', description: 'Ask about clinical nursing, medication support and post-hospital home visits in Mount Pleasant and Brentwood.', distance: 'Inner South' },
   { name: 'South Perth', href: '/locations/south-perth', description: 'Companion care, respite nursing, and active medication reconciliation in South Perth & Como.', distance: 'Inner South' },
-  { name: 'Victoria Park', href: '/locations/victoria-park', description: 'Private nursing, wound care, and medication management in Victoria Park & Burswood.', distance: 'Inner East' },
+  { name: 'Como', href: '/locations/como', description: 'Ask about aged care at home, nursing visits and medication support in Como and Manning.', distance: 'Inner South' },
+  { name: 'Bicton', href: '/locations/bicton', description: 'Discuss home nursing, wound care and post-hospital support in Bicton and nearby Fremantle suburbs.', distance: 'Fremantle Area' },
 ]
 
 // Western & Northern Corridors
 const northernAndWesternSuburbs = [
   { name: 'Joondalup', href: '/locations/joondalup', description: 'Professional in-home nursing across Joondalup, Edgewater, Currambine and Ocean Reef.', distance: 'Northern Hub' },
+  { name: 'Mount Lawley', href: '/locations/mount-lawley', description: 'Ask about registered nurse home visits, wound care and clinical monitoring in Mount Lawley.', distance: 'Inner North' },
+  { name: 'Inglewood', href: '/locations/inglewood', description: 'Clinical nursing and planned home visits in Inglewood and Bedford.', distance: 'Inner North' },
+  { name: 'Leederville', href: '/locations/leederville', description: 'Discuss home nursing and aged care enquiries in Leederville and North Perth.', distance: 'Inner North' },
   { name: 'Joondanna', href: '/locations/joondanna', description: 'Community nursing care, wound dressings & aged care in Joondanna, Tuart Hill & Yokine.', distance: 'Inner North Hub' },
   { name: 'Claremont', href: '/locations/claremont', description: 'In-home nursing and aged care in Claremont, Karrakatta, and Mount Claremont.', distance: 'Western Suburbs' },
   { name: 'Nedlands', href: '/locations/nedlands', description: 'Clinical nursing recovery care near Sir Charles Gairdner Hospital and Hollywood Private in Nedlands & Dalkeith.', distance: 'Western Suburbs' },
@@ -75,10 +80,18 @@ const northernAndWesternSuburbs = [
   { name: 'Karrinyup', href: '/locations/karrinyup', description: 'Registered nurse home care in Karrinyup, Gwelup, and Innaloo. Post-surgical care.', distance: 'Northern Suburbs' },
   { name: 'Sorrento', href: '/locations/sorrento', description: 'Private nursing and registered nurse home visits across Sorrento, Hillarys, and Marmion.', distance: 'Northern Suburbs' },
   { name: 'Scarborough', href: '/locations/scarborough', description: 'In-home registered nurse visits in Scarborough, Trigg, and City Beach.', distance: 'Coastal North' },
-  { name: 'Midland', href: '/locations/midland', description: 'Registered nurse home visits in Midland, Middle Swan, and Guildford.', distance: 'Eastern Corridor' },
+  { name: 'City Beach', href: '/locations/city-beach', description: 'Home visit enquiries for wound dressings, medication support and support after hospital.', distance: 'Western Coastal' },
+  { name: 'Dalkeith', href: '/locations/dalkeith', description: 'Discuss registered nurse visits and aged care at home in Dalkeith and nearby Nedlands.', distance: 'Western Suburbs' },
+  { name: 'Shenton Park', href: '/locations/shenton-park', description: 'Ask about planned nursing visits after hospital and ongoing clinical care in Shenton Park.', distance: 'Western Suburbs' },
 ]
 
-// Regional Western Australia Enquiries — High client demand and hospital catchment coverage
+// Existing eastern metropolitan service-area pages, not separate office locations.
+const easternSuburbs = [
+  { name: 'Midland', href: '/locations/midland', description: 'Ask about registered nurse visits after hospital, wound dressings and ongoing clinical care in Midland and Guildford.', distance: 'Eastern Corridor' },
+  { name: 'Victoria Park', href: '/locations/victoria-park', description: 'Private nursing, wound care and medication support in Victoria Park and East Victoria Park.', distance: 'Inner East' },
+]
+
+// Regional Western Australia enquiries: availability by arrangement.
 const regionalWAHubs = [
   { name: 'Bunbury', href: '/locations/bunbury', description: 'Enquire about nursing visit availability in the Bunbury area before booking.', distance: 'Regional enquiries' },
   { name: 'Busselton', href: '/locations/busselton', description: 'Enquire about nursing visit availability in the Busselton area before booking.', distance: 'Regional enquiries' },
@@ -189,12 +202,12 @@ export default function LocationsPage() {
         <div className="section-container">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-bold uppercase tracking-wider mb-3">
-              <span>South-East Perth · Practice Base</span>
+              <span>South-East Perth · Gosnells Office & Headquarters</span>
             </div>
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Home Nursing in Perth&apos;s South-East</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Based at <strong>2232B Albany Hwy, Gosnells</strong>, we arrange nursing home visits in this corridor and throughout Greater Perth. Phone enquiries and nursing support are available <strong>24/7</strong>. Visit timing depends on assessment and availability.
+              Our office and headquarters are at <strong>2232B Albany Hwy, Gosnells WA 6110</strong>. We arrange visits in nearby Maddington, Thornlie, Kenwick, Huntingdale, Southern River, Harrisdale, Canning Vale, Piara Waters, Armadale and Kelmscott, as well as throughout Greater Perth. Our office does not accept walk-ins; contact us to arrange home visits. Phone enquiries and nursing support are available <strong>24/7</strong>. Visit timing depends on assessment and availability.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -221,7 +234,7 @@ export default function LocationsPage() {
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Southern Corridor & Fremantle Region</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Active nursing coverage for high-density patient communities across Rockingham, Baldivis, Fremantle, and the City of Melville. Comprehensive Support at Home packages, complex wound care, and clinical nursing.
+              Ask about registered nurse home visits across Rockingham, Baldivis, Fremantle, Melville and the inner-south riverside suburbs. Funded care must be approved and arranged through your registered provider.
             </p>
           </div>
 
@@ -249,7 +262,7 @@ export default function LocationsPage() {
             <h2 className="text-navy font-bold text-2xl md:text-3xl">Northern Corridor & Western Suburbs</h2>
             <div className="section-divider mx-auto" />
             <p className="text-body text-base leading-relaxed">
-              Clinical post-operative surgical nursing, hospital transitions from SCGH, Osborne Park, Joondalup Health Campus &amp; Hollywood Private, sterile wound care, and companion elderly care across{' '}
+              Ask about post-hospital nursing, sterile wound dressings and aged care support at home across{' '}
               <Link href="/home-care-north-of-the-river" className="text-teal-text font-bold underline hover:text-navy">
                 North of the River Perth
               </Link>{' '}
@@ -267,6 +280,20 @@ export default function LocationsPage() {
                 distance={suburb.distance}
               />
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="east-perth-service-areas" className="section-py bg-surface border-t border-border">
+        <div className="section-container">
+          <div className="max-w-3xl mx-auto text-center mb-8">
+            <p className="section-label">Eastern metropolitan Perth</p>
+            <h2 className="text-navy font-bold text-2xl md:text-3xl">Home nursing in Perth’s eastern suburbs</h2>
+            <div className="section-divider mx-auto" />
+            <p className="text-body text-base leading-relaxed">From Midland and Guildford to Victoria Park and the inner east, ask about clinical home visits, wound care and planned support after hospital. Our practice base is in Gosnells; these are service areas, not additional offices.</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            {easternSuburbs.map((suburb) => <SuburbCard key={suburb.href} {...suburb} />)}
           </div>
         </div>
       </section>

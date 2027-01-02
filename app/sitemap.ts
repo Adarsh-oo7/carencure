@@ -289,7 +289,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const suburbPages: MetadataRoute.Sitemap = suburbs.map((suburb) => ({
     url: `${BASE_URL}/locations/${suburb}`,
-    lastModified: prioritySuburbs.has(suburb) ? UPDATED_PRIORITY_DATE : SITE_UPDATE_DATE,
+    lastModified: UPDATED_PRIORITY_DATE,
     changeFrequency: 'monthly' as const,
     priority: prioritySuburbs.has(suburb) ? 0.85 : 0.8,
   }))

@@ -379,7 +379,7 @@ export function LocalBusinessSchema() {
     name: 'CARE N CURE NURSING CARE SERVICES',
     alternateName: ['Care N Cure Nursing Care Services', 'Care N Cure'],
     description:
-      'In-home nursing care by AHPRA registered nurses headquartered at 2232B Albany Hwy, Gosnells WA 6110 (office — no walk-ins), visiting all suburbs across Greater Perth, WA (North, South, East, West & Outer Metro). Phone support 24/7.',
+      'In-home nursing care by AHPRA registered nurses headquartered at 2232B Albany Hwy, Gosnells WA 6110 (office — no walk-ins), arranging home visits throughout Greater Perth and surrounding WA subject to suitability and availability. Phone support 24/7.',
     url: SITE_URL,
     hasMap: GBP_URL,
     sameAs: [
@@ -399,14 +399,7 @@ export function LocalBusinessSchema() {
       longitude: 116.0021,
     },
     priceRange: '$$',
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59',
-      },
-    ],
+    // 24/7 telephone support is represented by contactPoint.hoursAvailable, not office opening hours.
     areaServed: [
       {
         '@type': 'AdministrativeArea',

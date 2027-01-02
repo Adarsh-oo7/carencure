@@ -70,10 +70,10 @@ export function ServiceAreas() {
               Greater Perth &amp; Surrounding WA Coverage
             </span>
           </div>
-          <h2 id="areas-heading" className="text-white text-3xl font-bold mb-4">Perth Metropolitan Suburbs &amp; Regional WA Hubs We Cover</h2>
+          <h2 id="areas-heading" className="text-white text-3xl font-bold mb-4">Perth Home Nursing Service Areas &amp; Regional WA Enquiries</h2>
           <div className="w-12 h-1 rounded-full mx-auto mb-5" style={{ background: 'var(--teal-accent)' }} />
           <p style={{ color: 'rgba(255,255,255,0.85)' }} className="max-w-2xl mx-auto text-lg leading-relaxed">
-            Care N Cure provides registered nurse home visits across <strong>North of the River</strong> (Joondalup, Joondanna, Scarborough), <strong>Western Suburbs</strong>, <strong>South-East &amp; Coastal Perth</strong>, and <strong>surrounding Western Australian regions</strong> from our Gosnells headquarters (<strong>2232B Albany Hwy</strong>), with transparent visit and travel terms confirmed upfront.
+            Care N Cure provides registered nurse home visits across <strong>North of the River</strong> (Joondalup, Joondanna, Scarborough), <strong>Western Suburbs</strong>, <strong>South-East &amp; Coastal Perth</strong>, <strong>Eastern Perth</strong> (Midland and Victoria Park), and <strong>surrounding Western Australian regions</strong> from our Gosnells office and headquarters (<strong>2232B Albany Hwy, Gosnells WA 6110</strong>), with transparent visit and travel terms confirmed upfront.
           </p>
         </div>
 
@@ -81,8 +81,8 @@ export function ServiceAreas() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
           {[
             {
-              title: 'South-East Corridor (HQ Hub)',
-              suburbs: 'Gosnells · Thornlie · Harrisdale · Canning Vale · Armadale',
+              title: 'South-East Perth',
+              suburbs: 'Gosnells · Maddington · Thornlie · Kenwick · Huntingdale · Southern River · Harrisdale · Canning Vale · Piara Waters · Armadale · Kelmscott',
               href: '/locations/gosnells',
             },
             {
@@ -106,9 +106,9 @@ export function ServiceAreas() {
               href: '/locations/rockingham',
             },
             {
-              title: 'Eastern Suburbs, Hills & All Greater Perth',
-              suburbs: 'Midland · Kalamunda · Morley · Bayswater · Belmont · Stirling · Mandurah & Regional WA',
-              href: '/locations',
+              title: 'Eastern Perth & Hills',
+              suburbs: 'Midland · Guildford · Victoria Park · Kalamunda · Morley · Bayswater · Belmont — enquiries by arrangement',
+              href: '/locations#east-perth-service-areas',
             },
           ].map((corridor) => (
             <Link

@@ -401,7 +401,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Providing dedicated in-home registered nurse visits and community aged care across Thornlie, Langford, and Canning Vale. Clinical wound care, medication oversight, and dedicated nurse coordination.',
     surroundingSuburbs: 'Langford, Canning Vale, and Gosnells',
     localHealthcareFocus: 'community nursing care, elderly home care, post-surgical dressing changes, and chronic condition management',
-    localSpecificText: 'Thornlie residents are just minutes from our primary South-East Perth nursing team. We work closely with local medical centres along Spencer Road and Thornlie Square, as well as Armadale Health Service. Whether your loved one needs sterile wound management, daily medication checks, or Home Care Package coordination, we provide registered nurse visits with transparent upfront quotes.',
+    localSpecificText: 'Thornlie is a service area near our Gosnells nursing practice. With your consent, we can communicate with your treating team about planned home care. Whether your loved one needs sterile wound management, daily medication checks, or Support at Home coordination through your registered provider, we provide registered nurse visits with transparent upfront quotes.',
     fromBase: 'Perth metro home visits',
   },
   'southern-river': {
@@ -412,7 +412,7 @@ const suburbsMap: Record<string, SuburbData> = {
     description: 'Local aged care at home and community nursing in Southern River, Huntingdale, and Harrisdale. Registered nurse visits for seniors, wound care, medication checks, and post-hospital recovery.',
     surroundingSuburbs: 'Harrisdale, Huntingdale, and Gosnells',
     localHealthcareFocus: 'aged care at home, medication safety, chronic condition monitoring, and family respite',
-    localSpecificText: 'Southern River is minutes from our Gosnells headquarters, so our Registered Nurses are genuinely local — not driving in from across the city. Many Southern River families care for parents who have moved in with them or live nearby; we provide reliable nurse visits, medication oversight, and wound care so family carers get real support and peace of mind.',
+    localSpecificText: 'Southern River is a nearby service area of our Gosnells headquarters. Visit times are arranged according to care needs and availability. Many Southern River families care for parents who have moved in with them or live nearby; we provide reliable nurse visits, medication oversight, and wound care so family carers get real support and peace of mind.',
     fromBase: 'Perth metro home visits',
   },
   forrestdale: {
@@ -506,7 +506,7 @@ const suburbsMap: Record<string, SuburbData> = {
     name: 'Maddington',
     region: 'Perth South-East',
     nearestHospital: 'Armadale Kelmscott Memorial Hospital & Bentley Hospital',
-    description: 'In-home registered nurse visits, aged care at home, wound care, and medication management in Maddington, Orange Grove, and Martin — minutes up Albany Highway from our Gosnells headquarters.',
+    description: 'In-home registered nurse visits, aged care at home, wound care, and medication management in Maddington, Orange Grove, and Martin — near our Gosnells headquarters on Albany Highway.',
     surroundingSuburbs: 'Orange Grove, Martin, Kenwick, and Gosnells',
     localHealthcareFocus: 'aged care at home, sterile wound dressings, medication checks, and post-hospital recovery',
     localSpecificText: 'Maddington sits directly along Albany Highway from our Gosnells headquarters, so our Registered Nurses are genuinely local. Many Maddington families support an older parent at home — we provide reliable nurse visits for wound care, medication oversight, diabetes and blood pressure monitoring, and recovery after a hospital stay, with upfront written quotes and the same dedicated nurse each visit.',
@@ -610,19 +610,19 @@ const priorityLocalIntent: Record<string, { title: string; description: string; 
   gosnells: {
     title: 'Home Nursing & Aged Care Gosnells | Care N Cure',
     description: 'Our Gosnells practice arranges registered nurse home visits for aged care, wound care and hospital recovery. Phone enquiries and nursing support 24/7.',
-    text: 'Our practice is based in Gosnells. If you need a nurse to visit your home in Gosnells or nearby Maddington, Kenwick or Thornlie, tell us which clinical service is required, your suburb and preferred visit date. The office does not accept walk-ins; visits are arranged in advance.',
+    text: 'Our office and headquarters are at 2232B Albany Hwy, Gosnells WA 6110. If you need a nurse to visit your home in Gosnells or nearby Maddington, Kenwick or Thornlie, tell us which clinical service is required, your suburb and preferred visit date. The office does not accept walk-ins; visits are arranged in advance.',
     service: '/private-nursing', label: 'Private nursing home visits',
   },
   maddington: {
     title: 'Nursing Care & Home Visits Maddington | Care N Cure',
-    description: 'In-home nursing care and aged care support in Maddington, Orange Grove & Martin — 5 mins from our Gosnells HQ. Wound care, injections & medication checks. Call 1300 919 663.',
-    text: 'Maddington is just 5 minutes up Albany Highway from our Gosnells headquarters (2232B Albany Hwy). Ask about Registered Nurse home visits for wound care, medication management, injections, and recovery after hospital.',
+    description: 'In-home nursing care and aged care support in Maddington, Orange Grove & Martin — near our Gosnells headquarters. Wound care, injections & medication checks. Call 1300 919 663.',
+    text: 'Maddington is near our Gosnells headquarters on Albany Highway (2232B Albany Hwy). Ask about Registered Nurse home visits for wound care, medication management, injections, and recovery after hospital.',
     service: '/private-nursing', label: 'Private nursing home visits in Maddington',
   },
   thornlie: {
     title: 'Home Care & Nursing Care Thornlie | Care N Cure',
-    description: 'Arrange Registered Nurse home care in Thornlie, Langford & Spencer Rd corridor — minutes from Gosnells HQ. Wound care, medication support & aged care. Call 1300 919 663.',
-    text: 'Thornlie families are minutes from our Gosnells nursing practice. Tell us the clinical care needed—wound dressings, diabetes monitoring, catheter care, or medication checks—and your preferred visit times.',
+    description: 'Arrange Registered Nurse home care in Thornlie, Langford & Spencer Rd corridor — near Gosnells headquarters. Wound care, medication support & aged care. Call 1300 919 663.',
+    text: 'Thornlie is a nearby service area of our Gosnells nursing practice. Tell us the clinical care needed—wound dressings, diabetes monitoring, catheter care, or medication checks—and your preferred visit times.',
     service: '/community-nursing', label: 'Community nursing & home care Thornlie',
   },
   kenwick: {
@@ -634,7 +634,7 @@ const priorityLocalIntent: Record<string, { title: string; description: string; 
   huntingdale: {
     title: 'Aged Care & Home Nursing Huntingdale | Care N Cure',
     description: 'Home nursing & aged care at home in Huntingdale, Southern River & Gosnells. Dedicated RN visits for wound dressings, medication checks & family respite. Call 1300 919 663.',
-    text: 'Huntingdale borders our Gosnells headquarters, allowing prompt coordination for regular Registered Nurse visits, post-surgical wound dressings, medication safety, and in-home aged care support.',
+    text: 'From our Gosnells headquarters, we arrange Registered Nurse visits in nearby Huntingdale for post-surgical wound dressings, medication safety, and in-home aged care support.',
     service: '/aged-care-at-home-perth', label: 'Aged care at home Huntingdale',
   },
   'canning-vale': {
@@ -733,6 +733,48 @@ const priorityLocalIntent: Record<string, { title: string; description: string; 
     text: 'Applecross families can arrange private home nursing visits, post-hospital recovery checks, and ongoing clinical support for older parents alongside local GPs.',
     service: '/private-nursing', label: 'Private nursing at home',
   },
+}
+
+// Neighbouring areas grouped for useful navigation, not evidence of a separate local office.
+const relatedAreaGroups = [
+  ['gosnells', 'maddington', 'kenwick', 'huntingdale', 'thornlie', 'langford', 'beckenham'],
+  ['harrisdale', 'piara-waters', 'southern-river', 'canning-vale', 'forrestdale', 'willetton'],
+  ['armadale', 'kelmscott', 'byford', 'forrestdale', 'gosnells'],
+  ['rockingham', 'baldivis', 'cockburn-central', 'bull-creek'],
+  ['fremantle', 'east-fremantle', 'bicton', 'melville', 'applecross', 'booragoon'],
+  ['melville', 'applecross', 'booragoon', 'mount-pleasant', 'bull-creek', 'south-perth', 'como'],
+  ['south-perth', 'como', 'victoria-park', 'applecross', 'mount-pleasant'],
+  ['nedlands', 'subiaco', 'claremont', 'shenton-park', 'dalkeith', 'cottesloe'],
+  ['cottesloe', 'city-beach', 'floreat', 'wembley', 'claremont', 'scarborough'],
+  ['joondalup', 'sorrento', 'duncraig', 'karrinyup', 'scarborough'],
+  ['joondanna', 'leederville', 'mount-lawley', 'inglewood', 'wembley'],
+  ['midland', 'victoria-park', 'inglewood', 'mount-lawley', 'kenwick'],
+]
+
+function relatedAreaData(id: string): SuburbData[] {
+  const related = new Set<string>()
+  for (const group of relatedAreaGroups) {
+    const i = group.indexOf(id)
+    if (i === -1) continue
+    for (let offset = 1; offset < group.length; offset++) related.add(group[(i + offset) % group.length])
+  }
+  return [...related].filter(slug => slug !== id && !regionalEnquiryOnly.has(slug) && suburbsMap[slug]).slice(0, 5).map(slug => suburbsMap[slug])
+}
+
+const localPlanning: Record<string, { heading: string; text: string; links: { href: string; label: string }[] }> = {
+  gosnells: { heading: 'Planning nursing visits in Gosnells and nearby suburbs', text: 'If an older family member needs support at home, identify the clinical task and how often it is required. A family member can contact our nurse desk directly, arrange the free initial clinical assessment and ask about a clear written quote for subsequent visits. Our Gosnells office is the headquarters, not a walk-in clinic; contact us to arrange home nursing.', links: [{ href: '/locations/maddington', label: 'Maddington nursing' }, { href: '/locations/thornlie', label: 'Thornlie home visits' }, { href: '/aged-care-at-home-perth', label: 'Aged care at home' }] },
+  maddington: { heading: 'Home nursing and medication support in Maddington', text: 'If arranging recurring nursing visits for an older person at home, tell the nurse coordinator the planned medication or wound-care schedule, which person holds the treatment instructions and whether visits are ongoing. Our nearby Gosnells office can help arrange a free initial clinical assessment by availability, with subsequent care quoted in writing.', links: [{ href: '/medication-management', label: 'Medication support' }, { href: '/locations/gosnells', label: 'Gosnells office and service area' }, { href: '/locations/kenwick', label: 'Kenwick home nursing' }] },
+  thornlie: { heading: 'Organising clinical nursing at home in Thornlie', text: 'When a family member needs clinical care or assistance with daily routines, describe both needs separately. Ask about a free initial assessment and whether a planned clinical visit or a different support service is appropriate. The nearby Gosnells office can discuss scheduling and confirm any subsequent fees in writing.', links: [{ href: '/aged-care-at-home-perth', label: 'Aged care at home' }, { href: '/locations/huntingdale', label: 'Huntingdale nursing' }, { href: '/locations/gosnells', label: 'Gosnells office and service area' }] },
+  kenwick: { heading: 'Clinical home visits for Kenwick households', text: 'For a requested dressing, catheter or medication visit, provide any instructions from the treating clinician and tell the nursing team how often the task is needed. We can discuss the clinical requirements and planned visit availability with you before arranging care from our Gosnells office.', links: [{ href: '/registered-nurses-clinical-care-services', label: 'Registered nurse clinical care' }, { href: '/locations/maddington', label: 'Maddington nursing' }, { href: '/locations/gosnells', label: 'Gosnells office' }] },
+  huntingdale: { heading: 'Planning nursing care for an older family member in Huntingdale', text: 'If you are arranging care while waiting for a funded assessment, ask about private nursing and what support can be safely delivered at home. Any later Support at Home arrangement must be agreed with the registered provider. You can enquire through our Gosnells office without a GP referral; some clinical procedures still require treatment instructions.', links: [{ href: '/support-at-home-guide', label: 'Support at Home guidance' }, { href: '/locations/southern-river', label: 'Southern River home care' }, { href: '/locations/thornlie', label: 'Thornlie nursing' }] },
+  'canning-vale': { heading: 'Planning wound dressings and recurring home visits in Canning Vale', text: 'When regular wound care or clinical monitoring is required, let the nurse know the requested frequency, any dressing instructions and the preferred visit time. We can discuss a free initial assessment and agree subsequent visits and costs. Our real office is in nearby Gosnells, with home visits arranged across Canning Vale and Greater Perth.', links: [{ href: '/wound-care', label: 'Wound dressing at home' }, { href: '/locations/harrisdale', label: 'Harrisdale nursing' }, { href: '/locations/piara-waters', label: 'Piara Waters nursing' }] },
+  joondalup: { heading: 'Planning home nursing after hospital in northern Perth', text: 'If you are preparing to return home in Joondalup, tell us the proposed discharge date, any written wound or medication instructions, and which family member will be available. We can discuss a suitable assessment and schedule before you return home. Visits depend on clinical suitability and availability.', links: [{ href: '/hospital-discharge-care-perth', label: 'Hospital-to-home nursing' }, { href: '/locations/duncraig', label: 'Duncraig nursing' }, { href: '/home-care-north-of-the-river', label: 'North of the River home care' }] },
+  rockingham: { heading: 'Recurring nursing and aged care for Rockingham households', text: 'If repeated travel for clinical visits is difficult, ask what can be safely provided at home and how frequently a registered nurse might need to visit. Confirm the clinical care plan, visit duration, supplies and any travel terms before agreeing private care. If government-funded care is involved, confirm approval with your registered provider.', links: [{ href: '/pricing', label: 'Private visit prices and written quotes' }, { href: '/locations/baldivis', label: 'Baldivis home nursing' }, { href: '/support-at-home', label: 'Support at Home nursing' }] },
+  fremantle: { heading: 'Planning wound care and recovery visits in Fremantle', text: 'When a family member needs support after a procedure, ask their treating team about the required dressing schedule and any written instructions. Tell the nursing coordinator about home access or mobility needs, and discuss whether clinical care at home is appropriate. The date and fees of any visit are confirmed before booking.', links: [{ href: '/wound-care', label: 'Wound care at home' }, { href: '/locations/east-fremantle', label: 'East Fremantle nursing' }, { href: '/locations/bicton', label: 'Bicton home visits' }] },
+  melville: { heading: 'Organising aged care and funded nursing in Melville', text: 'If an ageing parent needs both personal support and clinical nursing, make a list of the daily tasks and clinical care requested. This helps separate nursing needs from general assistance and clarify which services require funding approval. For Support at Home, speak with your registered provider before confirming an associated nursing arrangement.', links: [{ href: '/support-at-home-guide', label: 'Support at Home family guide' }, { href: '/locations/applecross', label: 'Applecross nursing' }, { href: '/locations/booragoon', label: 'Booragoon home care' }] },
+  armadale: { heading: 'Home recovery planning for Armadale and Kelmscott', text: 'For a planned return home, arrange the nursing enquiry with the patient or authorised family contact. Share the proposed return date and care instructions, then ask about the free initial clinical assessment, the next available visit and how nursing coordination can fit the treating team’s plan.', links: [{ href: '/referrals', label: 'GP and hospital referrals' }, { href: '/locations/kelmscott', label: 'Kelmscott nursing' }, { href: '/locations/byford', label: 'Byford home visits' }] },
+  midland: { heading: 'Arranging clinical nursing in eastern Perth', text: 'For Midland or Guildford residents, describe the care needed, whether it is a one-off visit or ongoing monitoring, and the exact suburb. If a family is arranging support after treatment at hospital, discuss the proposed discharge date and any clinician instructions with our nurse coordinator. Home visits are arranged according to suitability and availability.', links: [{ href: '/community-nursing', label: 'Community nursing' }, { href: '/locations/victoria-park', label: 'Inner-east Perth home visits' }, { href: '/referrals', label: 'Referral enquiries' }] },
+  'cockburn-central': { heading: 'Planning home care in Cockburn Central and the southern corridor', text: 'For people returning to the Cockburn area after hospital, share the written care instructions and indicate whether help is needed with wound dressings, medication support or ongoing aged care. Ask when the first assessment can be arranged and whether the proposed clinical tasks are suitable for home care.', links: [{ href: '/hospital-discharge-care-perth', label: 'Hospital discharge nursing' }, { href: '/locations/bull-creek', label: 'Bull Creek home nursing' }, { href: '/locations/rockingham', label: 'Rockingham home visits' }] },
 }
 
 // Resolve metadata dynamically
@@ -924,7 +966,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                 {data.fromBase && (
                   <p className="inline-flex items-center gap-2 mt-4 px-3 py-1.5 rounded-full bg-teal-50 border border-teal-200 text-teal-900 text-xs font-semibold">
                     <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
-                    Local team: {data.id === 'gosnells' ? 'Care N Cure Headquarters & Clinical Hub (2232B Albany Hwy)' : `${data.name} is ${data.fromBase} from our Gosnells headquarters`}
+                    {data.id === 'gosnells' ? 'Office & headquarters: 2232B Albany Hwy, Gosnells WA 6110 · no walk-ins' : `Home nursing visits in ${data.name} by arrangement`}
                   </p>
                 )}
                 <div className="bg-teal-subtle/40 p-5 rounded-xl border border-teal-border mt-4 space-y-3">
@@ -967,6 +1009,16 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                   Care N Cure is a Perth-based nursing practice founded by Jinu — a registered nurse with over a decade of hospital and community nursing experience. We provide in-home nursing visits across {data.name} and all adjacent Perth suburbs.
                 </p>
 
+                {localPlanning[suburb] && (
+                  <section className="bg-surface rounded-2xl border border-border p-5 sm:p-6 space-y-3">
+                    <h2 className="text-navy text-xl font-bold">{localPlanning[suburb].heading}</h2>
+                    <p className="text-body leading-relaxed">{localPlanning[suburb].text}</p>
+                    <div className="flex flex-wrap gap-2">
+                      {localPlanning[suburb].links.map(link => <Link key={link.href} href={link.href} className="inline-flex items-center gap-1 px-3 py-2 rounded-lg border border-teal-border bg-white text-teal-text font-semibold text-sm hover:underline">{link.label} →</Link>)}
+                    </div>
+                  </section>
+                )}
+
                 {suburb === 'armadale' && (
                   <div className="space-y-6 pt-6 border-t border-border mt-6">
                     <h2 className="text-navy text-2xl font-bold">In-Home Clinical Nursing for Armadale & South-East Perth Families</h2>
@@ -976,7 +1028,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
 
                     <h3 className="text-navy text-xl font-bold">Local Service Coverage in Armadale & South-East Perth</h3>
                     <p className="text-body leading-relaxed text-sm">
-                      Operating from our headquarters in Gosnells (2232B Albany Hwy, approx. 12 minutes away), our nursing team regularly visits clients across the City of Armadale. We actively service <strong>Armadale, Kelmscott, Seville Grove, Mount Nasura, Mount Richon, Roleystone, Bedfordale, Wungong, and Champion Lakes</strong> — from short sterile wound visits to extended day shifts, with transparent pricing confirmed upfront.
+                      Operating from our headquarters in Gosnells (2232B Albany Hwy), our nursing team regularly visits clients across the City of Armadale. We actively service <strong>Armadale, Kelmscott, Seville Grove, Mount Nasura, Mount Richon, Roleystone, Bedfordale, Wungong, and Champion Lakes</strong> — from short sterile wound visits to extended day shifts, with transparent pricing confirmed upfront.
                     </p>
 
                     <h3 className="text-navy text-xl font-bold">Post-Hospital Recovery Support: Returning Home to Armadale</h3>
@@ -1057,7 +1109,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                         className="text-teal-text font-semibold hover:underline"
                       >
                         Google Business Profile
-                      </a>. {data.id === 'gosnells' ? 'Gosnells is our clinical headquarters and primary dispatch base.' : (data.fromBase ? `${data.name} is ${data.fromBase} from our Gosnells headquarters.` : `We visit ${data.name} and nearby ${data.surroundingSuburbs} regularly.`)}
+                      </a>. {data.id === 'gosnells' ? 'Gosnells is our office and headquarters, not a walk-in clinic. Contact us to arrange home nursing.' : `Ask about planned home visits in ${data.name} and nearby ${data.surroundingSuburbs}.`}
                       {isNorthOfRiver && (
                         <>
                           {' '}See our{' '}
@@ -1361,22 +1413,16 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
 
       {/* Nearby/Related Suburbs Internal Linking Section */}
       {(() => {
-        let related = Object.values(suburbsMap).filter((s) => s.id !== data.id && s.region === data.region)
-        if (related.length < 5) {
-          const others = Object.values(suburbsMap).filter((s) => s.id !== data.id && s.region !== data.region)
-          related = [...related, ...others].slice(0, 5)
-        } else {
-          related = related.slice(0, 5)
-        }
+        const related = relatedAreaData(data.id)
 
         return (
           <section className="section-py bg-white border-t border-border">
             <div className="section-container">
               <div className="text-center mb-8">
-                <h2 className="text-navy text-2xl font-bold">Other Suburbs We Service Near {data.name}</h2>
+                <h2 className="text-navy text-2xl font-bold">Related Perth home nursing service areas</h2>
                 <div className="section-divider mx-auto" />
                 <p className="text-body text-sm max-w-xl mx-auto mt-2">
-                  We provide registered nurse home care visits across Greater Perth and surrounding WA regions, including these nearby suburbs:
+                  Browse nearby and connected Perth service areas. Home visits are by arrangement; check your exact suburb and clinical needs with our nursing team.
                 </p>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-5 gap-4 max-w-5xl mx-auto">
