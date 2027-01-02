@@ -48,10 +48,10 @@ export default function ContactPage() {
       <MedicalBusinessSchema />
 
       <PageHeader
-        title="Direct Reach Out & Contact Hub"
-        subtitle="Connect instantly with an AHPRA Registered Nurse Coordinator via Call, WhatsApp, SMS, or Socials."
+        title="Contact Care N Cure – Perth & Gosnells Home Nursing"
+        subtitle="Speak directly with an AHPRA Registered Nurse Coordinator by phone (24/7), WhatsApp, SMS, or online form. In-home visits arranged from our Gosnells headquarters (no walk-ins)."
         breadcrumbItems={[{ name: 'Contact', href: '/contact' }]}
-        label="Instant Direct Communication"
+        label="Gosnells Headquarters · Greater Perth Home Nursing"
       />
 
       <section className="section-py bg-white">
@@ -191,8 +191,22 @@ export default function ContactPage() {
                   <MapPin className="w-6 h-6 text-teal-accent shrink-0 mt-1" />
                   <div>
                     <h3 className="text-navy text-lg font-bold">Practice Headquarters</h3>
-                    <p className="text-navy font-semibold text-sm mt-0.5">2232B Albany Hwy, Gosnells WA 6110, Australia</p>
-                    <p className="text-body text-xs mt-0.5">Serving Gosnells, Thornlie, Maddington, Kenwick, Harrisdale, Southern River, Canning Vale, Armadale, Kelmscott, Cockburn, Nedlands, Joondalup, and Greater Perth &amp; surrounding WA regions.</p>
+                    <p className="text-navy font-semibold text-sm mt-0.5">
+                      <Link href="/locations/gosnells" className="hover:text-teal-text underline">
+                        2232B Albany Hwy, Gosnells WA 6110, Australia
+                      </Link>
+                    </p>
+                    <p className="text-body text-xs mt-0.5">
+                      Serving{' '}
+                      <Link href="/locations/gosnells" className="text-teal-text font-semibold hover:underline">Gosnells</Link>,{' '}
+                      <Link href="/locations/maddington" className="text-teal-text font-semibold hover:underline">Maddington</Link>,{' '}
+                      <Link href="/locations/thornlie" className="text-teal-text font-semibold hover:underline">Thornlie</Link>,{' '}
+                      <Link href="/locations/kenwick" className="text-teal-text font-semibold hover:underline">Kenwick</Link>,{' '}
+                      <Link href="/locations/southern-river" className="text-teal-text font-semibold hover:underline">Southern River</Link>,{' '}
+                      <Link href="/locations/canning-vale" className="text-teal-text font-semibold hover:underline">Canning Vale</Link>,{' '}
+                      <Link href="/locations/harrisdale" className="text-teal-text font-semibold hover:underline">Harrisdale</Link>,{' '}
+                      <Link href="/locations/armadale" className="text-teal-text font-semibold hover:underline">Armadale</Link>, and Greater Perth &amp; surrounding WA regions.
+                    </p>
                   </div>
                 </div>
 

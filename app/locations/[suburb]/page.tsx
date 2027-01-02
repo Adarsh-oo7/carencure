@@ -613,11 +613,35 @@ const priorityLocalIntent: Record<string, { title: string; description: string; 
     text: 'Our practice is based in Gosnells. If you need a nurse to visit your home in Gosnells or nearby Maddington, Kenwick or Thornlie, tell us which clinical service is required, your suburb and preferred visit date. The office does not accept walk-ins; visits are arranged in advance.',
     service: '/private-nursing', label: 'Private nursing home visits',
   },
+  maddington: {
+    title: 'Nursing Care & Home Visits Maddington | Care N Cure',
+    description: 'In-home nursing care and aged care support in Maddington, Orange Grove & Martin — 5 mins from our Gosnells HQ. Wound care, injections & medication checks. Call 1300 919 663.',
+    text: 'Maddington is just 5 minutes up Albany Highway from our Gosnells headquarters (2232B Albany Hwy). Ask about Registered Nurse home visits for wound care, medication management, injections, and recovery after hospital.',
+    service: '/private-nursing', label: 'Private nursing home visits in Maddington',
+  },
+  thornlie: {
+    title: 'Home Care & Nursing Care Thornlie | Care N Cure',
+    description: 'Arrange Registered Nurse home care in Thornlie, Langford & Spencer Rd corridor — minutes from Gosnells HQ. Wound care, medication support & aged care. Call 1300 919 663.',
+    text: 'Thornlie families are minutes from our Gosnells nursing practice. Tell us the clinical care needed—wound dressings, diabetes monitoring, catheter care, or medication checks—and your preferred visit times.',
+    service: '/community-nursing', label: 'Community nursing & home care Thornlie',
+  },
+  kenwick: {
+    title: 'Home Nursing & Community Care Kenwick | Care N Cure',
+    description: 'Registered Nurse home nursing in Kenwick & Wattle Grove along Albany Hwy — wound care, subcutaneous injections & medication management. Call 1300 919 663.',
+    text: 'Kenwick and Wattle Grove sit close to our Gosnells headquarters. Our AHPRA Registered Nurses visit by arrangement for sterile wound care, injections, catheter changes, and chronic disease checks.',
+    service: '/registered-nurses-clinical-care-services', label: 'Registered nurse clinical services Kenwick',
+  },
+  huntingdale: {
+    title: 'Aged Care & Home Nursing Huntingdale | Care N Cure',
+    description: 'Home nursing & aged care at home in Huntingdale, Southern River & Gosnells. Dedicated RN visits for wound dressings, medication checks & family respite. Call 1300 919 663.',
+    text: 'Huntingdale borders our Gosnells headquarters, allowing prompt coordination for regular Registered Nurse visits, post-surgical wound dressings, medication safety, and in-home aged care support.',
+    service: '/aged-care-at-home-perth', label: 'Aged care at home Huntingdale',
+  },
   'canning-vale': {
-    title: 'Home Nursing & Wound Care Canning Vale | Care N Cure',
-    description: 'Arrange registered nurse visits in Canning Vale for wound dressing, medication support and aged care. Ask about fees, clinical needs and availability.',
-    text: 'For Canning Vale families with a wound dressing plan or regular medication needs, discuss the type and frequency of visits with the nurse coordinator. If care follows a hospital discharge, keep the discharge instructions available for clinical intake.',
-    service: '/wound-care', label: 'Wound dressing at home',
+    title: 'Home Nursing, Wound & Respite Care Canning Vale | Care N Cure',
+    description: 'Arrange Registered Nurse visits in Canning Vale for wound dressing, medication support, aged care & in-home respite care. Ask about fees and availability. Call 1300 919 663.',
+    text: 'For Canning Vale families with a wound dressing plan, regular medication needs, or planned in-home respite care, discuss the type and frequency of visits with the nurse coordinator. If care follows a hospital discharge, keep the discharge instructions available for clinical intake.',
+    service: '/wound-care', label: 'Wound dressing & respite care at home',
   },
   armadale: {
     title: 'Home Nursing & Aged Care Armadale | Care N Cure',
@@ -1047,7 +1071,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                 </div>
               </div>
 
-              {['gosnells', 'canning-vale', 'armadale', 'harrisdale'].includes(suburb) && (
+              {['gosnells', 'maddington', 'thornlie', 'kenwick', 'huntingdale', 'southern-river', 'canning-vale', 'harrisdale', 'piara-waters', 'armadale', 'kelmscott'].includes(suburb) && (
                 <section className="space-y-3 border-t border-border pt-6" aria-label="Explore nursing services">
                   <h2 className="text-navy text-2xl font-bold">Explore home nursing services in {data.name}</h2>
                   <p className="text-body text-sm leading-relaxed">Find the service you need, then ask about assessment and visits by arrangement.</p>
@@ -1056,6 +1080,7 @@ export default async function SuburbPage({ params }: { params: Promise<{ suburb:
                       ['Private nursing at home', '/private-nursing'], ['Community nursing', '/community-nursing'],
                       ['Aged care at home', '/aged-care-at-home-perth'], ['NDIS nursing enquiries', '/ndis-nursing'],
                       ['Wound care', '/wound-care'], ['Medication management', '/medication-management'],
+                      ['Catheter care', '/catheter-care-perth'], ['In-home respite care', '/respite-care-perth'],
                       ['Hospital discharge nursing', '/hospital-discharge-care-perth'], ['Personal and daily living support', '/personal-care'],
                     ].map(([label, href]) => <li key={href}><Link href={href} className="text-teal-text font-semibold hover:underline">{label}</Link></li>)}
                   </ul>

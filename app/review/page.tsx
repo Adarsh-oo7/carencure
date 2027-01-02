@@ -38,7 +38,7 @@ export default function ReviewPage() {
                 <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
               ))}
             </div>
-            <p className="text-navy font-bold text-lg">Care N Cure Community Nursing</p>
+            <p className="text-navy font-bold text-lg">Care N Cure Nursing Care Services</p>
             <p className="text-body text-xs mt-1">
               Registered Nurse Led • Serving Greater Perth &amp; WA • Gosnells HQ
             </p>

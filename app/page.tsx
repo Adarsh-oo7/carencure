@@ -22,11 +22,13 @@ import { CtaUncertaintyReducer } from '@/components/sections/cta-uncertainty-red
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Home Nursing Perth | In-Home Aged Care | CARE N CURE',
+    absolute: 'Home Nursing Gosnells & Perth | Aged Care at Home | Care N Cure',
   },
   description:
-    'Registered nurse home visits across Greater Perth for aged care, wound dressings and hospital recovery. Call 1300 919 663 for 24/7 phone and nursing support.',
+    'Registered nurse home visits from our Gosnells headquarters (2232B Albany Hwy) across Maddington, Thornlie, Kenwick, Canning Vale & Greater Perth. Call 1300 919 663 for 24/7 phone and nursing support.',
   keywords: [
+    'home nursing gosnells',
+    'home care gosnells',
     'home care services wa',
     'home care providers perth',
     'home nurse perth',
@@ -129,20 +131,21 @@ export default function HomePage() {
       <FAQPageSchema faqs={homeFaqs.map(faq => ({ question: faq.question, answer: faq.answer }))} />
 
       <HeroSection
-        badge="Nurse-Led Home Care · Perth Metro"
-        headline="Home Nursing & Aged Care at Home in Perth"
+        badge="Gosnells Headquarters · Greater Perth Home Nursing"
+        headline="Home Nursing & Aged Care at Home in Gosnells and Greater Perth"
         subheadline={
           <div className="space-y-1.5 sm:space-y-2">
             <p className="text-teal-accent text-sm sm:text-lg font-bold tracking-tight">
               One Dedicated Nurse Coordinator. Free initial clinical assessment.
             </p>
             <p className="text-white/90 text-xs sm:text-base leading-relaxed">
-              Nurse-led home care services, aged care, wound dressings, medication support and recovery after hospital. We arrange home visits throughout Greater Perth and surrounding WA. Our Gosnells base is not a walk-in clinic. Phone and nursing support are available 24/7; this is not an emergency service. The free assessment is subject to availability; subsequent care is quoted in writing.
+              Nurse-led home care services, aged care, wound dressings, medication support and recovery after hospital from our Gosnells headquarters (2232B Albany Hwy), serving Greater Perth and surrounding WA. Our Gosnells base is not a walk-in clinic. Phone and nursing support are available 24/7; this is not an emergency service. The free assessment is subject to availability; subsequent care is quoted in writing.
             </p>
           </div>
         }
         ctaPrimary={{ text: 'Call Nurse Desk: 1300 919 663', href: 'tel:1300919663', isPhone: true }}
         ctaSecondary={{ text: 'Request Free Initial Assessment', href: '/contact' }}
+        ctaTertiary={{ text: 'Explore Our Services', href: '#services' }}
         locationAddress={{
           street: '2232B Albany Hwy',
           locality: 'Gosnells',
@@ -196,6 +199,76 @@ export default function HomePage() {
             >
               Call 1300 919 663
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Local Service-Area Visual Grid: Gosnells Headquarters & Surrounding Suburbs */}
+      <section className="section-py bg-white border-b border-border" aria-labelledby="local-gosnells-grid-heading">
+        <div className="section-container space-y-8">
+          <div className="text-center max-w-3xl mx-auto">
+            <p className="section-label mb-2">Gosnells HQ · Local Suburb Coverage</p>
+            <h2 id="local-gosnells-grid-heading" className="text-navy text-2xl sm:text-3xl font-extrabold">
+              Home Nursing Near You – Based in Gosnells, Serving Greater Perth
+            </h2>
+            <p className="text-body text-sm sm:text-base mt-2 leading-relaxed">
+              Operating from <strong>2232B Albany Hwy, Gosnells WA 6110</strong> (visits by arrangement; no walk-ins), our AHPRA Registered Nurses visit families across our local South-East corridor first and across Greater Perth and surrounding WA regions.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
+            {[
+              { name: 'Gosnells', tag: 'Headquarters · 2232B Albany Hwy', cta: 'Explore Gosnells home nursing', href: '/locations/gosnells', highlight: true },
+              { name: 'Maddington', tag: 'Nearby · approx. 5 mins via Albany Hwy', cta: 'Explore Maddington nursing care', href: '/locations/maddington' },
+              { name: 'Thornlie', tag: 'Nearby · approx. 5–10 mins', cta: 'Explore Thornlie home care', href: '/locations/thornlie' },
+              { name: 'Kenwick', tag: 'Nearby · approx. 8–10 mins', cta: 'Explore Kenwick home nursing', href: '/locations/kenwick' },
+              { name: 'Southern River', tag: 'Nearby · approx. 5–10 mins', cta: 'Explore Southern River aged care', href: '/locations/southern-river' },
+              { name: 'Huntingdale', tag: 'Nearby · approx. 5–8 mins', cta: 'Explore Huntingdale nursing care', href: '/locations/huntingdale' },
+              { name: 'Canning Vale', tag: 'South-East Corridor', cta: 'Explore Canning Vale nursing & respite', href: '/locations/canning-vale' },
+              { name: 'Harrisdale & Piara Waters', tag: 'South-East Corridor · approx. 5–10 mins', cta: 'Explore Harrisdale nursing care', href: '/locations/harrisdale' },
+              { name: 'Armadale & Kelmscott', tag: 'South-East Hospital Corridor', cta: 'Explore Armadale community nursing', href: '/locations/armadale' },
+            ].map((area) => (
+              <Link
+                key={area.href}
+                href={area.href}
+                className={`p-5 rounded-2xl border transition-all group block ${
+                  area.highlight
+                    ? 'bg-teal-subtle/40 border-teal-accent shadow-xs hover:shadow-md'
+                    : 'bg-surface border-border hover:border-teal-accent hover:bg-white hover:shadow-md'
+                }`}
+              >
+                <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-teal-text mb-1">
+                  {area.tag}
+                </span>
+                <h3 className="text-navy font-extrabold text-lg group-hover:text-teal-text transition-colors">
+                  {area.name}
+                </h3>
+                <p className="text-teal-text font-semibold text-xs mt-1.5 group-hover:underline">
+                  {area.cta} →
+                </p>
+              </Link>
+            ))}
+          </div>
+
+          <div className="text-center flex flex-wrap justify-center gap-2 pt-1">
+            {[
+              { label: 'Piara Waters', href: '/locations/piara-waters' },
+              { label: 'Beckenham', href: '/locations/beckenham' },
+              { label: 'Langford', href: '/locations/langford' },
+              { label: 'Byford', href: '/locations/byford' },
+              { label: 'Fremantle', href: '/locations/fremantle' },
+              { label: 'Melville', href: '/locations/melville' },
+              { label: 'North of the River Perth', href: '/home-care-north-of-the-river' },
+              { label: 'View All Perth Locations →', href: '/locations' },
+            ].map((extra) => (
+              <Link
+                key={extra.href}
+                href={extra.href}
+                className="px-3.5 py-1.5 rounded-full bg-surface border border-border text-xs font-semibold text-navy hover:border-teal-accent hover:text-teal-text transition-colors"
+              >
+                {extra.label}
+              </Link>
+            ))}
           </div>
         </div>
       </section>

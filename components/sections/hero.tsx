@@ -11,6 +11,7 @@ interface HeroProps {
   subheadline: React.ReactNode;
   ctaPrimary?: { text: string; href: string; isPhone?: boolean };
   ctaSecondary?: { text: string; href: string; isPhone?: boolean };
+  ctaTertiary?: { text: string; href: string };
   badge?: string;
   locationAddress?: {
     street: string;
@@ -28,6 +29,7 @@ export function HeroSection({
   subheadline,
   ctaPrimary,
   ctaSecondary,
+  ctaTertiary,
   badge,
   locationAddress,
   abn,
@@ -160,6 +162,16 @@ export function HeroSection({
                 <span>{ctaSecondary.text}</span>
                 <ArrowRight className="w-4 h-4 text-navy shrink-0" />
               </Link>
+            )}
+            {ctaTertiary && (
+              <a
+                href={ctaTertiary.href}
+                className="inline-flex items-center justify-center gap-1.5 h-[44px] sm:h-[48px] text-[13px] sm:text-[14px] font-bold px-4 rounded-xl transition-all duration-200 bg-white/10 hover:bg-white/20 text-white border border-white/30 backdrop-blur-sm whitespace-nowrap"
+                id="hero-tertiary-cta"
+              >
+                <span>{ctaTertiary.text}</span>
+                <ArrowRight className="w-4 h-4 text-teal-accent shrink-0" />
+              </a>
             )}
           </div>
 

@@ -1,11 +1,28 @@
 import { MetadataRoute } from 'next'
 import { fundedPages, hubPath } from '@/lib/funded-pages'
+import { blogPosts } from '@/lib/blog-data'
 
 export const dynamic = 'force-static'
 
 const BASE_URL = 'https://carencure.com.au'
+const UPDATED_PRIORITY_DATE = '2027-01-02'
+const SITE_UPDATE_DATE = '2026-12-30'
 
-// Omit lastModified until per-page content modification dates are available.
+const prioritySuburbs = new Set([
+  'gosnells',
+  'maddington',
+  'thornlie',
+  'kenwick',
+  'huntingdale',
+  'southern-river',
+  'canning-vale',
+  'harrisdale',
+  'piara-waters',
+  'armadale',
+  'kelmscott',
+  'como',
+  'applecross',
+])
 
 // All suburb slugs — must match suburbsMap keys in app/locations/[suburb]/page.tsx
 const suburbs = [
@@ -60,23 +77,13 @@ const suburbs = [
   'langford',
 ]
 
-// Must match slug values in lib/blog-data.ts
-const blogSlugs = [
-  'benefits-of-home-nursing-care',
-  'post-surgery-recovery-tips',
-  'managing-chronic-diseases',
-  'wound-care-best-practices',
-  'how-to-find-a-private-nurse-in-perth',
-  'home-care-packages-perth-nursing',
-  'signs-your-parent-needs-in-home-nursing',
-  'hospital-discharge-what-happens-next',
-  'best-home-care-providers-perth',
-]
+// Blog slugs and publication dates are sourced from lib/blog-data.ts
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     {
       url: BASE_URL,
+      lastModified: UPDATED_PRIORITY_DATE,
       changeFrequency: 'weekly',
       priority: 1.0,
     },
@@ -275,23 +282,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]
 
-  const suburbPages: MetadataRoute.Sitemap = suburbs.map((suburb) => ({
-    url: `${BASE_URL}/locations/${suburb}`,
-    changeFrequency: 'monthly' as const,
-    priority: 0.8,
+  const staticPagesWithDates: MetadataRoute.Sitemap = staticPages.map((entry) => ({
+    ...entry,
+    lastModified: entry.lastModified ?? SITE_UPDATE_DATE,
   }))
 
-  const blogPages: MetadataRoute.Sitemap = blogSlugs.map((slug) => ({
-    url: `${BASE_URL}/blog/${slug}`,
+  const suburbPages: MetadataRoute.Sitemap = suburbs.map((suburb) => ({
+    url: `${BASE_URL}/locations/${suburb}`,
+    lastModified: prioritySuburbs.has(suburb) ? UPDATED_PRIORITY_DATE : SITE_UPDATE_DATE,
+    changeFrequency: 'monthly' as const,
+    priority: prioritySuburbs.has(suburb) ? 0.85 : 0.8,
+  }))
+
+  const blogPages: MetadataRoute.Sitemap = blogPosts.map((post) => ({
+    url: `${BASE_URL}/blog/${post.slug}`,
+    lastModified: post.date,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }))
 
   const fundedLandingPages: MetadataRoute.Sitemap = fundedPages.map((p) => ({
     url: `${BASE_URL}${hubPath(p.hub)}/${p.slug}`,
+    lastModified: SITE_UPDATE_DATE,
     changeFrequency: 'monthly' as const,
     priority: 0.85,
   }))
 
-  return [...staticPages, ...fundedLandingPages, ...suburbPages, ...blogPages]
+  return [...staticPagesWithDates, ...fundedLandingPages, ...suburbPages, ...blogPages]
 }
